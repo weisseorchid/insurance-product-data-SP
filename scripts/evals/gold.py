@@ -1,7 +1,8 @@
 """Golden dataset schema and validator for the extraction evals.
 
-One JSON file per product in ``data/gold/``; the markdown it refers to is committed content-addressed in
-``data/gold/markdown/<sha256>.md``. Every annotated value carries *evidence*: an exact quote from that markdown, its
+One JSON file per product in ``data/gold/``; the markdown it refers to lives content-addressed in
+``data/gold/markdown/<sha256>.md``. That folder is gitignored (local-only) so third-party insurer documents are
+not redistributed; only the short evidence quotes and hashes are committed. Every annotated value carries *evidence*: an exact quote from that markdown, its
 character offsets and the SHA-256 of the markdown the offsets refer to.
 
 Evidence rules (the annotator or the LLM only copies the quote; code computes the position):
@@ -12,7 +13,9 @@ Evidence rules (the annotator or the LLM only copies the quote; code computes th
 * If the markdown was regenerated (different hash), the quote is searched in the new text and the offsets are
   recomputed ("re-anchored"). A quote that cannot be found is a validation error.
 
-Run ``uv run python -m scripts.evals.gold [--write-offsets] data/gold/*.json`` to validate files (and fill in offsets).
+Run ``uv run python -m scripts.evals.gold [--write-offsets] [--require-markdown] data/gold/*.json`` to validate
+files (and fill in offsets). Without the local markdown only the schema is checked; ``--require-markdown`` makes a
+missing markdown an error.
 Files whose name starts with ``_`` (the template) are skipped, even when the shell expands the glob. This is a first
 stub: it checks the schema and the evidence, not yet comparison against extractions.
 """
@@ -175,8 +178,12 @@ def write_offsets(path: Path, markdown_dir: Path = MARKDOWN_DIR) -> int:
     return changed
 
 
-def validate_gold_file(path: Path, markdown_dir: Path = MARKDOWN_DIR) -> list[str]:
-    """Return a list of problems for one gold file (empty when it is valid)."""
+def validate_gold_file(path: Path, markdown_dir: Path = MARKDOWN_DIR, *, require_markdown: bool = False) -> list[str]:
+    """Return a list of problems for one gold file (empty when it is valid).
+
+    Markdown that is not available locally is skipped (its evidence anchors are not checked) unless
+    ``require_markdown`` is set, in which case it is reported as a problem.
+    """
     try:
         gold = load_gold(path)
     except Exception as exc:
@@ -189,7 +196,8 @@ def validate_gold_file(path: Path, markdown_dir: Path = MARKDOWN_DIR) -> list[st
         md_path = markdown_dir / f"{sha}.md"
         if not md_path.exists():
             texts[sha] = None
-            problems.append(f"{path.name}: markdown {sha[:12]}… is not committed at {md_path.name}")
+            if require_markdown:
+                problems.append(f"{path.name}: markdown {sha[:12]}… is not available locally at {md_path.name}")
             continue
         text = md_path.read_text(encoding="utf-8")
         texts[sha] = text
@@ -225,6 +233,11 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Validate golden dataset files (schema and evidence anchors).")
     parser.add_argument("files", nargs="*", type=Path, help="Gold JSON files (default: data/gold/*.json)")
     parser.add_argument("--write-offsets", action="store_true", help="Compute start/end from each quote and save")
+    parser.add_argument(
+        "--require-markdown",
+        action="store_true",
+        help="Fail when a referenced markdown is missing from data/gold/markdown/ (local-only, gitignored)",
+    )
     args = parser.parse_args(argv)
 
     files, skipped = collect_gold_files(args.files)
@@ -233,7 +246,9 @@ def main(argv: list[str] | None = None) -> int:
     if args.write_offsets:
         for path in files:
             print(f"{path.name}: {write_offsets(path)} offset(s) written")
-    problems = [problem for path in files for problem in validate_gold_file(path)]
+    problems = [
+        problem for path in files for problem in validate_gold_file(path, require_markdown=args.require_markdown)
+    ]
     for problem in problems:
         print(f"ERROR {problem}", file=sys.stderr)
     print(f"{len(files)} gold file(s) checked, {len(problems)} problem(s)")

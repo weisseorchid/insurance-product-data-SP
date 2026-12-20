@@ -10,7 +10,7 @@ data/gold/
   README.md
   _template.json            copy this to start a product (files starting with "_" are ignored by the validator)
   <company_key>_<product_name>.json   one file per product
-  markdown/<markdown_sha256>.md       the exact markdown the evidence points into (committed, content-addressed)
+  markdown/<markdown_sha256>.md       the exact markdown the evidence points into (local-only, gitignored)
 ```
 
 The schema is `scripts/evals/gold.py` (`GoldProduct`).
@@ -18,6 +18,11 @@ The schema is `scripts/evals/gold.py` (`GoldProduct`).
 ## Annotating a product
 
 1. Copy `_template.json`; fill `product_id`, `company_key`, `product_name` from `index.json`.
+> `data/gold/markdown/` is gitignored: the full insurer documents are third-party copyrighted texts and are not
+> redistributed in this public repository. Only the gold JSON (values, short evidence quotes, hashes) is committed.
+> Rebuild the folder locally from the document cache; `uv run python -m scripts.evals.gold --require-markdown`
+> checks every quote against it.
+
 2. For each source document, copy its markdown to `data/gold/markdown/<markdown_sha256>.md`. The hash is
    `markdown_sha256` in the company's `documents.jsonl`; the markdown itself is in the (gitignored)
    `.cache/insurance-docs/<pdf_sha[:2]>/<pdf_sha>.md`. List it under `documents`.

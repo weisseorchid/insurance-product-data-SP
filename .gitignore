@@ -37,3 +37,6 @@ insurance_product_data_sp/data/*.db
 
 # npm pack tarballs (local)
 *.tgz
+
+# Gold markdown: full third-party insurer documents, local-only (not redistributed)
+data/gold/markdown/
