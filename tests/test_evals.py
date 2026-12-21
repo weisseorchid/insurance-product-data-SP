@@ -23,7 +23,7 @@ from scripts.clients.llm import RoutedAnalysis
 from scripts.evals import opik_eval
 from scripts.evals import run as eval_run
 from scripts.evals.dataset import GoldEvalCase, load_gold_cases, load_saved_analysis
-from scripts.evals.gold import GoldProduct, markdown_sha256
+from scripts.evals.gold import MARKDOWN_DIR, GoldProduct, collect_gold_files, markdown_sha256, validate_gold_file
 from scripts.evals.scoring import (
     HeuristicJudge,
     ListMatchVerdict,
@@ -208,7 +208,15 @@ def test_score_product_with_custom_judge_falls_back_for_omitted_attributes():
     assert res.overall_score == 1.0
 
 
+def test_repo_gold_files_validate_without_local_markdown():
+    files, _ = collect_gold_files()
+    assert len(files) == 13
+    assert [p for f in files for p in validate_gold_file(f)] == []
+
+
 def test_repo_gold_cases_load_and_saved_analyses_exist():
+    if not MARKDOWN_DIR.exists() or not any(MARKDOWN_DIR.glob("*.md")):
+        pytest.skip("gold markdown is local-only (data/gold/markdown/ is gitignored)")
     cases = load_gold_cases()
     assert len(cases) == 13
     for case in cases:

@@ -9,7 +9,7 @@ document has a typed ``source`` handled by a pluggable adapter (``ADAPTERS``):
 All adapters go through ``PoliteFetcher``, which:
 
 - identifies itself honestly (``USER_AGENT``; never a spoofed browser UA)
-- checks ``robots.txt`` and skips disallowed URLs (honours Crawl-delay)
+- checks ``robots.txt`` and skips disallowed URLs (honours Crawl-delay), unless ``--ignore-robots`` is passed
 - rate-limits per host (default 3 s between requests, configurable, never < 1 s)
 - retries with exponential backoff on 5xx and timeouts/connection errors only
 - never bypasses bot protection: on 401/403/429 or a challenge/block page it stops
@@ -177,6 +177,7 @@ class PoliteFetcher:
         backoff: float = DEFAULT_BACKOFF_SECONDS,
         clock: Callable[[], float] = time.monotonic,
         sleep: Callable[[float], None] = time.sleep,
+        ignore_robots: bool = False,
     ):
         if delay < MIN_DELAY_SECONDS:
             raise ValueError(f"delay must be >= {MIN_DELAY_SECONDS}s to respect source sites")
@@ -188,6 +189,9 @@ class PoliteFetcher:
         self.clock = clock
         self.sleep = sleep
         self.hosts: dict[str, HostState] = {}
+        # Opt-in only: when True, robots.txt is never requested nor enforced (and its
+        # Crawl-delay is not applied). Rate limiting, retries and stop-on-block still apply.
+        self.ignore_robots = ignore_robots
 
     # -- per-host state -------------------------------------------------
     def host(self, url: str) -> HostState:
@@ -243,6 +247,8 @@ class PoliteFetcher:
         return parser
 
     def allowed(self, url: str) -> bool:
+        if self.ignore_robots:
+            return True
         return self._robots(url).can_fetch(USER_AGENT, url)
 
     # -- requests -------------------------------------------------------
@@ -770,6 +776,14 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--timeout", type=float, default=DEFAULT_TIMEOUT_SECONDS)
     parser.add_argument("--max-retries", type=int, default=DEFAULT_MAX_RETRIES, help="Retries on 5xx/timeouts only")
     parser.add_argument("--force", action="store_true", help="Re-download even if already cached")
+    parser.add_argument(
+        "--ignore-robots",
+        action="store_true",
+        help=(
+            "Do not request or enforce robots.txt (opt-in; default respects it). "
+            "Rate limiting, retries and stop-on-block (401/403/429, WAF pages) still apply"
+        ),
+    )
     parser.add_argument("--dry-run", action="store_true", help="Validate the manifest and list documents; no network")
     args = parser.parse_args(argv)
 
@@ -781,7 +795,11 @@ def main(argv: list[str] | None = None) -> int:
         pass
 
     fetcher = (
-        None if args.dry_run else PoliteFetcher(delay=args.delay, timeout=args.timeout, max_retries=args.max_retries)
+        None
+        if args.dry_run
+        else PoliteFetcher(
+            delay=args.delay, timeout=args.timeout, max_retries=args.max_retries, ignore_robots=args.ignore_robots
+        )
     )
     stats = run(
         company_key=args.company_key,

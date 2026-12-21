@@ -96,7 +96,8 @@ The fetcher:
 - sends `User-Agent: insurance-product-data-spain-bot/0.1 (+https://github.com/weisseorchid/insurance-product-data-spain)`
   (never the browser UA used by the DGSFP client);
 - checks `robots.txt` (and honours `Crawl-delay`); robots.txt that is unreachable, 5xx, 401/403 or 429
-  means "do not crawl", 404 means "no rules";
+  means "do not crawl", 404 means "no rules". `--ignore-robots` (opt-in) skips robots.txt entirely
+  (no request, no `Crawl-delay`); every other safeguard below still applies;
 - waits at least `--delay` seconds (default 3, minimum 1) between requests to the same host;
 - retries only on 5xx, timeouts and connection errors (exponential backoff, `--max-retries`, default 3);
 - **never bypasses protection**: 401/403/429 or a challenge/block page stops all further requests to

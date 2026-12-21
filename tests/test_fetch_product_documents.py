@@ -57,11 +57,17 @@ class FakeClock:
         self.now += seconds
 
 
-def make_fetcher(routes, delay=3.0, max_retries=2):
+def make_fetcher(routes, delay=3.0, max_retries=2, ignore_robots=False):
     clock = FakeClock()
     session = FakeSession(routes)
     fetcher = fpd.PoliteFetcher(
-        session=session, delay=delay, max_retries=max_retries, backoff=1.0, clock=clock.time, sleep=clock.sleep
+        session=session,
+        delay=delay,
+        max_retries=max_retries,
+        backoff=1.0,
+        clock=clock.time,
+        sleep=clock.sleep,
+        ignore_robots=ignore_robots,
     )
     return fetcher, session, clock
 
@@ -118,6 +124,73 @@ def test_robots_disallow_skips_url():
         fetcher.get_pdf(url)
     assert exc.value.reason == "robots_disallowed"
     assert [c[1] for c in session.calls] == ["https://ins.example/robots.txt"]
+
+
+def test_robots_respected_by_default():
+    assert fpd.PoliteFetcher(session=FakeSession({})).ignore_robots is False
+
+
+def test_ignore_robots_fetches_disallowed_url_without_requesting_robots():
+    url = "https://ins.example/private/doc.pdf"
+    fetcher, session, _ = make_fetcher(
+        {("GET", "https://ins.example/robots.txt"): ROBOTS_OK, ("GET", url): Resp(200, PDF_A)}, ignore_robots=True
+    )
+    assert fetcher.allowed(url) is True
+    assert fetcher.get_pdf(url) == PDF_A
+    assert [c[1] for c in session.calls] == [url]  # robots.txt never requested
+
+
+def test_ignore_robots_keeps_rate_limit_and_ignores_crawl_delay():
+    url1, url2 = "https://ins.example/a.pdf", "https://ins.example/b.pdf"
+    fetcher, session, clock = make_fetcher(
+        {
+            ("GET", "https://ins.example/robots.txt"): Resp(200, b"User-agent: *\nCrawl-delay: 10\nDisallow: /\n"),
+            ("GET", url1): Resp(200, PDF_A),
+            ("GET", url2): Resp(200, PDF_B),
+        },
+        ignore_robots=True,
+    )
+    fetcher.get_pdf(url1)
+    fetcher.get_pdf(url2)
+    assert [c[1] for c in session.calls] == [url1, url2]
+    assert clock.sleeps == [3.0]
+
+
+def test_ignore_robots_keeps_retries():
+    url = "https://ins.example/doc.pdf"
+    fetcher, session, _ = make_fetcher({("GET", url): [Resp(503), Resp(200, PDF_A)]}, ignore_robots=True)
+    assert fetcher.get_pdf(url) == PDF_A
+    assert [c[1] for c in session.calls] == [url, url]
+
+
+@pytest.mark.parametrize("blocked", [Resp(403), Resp(429), Resp(200, CLOUDFLARE)])
+def test_ignore_robots_keeps_stop_on_block(blocked):
+    url1, url2 = "https://ins.example/a.pdf", "https://ins.example/b.pdf"
+    fetcher, session, _ = make_fetcher({("GET", url1): blocked, ("GET", url2): Resp(200, PDF_B)}, ignore_robots=True)
+    with pytest.raises((fpd.HostBlocked, fpd.FetchFailed)):
+        fetcher.get_pdf(url1)
+    with pytest.raises(fpd.HostBlocked):
+        fetcher.get_pdf(url2)
+    assert [c[1] for c in session.calls] == [url1]
+
+
+def test_url_adapter_with_ignore_robots_skips_robots():
+    url = "https://ins.example/private/doc.pdf"
+    fetcher, session, _ = make_fetcher(
+        {("GET", "https://ins.example/robots.txt"): ROBOTS_OK, ("GET", url): Resp(200, PDF_A)}, ignore_robots=True
+    )
+    doc = MagicMock()
+    doc.source = fpd.UrlSource(url=url)
+    assert fpd.UrlAdapter().fetch(doc, fetcher) == PDF_A
+    assert [c[1] for c in session.calls] == [url]
+
+
+@pytest.mark.parametrize(("argv", "expected"), [([], False), (["--ignore-robots"], True)])
+def test_cli_ignore_robots_flag(argv, expected):
+    stats = MagicMock(fetched=0, skipped_cached=0, gaps=[])
+    with patch.object(fpd, "PoliteFetcher") as fetcher_cls, patch.object(fpd, "run", return_value=stats):
+        assert fpd.main(["--company-key", "C0058", *argv]) == 0
+    assert fetcher_cls.call_args.kwargs["ignore_robots"] is expected
 
 
 @pytest.mark.parametrize(("status", "allowed"), [(404, True), (403, False), (503, False)])

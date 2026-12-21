@@ -135,8 +135,12 @@ def test_validator_reports_problems(gold_dir):
     assert any("quote not found" in p for p in problems)
 
     missing = gold_dict(documents=[{"filename": "x.pdf", "doc_sha256": "a" * 64}])
+    missing_path = write(gold_dir, missing, "m.json")
+    default_problems = validate_gold_file(missing_path, gold_dir / "markdown")
+    assert not any("is not available locally" in p for p in default_problems)  # markdown is local-only
     assert any(
-        "is not committed" in p for p in validate_gold_file(write(gold_dir, missing, "m.json"), gold_dir / "markdown")
+        "is not available locally" in p
+        for p in validate_gold_file(missing_path, gold_dir / "markdown", require_markdown=True)
     )
 
     unknown = gold_dict(lists={"nope": []})
