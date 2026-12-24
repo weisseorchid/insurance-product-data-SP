@@ -1,0 +1,690 @@
+{
+  "product_id": "urn:C0723-05",
+  "company_key": "C0723",
+  "product_name": "salud_optima_smart",
+  "branches": [
+    "02"
+  ],
+  "source_url": "https://www.axa.es/seguros-de-salud/optima-smart",
+  "document_references": [],
+  "analysis_path": null,
+  "fetched_at": null,
+  "metadata": {
+    "analyzed_at": "2026-12-24T09:34:51.248780+00:00",
+    "analyzer_version": "1.0.0",
+    "quality_flags": {
+      "has_known_quality_issues": false,
+      "untrusted": false,
+      "incomplete_inputs": false
+    },
+    "analysis_provenance": {
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "schema_version": "1.0",
+      "prompt_hash": "101687f9bf23a517d087d63785a0641177d5d15e5adc5d52209cedccd8df78a5",
+      "input_hash": "0f4b551209d652e8d5d0f9c680220804668fdda06fc98ee64deeef3eeea266cc",
+      "markdown_hashes": {
+        "optima_smart_ipid.md": "9d1c294aa4b2d665241c54a1fd799bd5d224f2b3da6660c9b45ed5d569cba801",
+        "optima_smart_nota.md": "862d8cd1f91512a1455836468902fe9777731e46e99387f58145d51cad7ebd0b"
+      },
+      "markdown_files": [
+        "optima_smart_ipid.md",
+        "optima_smart_nota.md"
+      ]
+    }
+  },
+  "analysis": {
+    "product_summary": {
+      "product_type": "Seguro de Salud con Cuadro Médico Concertado",
+      "target_audience": "Particulares (individuales y familiares)",
+      "description_es": "Seguro de asistencia sanitaria por cuadro médico concertado con acceso fácil y rápido a más de 34.000 servicios médicos. Incluye medicina extrahospitalaria a nivel nacional, con modalidades contratables con y sin copagos. No cubre hospitalización ni intervenciones quirúrgicas. Acceso a especialidades médicas, pruebas diagnósticas, tratamientos de fisioterapia, rehabilitación, podología, programas de diagnóstico precoz de enfermedades graves (cáncer de mama, próstata, colon, glaucoma, cardiovasculares, diabetes), salud dental (incluido para embarazadas), orientación médica 24h (telefónica, online, pediátrica, nutricional, psicológica), y protección de pagos por desempleo o incapacidad temporal. Modalidad con copago opcional con límites anuales.",
+      "description_en": "Health insurance with a contracted medical network providing easy and quick access to over 34,000 medical services. Includes extrahospitalary medicine at national level, with options to contract with or without copayments. Does not cover hospitalization or surgical interventions. Access to medical specialties, diagnostic tests, physiotherapy treatments, rehabilitation, podiatry, early diagnosis programs for serious diseases (breast, prostate, colon, glaucoma, cardiovascular, diabetes), dental health (including for pregnant women), 24-hour medical guidance (telephone, online, pediatric, nutritional, psychological), and payment protection in case of unemployment or temporary disability. Optional copayment modality with annual limits.",
+      "key_benefits": [
+        "Acceso a más de 34.000 servicios médicos concertados",
+        "Medicina general, pediatría y especialidades médicas sin hospitalización",
+        "Programas de diagnóstico precoz de enfermedades graves (cáncer de mama, próstata, colon, glaucoma, cardiovasculares, diabetes)",
+        "Salud dental incluido (programa para embarazadas)",
+        "Orientación médica 24h (telefónica, online, pediátrica, nutricional, psicológica)",
+        "Protección de pagos por desempleo o incapacidad temporal (máx. 6 meses)",
+        "Modalidad con y sin copago",
+        "Sin límite de edad para contratación (sujeto a cuestionario de salud)",
+        "Actualización anual de coberturas y tarifas"
+      ],
+      "insurance_company": "AXA SEGUROS GENERALES, S. A. DE SEGUROS Y REASEGUROS",
+      "administrative_code": "C-0723"
+    },
+    "coverages": [
+      {
+        "name": "Medicina General",
+        "category": "basic",
+        "description": "Consultas de medicina general para atención primaria y seguimiento de salud.",
+        "covered_events": [
+          "Consultas médicas de atención primaria"
+        ],
+        "benefits": [
+          "Atención médica en consulta"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Pediatría y Puericultura",
+        "category": "basic",
+        "description": "Consultas pediátricas para seguimiento de salud infantil y puericultura.",
+        "covered_events": [
+          "Consultas pediátricas",
+          "Seguimiento de salud infantil"
+        ],
+        "benefits": [
+          "Atención pediátrica en consulta"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Enfermería",
+        "category": "basic",
+        "description": "Servicios de enfermería para atención y seguimiento de salud.",
+        "covered_events": [
+          "Consultas de enfermería"
+        ],
+        "benefits": [
+          "Atención de enfermería en consulta"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Especialidades Médicas",
+        "category": "basic",
+        "description": "Consultas con especialistas médicos en diversas áreas (alergología, cardiología, dermatología, ginecología, oftalmología, traumatología, urología, etc.).",
+        "covered_events": [
+          "Consultas con especialistas médicos"
+        ],
+        "benefits": [
+          "Atención especializada en consulta"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Podología en Consultorio",
+        "category": "basic",
+        "description": "Consultas y tratamientos podológicos en consultorio.",
+        "covered_events": [
+          "Consultas podológicas"
+        ],
+        "benefits": [
+          "Tratamientos podológicos en consultorio"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Diagnóstico y Tratamiento",
+        "category": "basic",
+        "description": "Servicios y medios de diagnóstico y tratamiento (análisis clínicos, ecografías, radiología, etc.).",
+        "covered_events": [
+          "Pruebas diagnósticas",
+          "Tratamientos médicos"
+        ],
+        "benefits": [
+          "Acceso a pruebas diagnósticas y tratamientos"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Fisioterapia y Rehabilitación Funcional",
+        "category": "basic",
+        "description": "Tratamientos de fisioterapia y rehabilitación funcional del aparato locomotor.",
+        "covered_events": [
+          "Sesiones de fisioterapia",
+          "Rehabilitación funcional"
+        ],
+        "benefits": [
+          "Tratamientos de fisioterapia y rehabilitación"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 180,
+        "conditions": [
+          "Cobertura limitada a 20 sesiones anuales de psicología (incluida en este apartado)"
+        ]
+      },
+      {
+        "name": "Aerosolterapia a Domicilio",
+        "category": "basic",
+        "description": "Tratamientos de aerosolterapia realizados en el domicilio del asegurado.",
+        "covered_events": [
+          "Tratamientos de aerosolterapia"
+        ],
+        "benefits": [
+          "Aerosolterapia a domicilio"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 180,
+        "conditions": []
+      },
+      {
+        "name": "Diagnóstico Precoz de Enfermedades Ginecológicas",
+        "category": "basic",
+        "description": "Programa de diagnóstico precoz de enfermedades ginecológicas.",
+        "covered_events": [
+          "Revisión ginecológica anual",
+          "Pruebas diagnósticas ginecológicas"
+        ],
+        "benefits": [
+          "Detección precoz de enfermedades ginecológicas"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Diagnóstico Precoz del Cáncer de Mama",
+        "category": "basic",
+        "description": "Programa de diagnóstico precoz del cáncer de mama.",
+        "covered_events": [
+          "Mamografías",
+          "Pruebas diagnósticas específicas"
+        ],
+        "benefits": [
+          "Detección precoz del cáncer de mama"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Diagnóstico Precoz del Cáncer de Próstata",
+        "category": "basic",
+        "description": "Programa de diagnóstico precoz del cáncer de próstata.",
+        "covered_events": [
+          "Pruebas diagnósticas específicas"
+        ],
+        "benefits": [
+          "Detección precoz del cáncer de próstata"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Diagnóstico Precoz del Cáncer de Colon",
+        "category": "basic",
+        "description": "Programa de diagnóstico precoz del cáncer de colon.",
+        "covered_events": [
+          "Pruebas diagnósticas específicas"
+        ],
+        "benefits": [
+          "Detección precoz del cáncer de colon"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Diagnóstico Precoz del Glaucoma",
+        "category": "basic",
+        "description": "Programa de diagnóstico precoz del glaucoma.",
+        "covered_events": [
+          "Pruebas diagnósticas oftalmológicas específicas"
+        ],
+        "benefits": [
+          "Detección precoz del glaucoma"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 180,
+        "conditions": []
+      },
+      {
+        "name": "Diagnóstico Precoz de Enfermedades Cardiovasculares",
+        "category": "basic",
+        "description": "Programa de diagnóstico precoz de enfermedades cardiovasculares.",
+        "covered_events": [
+          "Pruebas diagnósticas cardiovasculares"
+        ],
+        "benefits": [
+          "Detección precoz de enfermedades cardiovasculares"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Diagnóstico Precoz de la Diabetes",
+        "category": "basic",
+        "description": "Programa de diagnóstico precoz de la diabetes.",
+        "covered_events": [
+          "Pruebas diagnósticas específicas"
+        ],
+        "benefits": [
+          "Detección precoz de la diabetes"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Programa de Salud Dental",
+        "category": "basic",
+        "description": "Programa de salud dental que incluye revisiones y tratamientos básicos.",
+        "covered_events": [
+          "Revisión dental anual",
+          "Tratamientos dentales básicos"
+        ],
+        "benefits": [
+          "Atención dental básica"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Programa de Salud Dental para Embarazadas",
+        "category": "basic",
+        "description": "Programa de salud dental específico para mujeres embarazadas.",
+        "covered_events": [
+          "Revisión dental durante el embarazo"
+        ],
+        "benefits": [
+          "Atención dental para embarazadas"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Protección de Pagos",
+        "category": "basic",
+        "description": "Cobertura que protege al asegurado en caso de desempleo o incapacidad temporal, con un máximo de 6 meses de cobertura.",
+        "covered_events": [
+          "Desempleo",
+          "Incapacidad temporal"
+        ],
+        "benefits": [
+          "Cobertura económica por desempleo o incapacidad temporal (máx. 6 meses)"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Orientación Médica Telefónica 24h",
+        "category": "basic",
+        "description": "Servicio de orientación médica telefónica disponible las 24 horas del día.",
+        "covered_events": [
+          "Consultas médicas telefónicas"
+        ],
+        "benefits": [
+          "Asesoramiento médico telefónico 24h"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Orientación Pediátrica Telefónica 24h",
+        "category": "basic",
+        "description": "Servicio de orientación pediátrica telefónica disponible las 24 horas del día.",
+        "covered_events": [
+          "Consultas pediátricas telefónicas"
+        ],
+        "benefits": [
+          "Asesoramiento pediátrico telefónico 24h"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Orientación Médica Online",
+        "category": "basic",
+        "description": "Servicio de orientación médica a través de plataforma online.",
+        "covered_events": [
+          "Consultas médicas online"
+        ],
+        "benefits": [
+          "Asesoramiento médico online"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Asistencia Psicológica Telefónica",
+        "category": "basic",
+        "description": "Servicio de asistencia psicológica telefónica.",
+        "covered_events": [
+          "Consultas psicológicas telefónicas"
+        ],
+        "benefits": [
+          "Asesoramiento psicológico telefónico"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Límite de 20 sesiones anuales"
+        ]
+      },
+      {
+        "name": "Orientación Nutricional Telefónica",
+        "category": "basic",
+        "description": "Servicio de orientación nutricional telefónica.",
+        "covered_events": [
+          "Consultas nutricionales telefónicas"
+        ],
+        "benefits": [
+          "Asesoramiento nutricional telefónico"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Psicología",
+        "category": "basic",
+        "description": "Sesiones de psicología con límite anual.",
+        "covered_events": [
+          "Sesiones de psicología"
+        ],
+        "benefits": [
+          "Tratamientos psicológicos"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 180,
+        "conditions": [
+          "Límite de 20 sesiones anuales"
+        ]
+      },
+      {
+        "name": "Cobertura Dental (Opcional)",
+        "category": "optional",
+        "description": "Cobertura dental opcional que incluye acceso a red de servicios odontológicos con precios reducidos.",
+        "covered_events": [
+          "Tratamientos dentales",
+          "Revisión dental"
+        ],
+        "benefits": [
+          "Atención dental con red de profesionales concertados"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Tarifas y red de profesionales disponibles en www.axa.es/seguros-salud-dental"
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "description": "Todas las enfermedades, lesiones, defectos o deformidades y sus secuelas preexistentes a la inclusión del Asegurado en la Póliza, salvo que hayan sido declaradas y no excluidas expresamente por AXA.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "La asistencia urgente de cualquier tipo vital o no vital, tanto en régimen hospitalario como ambulatorio y/o domiciliario.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Cualquier ingreso en clínica u hospital; urgente o programado (tanto en régimen de internamiento como en hospital de día y/o ambulante), asistencia médica y quirúrgica facilitada durante el mismo, así como las pruebas diagnósticas, tratamientos que se deriven de dicha hospitalización y cualquier otro gasto a consecuencia del mismo.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Cualquier acto médico que no sea realizado en la propia consulta del facultativo o bien que comporte la actuación del servicio de Anestesia y/o utilización de quirófano o sala, así como la radiología intervencionista, tratamiento del dolor y los estudios preoperatorios.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "El importe de cualquier tipo de producto farmacéutico, así como los costes derivados de su transporte, almacenado y/o conservación. Se excluyen también las vacunas y en caso de procesos alérgicos, los extractos.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Los tratamientos con fines preventivos, cualquier tratamiento con fines estéticos, esclerosis de varices, tratamientos e infiltraciones de Cirugía Estética y/o las secuelas derivadas de los mismos.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Las consultas y tratamientos odontológicos (excepto los incluidos en el programa de salud dental básico y la cobertura dental opcional).",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Los tratamientos de diálisis y hemodiálisis.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Los estudios hemodinámicos, estudios polisomnográficos y los realizados mediante endoscopia/fibroendoscopia.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Los tratamientos de poliquimioterapia y/o radioterapia, así como los tratamientos con isótopos radioactivos y la Tomografía por Emisión de Positrones (PET).",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "El diagnóstico de la esterilidad o infertilidad y su tratamiento (incluida la histerosalpingografía e histeroscopia diagnóstica) en ambos sexos, así como la interrupción voluntaria del embarazo y pruebas diagnósticas relacionadas con dicha interrupción.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Los estudios del mapa genético y la medicina genómica, además del estudio, diagnóstico y tratamiento de la disfunción eréctil.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Todo lo relacionado con la estimulación precoz, psicoanálisis, hipnosis, psicoterapia individual o en grupo, test psicológicos, narcolepsia y curas de reposo o sueño.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "El tratamiento y rehabilitación en régimen ambulatorio del alcoholismo, tabaquismo, drogadicción, intento de suicidio, así como autolesiones.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Las técnicas médicas y el uso de aparatos necesarios para la realización de las mismas que no hayan sido incorporadas en las Condiciones Especiales o Particulares de la póliza contratada.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Cualquier tratamiento de fisioterapia y/o rehabilitación que no sea específicamente del aparato locomotor.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Los gastos a consecuencia de revisiones o tratamientos preventivos, salvo los especificados en las Condiciones Particulares de la póliza.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Los tratamientos de medicina complementaria o alternativa, tales como homeopatía, acupuntura, naturopatía, quiropráctica, osteopatía y/o mesoterapia.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Los traslados en cualquier vehículo sanitario y/o medio de transporte a los centros hospitalarios y/o médicos, tanto de ida como de vuelta.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Las asistencias en asilos, residencias, balnearios y similares, los tratamientos balneoterápicos o hidroterápicos, aunque sean prescritos por facultativos.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Los tratamientos dietéticos y médicos en régimen ambulatorio para adelgazar o engordar, así como el tratamiento de la anorexia, de otras alteraciones de la conducta alimentaria y el tratamiento del sobrepeso y la obesidad.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Cualquier tipo de procedimiento mediante láser, utilización de radiofrecuencia, así como la corrección quirúrgica por problemas de refracción ocular.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Las prótesis de cualquier tipo, las piezas anatómicas ortopédicas, fijadores externos, material de osteosíntesis, el coste de las gafas, lentillas y/o prótesis auditivas, medias de compresión elástica, suspensorios, tobilleras, fajas, corsés, cabestrillos y otros métodos de inmovilización o cualquier otro tipo de material ortopédico.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Las enfermedades o lesiones derivadas de la práctica profesional de cualquier deporte, de la participación en apuestas o competiciones, y de la práctica como aficionado o profesional de actividades de alto riesgo.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Enfermedades y accidentes que sean a consecuencia de guerras, terrorismo, movimientos sísmicos, tumultos, riñas, inundaciones, epidemias, erupciones volcánicas, así como las consecuencias directas e indirectas de reacción o radiación nuclear y cualquier otro fenómeno de carácter catastrófico.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Cualquier acto médico que sea a consecuencia de enfermedades y/o accidentes profesionales y laborales, así como los necesarios para el total restablecimiento de las lesiones y secuelas sufridas a consecuencia de los mismos.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Cualquier acto médico que sea a consecuencia de accidentes de tráfico cubiertos por el seguro obligatorio de responsabilidad civil en la circulación de vehículos.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Todas las enfermedades y/o accidentes derivadas de la actividad profesional.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Los accidentes sufridos en estado de embriaguez o bajo los efectos de drogas o estupefacientes, o a consecuencia de acciones delictivas propias, riñas, imprudencia o negligencia grave establecidas judicialmente.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Las pruebas de laboratorio de determinaciones inmunológicas con finalidad predictiva, todo tipo de determinaciones genéticas, así como las pruebas diagnósticas realizadas con fines cosméticos.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Las pruebas de detección precoz de enfermedades congénitas.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Análisis y otras exploraciones que sean necesarias para la expedición de certificados, emisión de informes y la entrega de cualquier tipo de certificado médico que no tenga una clara función asistencial.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Cualquier asistencia urgente o programada en centros de la red de utilización pública que no estén expresamente incluidos en la cartera de servicios de AXA.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "La atención médica prestada en el contexto de disciplinas que no estén incluidas en la lista de especialidades oficial, vigente y publicada por los Ministerios de Sanidad.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Cualquier acto médico no prescrito por un facultativo del Cuadro Médico de AXA.",
+        "category": "General",
+        "legal_reference": null
+      }
+    ],
+    "limits_and_restrictions": [
+      {
+        "coverage_name": "Fisioterapia y Rehabilitación Funcional",
+        "limit_type": "sessions_per_year",
+        "limit_value": "20 sesiones anuales (incluye psicología)",
+        "conditions": "Límite aplicable a psicología y fisioterapia/rehabilitación del aparato locomotor"
+      },
+      {
+        "coverage_name": "Copago (Modalidad con Copago)",
+        "limit_type": "annual_limit_per_insured",
+        "limit_value": "250€",
+        "conditions": "Límite anual por asegurado para copagos. Modalidad con copago opcional."
+      },
+      {
+        "coverage_name": "Protección de Pagos",
+        "limit_type": "maximum_duration",
+        "limit_value": "6 meses",
+        "conditions": "Cobertura por desempleo o incapacidad temporal con máximo de 6 meses"
+      }
+    ],
+    "obligations": {
+      "general_obligations": [
+        "Declarar con exactitud la información solicitada para evaluar el riesgo en el cuestionario de salud (telefónico o digital).",
+        "Comunicar por escrito cualquier modificación de la información declarada durante la vigencia del contrato.",
+        "Comunicar a AXA Seguros el cambio de domicilio habitual por escrito.",
+        "Firmar y devolver el contrato de seguro a AXA Seguros Generales.",
+        "Abonar el precio del seguro en el momento de la contratación.",
+        "Pagar las primas en los vencimientos correspondientes (fraccionamiento posible según modalidad).",
+        "Cumplir con los plazos de notificación para oponerse a la prórroga del contrato (1 mes de preaviso)."
+      ],
+      "claim_notification_deadline_days": null,
+      "claim_obligations": [
+        "Comunicar a AXA Seguros tan pronto como sea posible el cambio de domicilio habitual.",
+        "En caso de siniestro, seguir los procedimientos establecidos por AXA para la gestión de reclamaciones."
+      ]
+    },
+    "contract_terms": {
+      "duration": "Anual con renovación automática",
+      "renewal_type": "automatic",
+      "cancellation_notice_days_policyholder": 30,
+      "cancellation_notice_days_insurer": 60,
+      "termination_causes": [
+        "Dolo o mala fe del asegurado",
+        "Falta de pago de la prima",
+        "Incumplimiento de obligaciones contractuales",
+        "Rescisión por parte del tomador con preaviso de 1 mes",
+        "Rescisión por parte de AXA con preaviso de 2 meses (en casos de pacto expreso)"
+      ],
+      "payment_method": "Domiciliación bancaria obligatoria (en todos los casos)",
+      "payment_frequency": [
+        "mensual",
+        "trimestral",
+        "semestral",
+        "anual"
+      ]
+    },
+    "pricing": {
+      "base_premium": null,
+      "copay_info": "Modalidad con copago opcional. Copagos aplicables: Visitas de Asistencia Primaria (6€), Visita de especialidades (10€), Enfermería/sesiones de fisioterapia (6€), Pruebas de diagnóstico complejas (40€), Resto de pruebas de diagnóstico (10€), Resto de actos médicos (10€). Límite anual de copagos: 250€ por asegurado.",
+      "pricing_factors": [
+        "Edad del asegurado",
+        "Código postal del asegurado",
+        "Modalidad contratada (con/sin copago)",
+        "Tramo de edad actuarial"
+      ],
+      "discounts": [
+        "Descuento del 2% para pago trimestral",
+        "Descuento del 4% para pago semestral",
+        "Descuento del 6% para pago anual"
+      ]
+    },
+    "geographic_coverage": {
+      "primary_territory": "España",
+      "worldwide_coverage": null,
+      "special_conditions_abroad": "No aplica (cobertura limitada a España)"
+    },
+    "source_documents": [
+      {
+        "filename": "optima_smart_ipid.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "optima_smart_nota.md",
+        "document_type": "general_conditions",
+        "extraction_confidence": 1.0
+      }
+    ]
+  }
+}

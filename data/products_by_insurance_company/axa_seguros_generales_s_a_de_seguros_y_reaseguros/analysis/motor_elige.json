@@ -1,0 +1,695 @@
+{
+  "product_id": "urn:C0723-01",
+  "company_key": "C0723",
+  "product_name": "motor_elige",
+  "branches": [
+    "03",
+    "10"
+  ],
+  "source_url": "https://www.axa.es/seguros-coche/terceros",
+  "document_references": [],
+  "analysis_path": null,
+  "fetched_at": null,
+  "metadata": {
+    "analyzed_at": "2026-12-24T09:32:21.326028+00:00",
+    "analyzer_version": "1.0.0",
+    "quality_flags": {
+      "has_known_quality_issues": false,
+      "untrusted": false,
+      "incomplete_inputs": false
+    },
+    "analysis_provenance": {
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "schema_version": "1.0",
+      "prompt_hash": "101687f9bf23a517d087d63785a0641177d5d15e5adc5d52209cedccd8df78a5",
+      "input_hash": "71b45aeb9641a967d12400465648114d77ee183e18ca1e9b77490d287323bc64",
+      "markdown_hashes": {
+        "motor_elige_ipid.md": "adfcc6a306039f3f29fb82e4bc39d3d6f4652d442419c78869bbeeb41713e985",
+        "motor_elige_nota.md": "12db4c2f911dec6219048c3da611e80560d0cd931c0b1f56a63bdc8affab4105"
+      },
+      "markdown_files": [
+        "motor_elige_ipid.md",
+        "motor_elige_nota.md"
+      ]
+    }
+  },
+  "analysis": {
+    "product_summary": {
+      "product_type": "Seguro de Automóviles",
+      "target_audience": "Particulares (turismos para uso particular)",
+      "description_es": "Seguro de automóviles que cubre la responsabilidad civil del conductor por hechos de la circulación con un turismo o derivado de turismo para uso particular. Ofrece modalidades desde Terceros Básico hasta Todo Riesgo, con coberturas básicas y opcionales para el vehículo, conductor y ocupantes. Incluye garantías como responsabilidad civil obligatoria y voluntaria, asistencia en carretera, protección jurídica, accidentes personales, robo, incendio, daños propios, lunas, y opciones como vehículo de sustitución, libre elección de taller, protección al ciclista, y garantías para vehículos eléctricos.",
+      "description_en": "Car insurance covering the driver's civil liability for traffic-related incidents with a private-use car or derived from private-use cars. Offers modalities from Basic Third Party to All Risks, with basic and optional coverages for the vehicle, driver, and occupants. Includes guarantees such as mandatory and voluntary civil liability, roadside assistance, legal protection, personal accidents, theft, fire, own damage, glass, and options like replacement vehicle, free choice of workshop, cyclist protection, and guarantees for electric vehicles.",
+      "key_benefits": [
+        "Responsabilidad civil obligatoria y voluntaria",
+        "Asistencia en carretera en diferentes modalidades",
+        "Protección jurídica para defensa penal y reclamación de daños",
+        "Accidentes personales del conductor con capitales hasta 50.000€",
+        "Coberturas opcionales como robo, incendio, daños propios, lunas, y protección al ciclista",
+        "Opciones de franquicia en daños propios",
+        "Garantías para vehículos eléctricos (ECO-KIT)",
+        "Vehículo de sustitución y libre elección de taller",
+        "Cobertura en el Espacio Económico Europeo y países adheridos al Convenio Multilateral de Garantía"
+      ],
+      "insurance_company": "AXA SEGUROS GENERALES, S. A. DE SEGUROS Y REASEGUROS",
+      "administrative_code": "C-0723"
+    },
+    "coverages": [
+      {
+        "name": "Responsabilidad civil obligatoria",
+        "category": "basic",
+        "description": "Cobertura obligatoria por ley que cubre los daños a terceros en personas y bienes causados por el vehículo asegurado durante la circulación.",
+        "covered_events": [
+          "Daños a terceros en personas y bienes durante la circulación del vehículo asegurado"
+        ],
+        "benefits": [
+          "Indemnización por daños a terceros según límites legales (70 millones de euros por accidente en daños personales y 15 millones en daños a bienes)"
+        ],
+        "capital_or_limit": "70.000.000€ por accidente en daños personales / 15.000.000€ por accidente en daños a bienes",
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Responsabilidad civil voluntaria",
+        "category": "basic",
+        "description": "Cobertura que amplía la responsabilidad civil obligatoria para cubrir daños a terceros por encima de los límites legales.",
+        "covered_events": [
+          "Daños a terceros en personas y bienes durante la circulación del vehículo asegurado"
+        ],
+        "benefits": [
+          "Indemnización por daños a terceros por encima de los límites legales"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Asistencia en carretera Estándar",
+        "category": "basic",
+        "description": "Servicio de asistencia en carretera para el vehículo asegurado, incluyendo remolque, reparación in situ, transporte de pasajeros y envío de piezas.",
+        "covered_events": [
+          "Averías o accidentes que impidan la circulación del vehículo asegurado"
+        ],
+        "benefits": [
+          "Remolque del vehículo a taller o lugar seguro",
+          "Reparación in situ si es posible",
+          "Transporte de pasajeros a destino o lugar de alojamiento",
+          "Envío de piezas de repuesto si es necesario",
+          "Asistencia en España y Andorra"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Asistencia en carretera Completa",
+        "category": "optional",
+        "description": "Ampliación de la asistencia en carretera con cobertura más amplia, incluyendo servicios adicionales y mayor límite de prestaciones.",
+        "covered_events": [
+          "Averías o accidentes que impidan la circulación del vehículo asegurado"
+        ],
+        "benefits": [
+          "Remolque del vehículo a taller o lugar seguro",
+          "Reparación in situ si es posible",
+          "Transporte de pasajeros a destino o lugar de alojamiento",
+          "Envío de piezas de repuesto si es necesario",
+          "Asistencia en España y Andorra"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Asistencia en carretera Extranjero",
+        "category": "optional",
+        "description": "Ampliación de la asistencia en carretera para cobertura en el extranjero, incluyendo países del Espacio Económico Europeo y Marruecos.",
+        "covered_events": [
+          "Averías o accidentes que impidan la circulación del vehículo asegurado en el extranjero"
+        ],
+        "benefits": [
+          "Remolque del vehículo a taller o lugar seguro",
+          "Reparación in situ si es posible",
+          "Transporte de pasajeros a destino o lugar de alojamiento",
+          "Envío de piezas de repuesto si es necesario",
+          "Asistencia en Marruecos, Países del Espacio Económico Europeo y Países integrantes del Convenio Inter-Bureaux"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Protección Jurídica",
+        "category": "basic",
+        "description": "Cobertura que incluye defensa penal y fianzas, así como reclamación de daños para el contratante, conductor y/o propietario.",
+        "covered_events": [
+          "Reclamaciones judiciales o extrajudiciales derivadas de accidentes de tráfico",
+          "Defensa penal por infracciones de tráfico"
+        ],
+        "benefits": [
+          "Defensa penal y fianzas hasta 1.200€ para abogado de elección del asegurado",
+          "Reclamación de daños a terceros responsables"
+        ],
+        "capital_or_limit": "1.200€ para defensa con abogado de elección",
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Accidentes personales del conductor",
+        "category": "basic",
+        "description": "Cobertura que proporciona capitales en caso de fallecimiento o invalidez del conductor, así como gastos de asistencia sanitaria.",
+        "covered_events": [
+          "Accidentes de tráfico que causen fallecimiento o invalidez al conductor"
+        ],
+        "benefits": [
+          "Capital en caso de fallecimiento hasta 50.000€",
+          "Capital en caso de invalidez hasta 50.000€",
+          "Gastos de asistencia sanitaria (hasta 3 millones de euros en centros concertados y 6.000€ en centros de libre elección)"
+        ],
+        "capital_or_limit": "50.000€ por fallecimiento / 50.000€ por invalidez / 3.000.000€ en centros concertados / 6.000€ en centros de libre elección",
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Reparación y sustitución de lunas",
+        "category": "basic",
+        "description": "Cobertura para reparación o sustitución de lunas del vehículo asegurado.",
+        "covered_events": [
+          "Rotura o daño en lunas del vehículo asegurado"
+        ],
+        "benefits": [
+          "Reparación o sustitución de lunas"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Robo del vehículo",
+        "category": "basic",
+        "description": "Cobertura que indemniza al asegurado en caso de sustracción total o parcial del vehículo asegurado.",
+        "covered_events": [
+          "Sustracción total o parcial del vehículo asegurado"
+        ],
+        "benefits": [
+          "Indemnización por el valor del vehículo según condiciones de la póliza"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Incendio del vehículo",
+        "category": "basic",
+        "description": "Cobertura que indemniza al asegurado en caso de daños al vehículo asegurado por incendio.",
+        "covered_events": [
+          "Daños al vehículo asegurado por incendio"
+        ],
+        "benefits": [
+          "Indemnización por los daños causados por incendio"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Daños propios",
+        "category": "basic",
+        "description": "Cobertura para reparación de daños al vehículo asegurado por accidente, con o sin franquicia.",
+        "covered_events": [
+          "Daños al vehículo asegurado por accidente de tráfico"
+        ],
+        "benefits": [
+          "Reparación del vehículo asegurado",
+          "Indemnización por pérdida total si el coste de reparación supera el valor del vehículo"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Aplicable en modalidad Todo Riesgo con o sin franquicia"
+        ]
+      },
+      {
+        "name": "Colisión con animales cinegéticos",
+        "category": "optional",
+        "description": "Cobertura para reparación de daños al vehículo asegurado por colisión con animales cinegéticos.",
+        "covered_events": [
+          "Colisión con animales cinegéticos en la vía pública"
+        ],
+        "benefits": [
+          "Reparación de los daños causados al vehículo"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Doble capital por fallecimiento de ambos cónyuges",
+        "category": "optional",
+        "description": "Ampliación de la cobertura de accidentes personales para proporcionar doble capital en caso de fallecimiento de ambos cónyuges asegurados.",
+        "covered_events": [
+          "Fallecimiento de ambos cónyuges en un accidente de tráfico"
+        ],
+        "benefits": [
+          "Capital adicional por fallecimiento de ambos cónyuges"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Vehículo de sustitución",
+        "category": "optional",
+        "description": "Cobertura que proporciona un vehículo de sustitución durante la reparación del vehículo asegurado.",
+        "covered_events": [
+          "Reparación del vehículo asegurado tras un siniestro cubierto"
+        ],
+        "benefits": [
+          "Vehículo de sustitución durante la reparación"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Libre elección de taller",
+        "category": "optional",
+        "description": "Opción para que el asegurado pueda elegir libremente el taller donde reparar el vehículo asegurado.",
+        "covered_events": [
+          "Reparación del vehículo asegurado tras un siniestro cubierto"
+        ],
+        "benefits": [
+          "Libertad para elegir taller de reparación"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Protección al ciclista",
+        "category": "optional",
+        "description": "Garantías especiales para el conductor cuando practica bicicleta, cubriendo accidentes sufridos como ciclista.",
+        "covered_events": [
+          "Accidentes sufridos por el conductor mientras practica ciclismo"
+        ],
+        "benefits": [
+          "Cobertura de accidentes personales como ciclista"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Recurso de multas",
+        "category": "optional",
+        "description": "Cobertura para recurrir multas de tráfico impuestas al asegurado.",
+        "covered_events": [
+          "Multas de tráfico impuestas al asegurado"
+        ],
+        "benefits": [
+          "Asistencia legal para recurrir multas"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Retirada del carnet",
+        "category": "optional",
+        "description": "Cobertura para defensa legal en caso de retirada del carnet de conducir.",
+        "covered_events": [
+          "Retirada del carnet de conducir del asegurado"
+        ],
+        "benefits": [
+          "Asistencia legal para defensa en caso de retirada del carnet"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Vehículo eléctrico (ECO-KIT)",
+        "category": "optional",
+        "description": "Garantías especiales para vehículos eléctricos, incluyendo asistencia específica y cobertura para componentes eléctricos.",
+        "covered_events": [
+          "Averías o accidentes en vehículos eléctricos"
+        ],
+        "benefits": [
+          "Asistencia específica para vehículos eléctricos",
+          "Cobertura para componentes eléctricos"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      }
+    ],
+    "exclusions": [
+      {
+        "description": "Daños causados dolosamente con el vehículo o al vehículo por el contratante, asegurado o conductor, salvo que el daño haya sido causado en estado de necesidad.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Riesgos cubiertos por el Consorcio de Compensación de Seguros.",
+        "category": "General",
+        "legal_reference": "Real Decreto Legislativo 7/2004"
+      },
+      {
+        "description": "Daños derivados de hechos que no tengan la consideración legal de hecho de la circulación.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Daños que se produzcan hallándose el conductor asegurado bajo la influencia de bebidas alcohólicas o de drogas tóxicas, estupefacientes o sustancias psicotrópicas.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Daños sufridos por el vehículo asegurado, por las cosas en él transportadas, ni por los bienes de los que resulten titulares el contratante, asegurado, propietario, conductor, así como los del cónyuge o los parientes hasta tercer grado de consanguinidad o afinidad de los anteriores.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Responsabilidad civil derivada de daños o lesiones causados por un remolque acoplado al vehículo asegurado cuyo peso sea superior a 750 Kg.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Daños causados en los remolques y/o caravanas arrastradas por el vehículo asegurado.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Averías mecánicas, reparaciones o reposiciones ocasionadas por el transcurso del tiempo, la antigüedad del vehículo o el desgaste por uso normal del vehículo asegurado.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Los daños y perjuicios ocasionados por las lesiones o fallecimiento del conductor del vehículo causante del accidente.",
+        "category": "Seguro obligatorio",
+        "legal_reference": "Real Decreto Legislativo 8/2004, artículo 5"
+      },
+      {
+        "description": "Los daños en los bienes sufridos por el vehículo asegurado, por las cosas en él transportadas ni por los bienes de los que resulten titulares el tomador, el asegurado, el propietario o el conductor, así como los del cónyuge o los parientes hasta el tercer grado de consanguinidad o afinidad de los anteriores.",
+        "category": "Seguro obligatorio",
+        "legal_reference": "Real Decreto Legislativo 8/2004, artículo 5"
+      },
+      {
+        "description": "Quienes sufrieran daños con motivo de la circulación del vehículo causante, si hubiera sido robado.",
+        "category": "Seguro obligatorio",
+        "legal_reference": "Real Decreto Legislativo 8/2004, artículo 5"
+      },
+      {
+        "description": "Los causados dolosamente con el vehículo o al vehículo por el Tomador, el Asegurado o por el Conductor, salvo que el daño haya sido causado en estado de necesidad.",
+        "category": "Seguro voluntario",
+        "legal_reference": null
+      },
+      {
+        "description": "Aquellos que se produzcan hallándose el Conductor asegurado bajo la influencia de bebidas alcohólicas o de drogas tóxicas, estupefacientes o sustancias psicotrópicas.",
+        "category": "Seguro voluntario",
+        "legal_reference": null
+      },
+      {
+        "description": "Los producidos con ocasión de ser conducido el vehículo asegurado por una persona que carezca de permiso o licencia o haya quebrantado la condena de anulación o retirada del mismo, con excepción de los derechos que para el Asegurado se deriven de la cobertura de robo cuando esté amparada por la Póliza.",
+        "category": "Seguro voluntario",
+        "legal_reference": null
+      },
+      {
+        "description": "Los menores de 26 años que vayan a conducir el vehículo asegurado, aún en el caso de que sea de forma ocasional, deben estar expresamente declarados e identificados en el contrato.",
+        "category": "Seguro voluntario",
+        "legal_reference": null
+      },
+      {
+        "description": "Los que se produzcan cuando el Tomador, el Asegurado o el Conductor hubiesen infringido las disposiciones reglamentarias en cuanto a requisitos y número de personas transportadas, peso o medida de las cosas o animales que pudieran transportar o forma de acondicionarlas, siempre que la infracción haya sido la causa determinante de la producción del accidente.",
+        "category": "Seguro voluntario",
+        "legal_reference": null
+      },
+      {
+        "description": "Los derivados de la celebración de pruebas deportivas, carreras, apuestas, desafíos, manifestaciones deportivas, entrenamiento, autorizados o no, con vehículos a motor en circuitos especialmente destinados al efecto o habilitados para dichas pruebas.",
+        "category": "Seguro voluntario",
+        "legal_reference": null
+      },
+      {
+        "description": "La responsabilidad por daños causados al vehículo y a las cosas transportadas en el vehículo.",
+        "category": "Responsabilidad civil voluntaria",
+        "legal_reference": null
+      },
+      {
+        "description": "Los daños y perjuicios causados en los bienes de los que resulten titulares el Tomador de Seguro, el Asegurado, el Conductor, cónyuge, ascendientes y descendientes, las personas vinculadas al Tomador del Seguro, Asegurado o del Conductor hasta el tercer grado de consanguinidad o afinidad, siempre y cuando convivan habitualmente con ellos y a sus expensas.",
+        "category": "Responsabilidad civil voluntaria",
+        "legal_reference": null
+      },
+      {
+        "description": "La Responsabilidad Civil contractual.",
+        "category": "Responsabilidad civil voluntaria",
+        "legal_reference": null
+      },
+      {
+        "description": "Los daños causados por el vehículo asegurado, cuando éste sea conducido por una persona menor de 26 años, a menos que esté expresamente designado en la póliza.",
+        "category": "Responsabilidad civil voluntaria",
+        "legal_reference": null
+      },
+      {
+        "description": "La Responsabilidad Civil derivada de daños o lesiones causados por un remolque acoplado al vehículo asegurado cuyo peso sea superior a 750 Kg.",
+        "category": "Responsabilidad civil voluntaria",
+        "legal_reference": null
+      },
+      {
+        "description": "Los accidentes resultantes de acto delictivo o estando el Conductor bajo la influencia de bebidas alcohólicas o drogas tóxicas, estupefacientes o sustancias psicotrópicas y las derivadas de influencias psíquicas.",
+        "category": "Accidentes personales",
+        "legal_reference": null
+      },
+      {
+        "description": "Aquellos gastos que constituyan la imposición de una multa o sanción personal, de las personas garantizadas por esta cobertura.",
+        "category": "Protección jurídica",
+        "legal_reference": null
+      },
+      {
+        "description": "La ausencia de comunicación fehaciente del profesional elegido o la comunicación realizada una vez que se han originado los gastos, para la defensa y/o reclamación de los daños y perjuicios de las personas aseguradas mediante esta cobertura.",
+        "category": "Protección jurídica",
+        "legal_reference": null
+      },
+      {
+        "description": "Los gastos causados por la defensa de conductores menores de 26 años del vehículo asegurado que no estén expresamente declarados en la Póliza.",
+        "category": "Protección jurídica",
+        "legal_reference": null
+      },
+      {
+        "description": "Los daños causados por los objetos transportados o con motivo de la carga o descarga de los mismos.",
+        "category": "Daños propios",
+        "legal_reference": null
+      },
+      {
+        "description": "Los daños que afecten exclusivamente a los neumáticos (cubiertas y cámaras) y aquellos que sean debidos a pinchazos, reventones, desgastes naturales y similares.",
+        "category": "Daños propios",
+        "legal_reference": null
+      },
+      {
+        "description": "Los daños causados o sufridos en los accesorios extras u opcionales del vehículo asegurado, salvo que hayan sido expresamente declarados en esta Póliza.",
+        "category": "Daños propios",
+        "legal_reference": null
+      },
+      {
+        "description": "Los daños causados por el vehículo asegurado, cuando éste sea conducido por una persona menor de 26 años, a menos que esté expresamente designado en la póliza.",
+        "category": "Daños propios",
+        "legal_reference": null
+      },
+      {
+        "description": "Los daños que afecten exclusivamente a los neumáticos (cubiertas y cámaras).",
+        "category": "Incendio",
+        "legal_reference": null
+      },
+      {
+        "description": "El remolque, caravana o accesorios salvo que estén expresamente garantizados en el contrato.",
+        "category": "Incendio",
+        "legal_reference": null
+      },
+      {
+        "description": "La sustracción o daños producidos en partes no fijas del vehículo, tales como portaequipajes, porta esquíes, estabilizadores y barras antivuelco de cualquier tipo, así como a los accesorios extras u opcionales, salvo que estén expresamente declarados en la póliza.",
+        "category": "Robo",
+        "legal_reference": null
+      },
+      {
+        "description": "La sustracción, hurto de uso y robo de los remolques y caravanas arrastrados por el vehículo asegurado.",
+        "category": "Robo",
+        "legal_reference": null
+      },
+      {
+        "description": "Las sustracciones que no sean denunciadas a la Autoridad competente.",
+        "category": "Robo",
+        "legal_reference": null
+      },
+      {
+        "description": "Los simples desperfectos, rayados de las ópticas, tulipas, espejos y lunas ocasionados por el transcurso del tiempo, la antigüedad del vehículo o el simple desgaste por uso normal o deficiente conservación del vehículo asegurado.",
+        "category": "Lunas",
+        "legal_reference": null
+      },
+      {
+        "description": "Los desperfectos y roturas de otros objetos no previstos en la cobertura (cristales, ópticas, tulipas de vidrio o plástico, espejos exteriores o interiores).",
+        "category": "Lunas",
+        "legal_reference": null
+      },
+      {
+        "description": "La asistencia en un vehículo distinto al indicado en la póliza.",
+        "category": "Asistencia en carretera",
+        "legal_reference": null
+      },
+      {
+        "description": "Los gastos de desplazamiento de las personas aseguradas ya previstos por las mismas normalmente (billetes de tren, avión, travesías marítimas, peajes, carburantes para el vehículo, etc.).",
+        "category": "Asistencia en carretera",
+        "legal_reference": null
+      },
+      {
+        "description": "Los gastos derivados del coste de las piezas que, eventualmente fuera necesario sustituir.",
+        "category": "Asistencia en carretera",
+        "legal_reference": null
+      },
+      {
+        "description": "La participación en competiciones deportivas.",
+        "category": "Asistencia en carretera",
+        "legal_reference": null
+      },
+      {
+        "description": "Cualquier otra circunstancia que no se derive de un accidente o avería cubierto por la póliza.",
+        "category": "Asistencia en carretera",
+        "legal_reference": null
+      },
+      {
+        "description": "Para la asistencia en carretera y grúa Estándar está excluido el remolcaje por pinchazo, falta de aire en las ruedas, falta de combustible o combustible erróneo.",
+        "category": "Asistencia en carretera",
+        "legal_reference": null
+      },
+      {
+        "description": "Para la asistencia en carretera y grúa en el Extranjero está excluido el remolcaje por falta de aire en las ruedas, falta de combustible o combustible erróneo.",
+        "category": "Asistencia en carretera",
+        "legal_reference": null
+      }
+    ],
+    "limits_and_restrictions": [
+      {
+        "coverage_name": "Accidentes personales del conductor",
+        "limit_type": "maximum_amount",
+        "limit_value": "50.000€ por fallecimiento / 50.000€ por invalidez",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Accidentes personales del conductor",
+        "limit_type": "maximum_amount",
+        "limit_value": "3.000.000€ en centros concertados / 6.000€ en centros de libre elección",
+        "conditions": "Gastos de asistencia sanitaria"
+      },
+      {
+        "coverage_name": "Protección Jurídica",
+        "limit_type": "maximum_amount",
+        "limit_value": "1.200€",
+        "conditions": "Para defensa con abogado de elección del asegurado"
+      },
+      {
+        "coverage_name": "Responsabilidad civil obligatoria",
+        "limit_type": "maximum_amount",
+        "limit_value": "70.000.000€ por accidente en daños personales / 15.000.000€ por accidente en daños a bienes",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Daños propios",
+        "limit_type": "deductible",
+        "limit_value": "Franquicia (cantidad a cargo del asegurado en cada daño)",
+        "conditions": "Aplicable en modalidad Todo Riesgo con franquicia"
+      },
+      {
+        "coverage_name": "Asistencia en carretera",
+        "limit_type": "geographic_scope",
+        "limit_value": "España y Andorra (modalidades Estándar y Completa) / Marruecos, Países del Espacio Económico Europeo y Países integrantes del Convenio Inter-Bureaux (modalidad Extranjero)",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Garantías básicas",
+        "limit_type": "geographic_scope",
+        "limit_value": "Todos los países del Espacio Económico Europeo y Estados adheridos al Convenio Multilateral de Garantía (Alemania, Andorra, Austria, Bélgica, Bulgaria, República Checa, Chipre, Croacia, Dinamarca, República Eslovaca, Eslovenia, España, Estonia, Francia, Finlandia, Gran Bretaña, Irlanda, Grecia, Holanda, Hungría, Islandia, Italia, Letonia, Lituania, Luxemburgo, Malta, Noruega, Polonia, Portugal, Rumanía, Serbia, Suecia y Suiza)",
+        "conditions": "Excepto asistencia en viaje"
+      },
+      {
+        "coverage_name": "Garantías opcionales",
+        "limit_type": "geographic_scope",
+        "limit_value": "España",
+        "conditions": null
+      }
+    ],
+    "obligations": {
+      "general_obligations": [
+        "Declarar con exactitud la información solicitada para evaluar el riesgo al contratar el seguro.",
+        "Comunicar por escrito cualquier modificación de la información declarada durante la vigencia del contrato (ej.: cambio de vehículo, conductor, lugar de aparcamiento, uso, kilometraje, etc.).",
+        "Pagar el precio del seguro en el momento de la contratación y los sucesivos recibos en los vencimientos correspondientes.",
+        "Facilitar información veraz y completa para la valoración del riesgo y determinación de la prima.",
+        "Comunicar la existencia de otros seguros que garanticen alguna de las prestaciones de este contrato."
+      ],
+      "claim_notification_deadline_days": 7,
+      "claim_obligations": [
+        "Comunicar el accidente a la mayor brevedad y dentro del plazo máximo de 7 días, facilitando toda la información sobre las circunstancias y consecuencias.",
+        "Emplear todos los medios a su alcance para aminorar los resultados del accidente.",
+        "En caso de robo, denunciar el hecho ante la autoridad competente y aportar copia de la denuncia a la entidad aseguradora.",
+        "Para asistencia en carretera, solicitarla llamando al teléfono específico de asistencia en carretera y grúa (24/7).",
+        "Facilitar información sobre el lugar, fecha y hora del accidente, descripción de los daños, y cualquier notificación judicial o administrativa relacionada."
+      ]
+    },
+    "contract_terms": {
+      "duration": "Anual con prórroga automática salvo notificación en contrario",
+      "renewal_type": "automatic",
+      "cancellation_notice_days_policyholder": 30,
+      "cancellation_notice_days_insurer": 60,
+      "termination_causes": [
+        "Incumplimiento de obligaciones por parte del asegurado (ej.: falta de pago, declaración falsa o inexacta del riesgo).",
+        "Agotamiento del plazo de vigencia sin renovación.",
+        "Mutuo acuerdo entre las partes.",
+        "Rescisión por incumplimiento de la normativa aplicable.",
+        "Fallecimiento del asegurado (en algunos casos)."
+      ],
+      "payment_method": "Domiciliación bancaria o pago con tarjeta",
+      "payment_frequency": [
+        "anual",
+        "semestral"
+      ]
+    },
+    "pricing": {
+      "base_premium": null,
+      "copay_info": null,
+      "pricing_factors": [
+        "Comportamiento siniestral del asegurado",
+        "Edad y experiencia del conductor",
+        "Características del vehículo (marca, modelo, antigüedad, uso, kilometraje anual)",
+        "Zona de circulación y aparcamiento",
+        "Coberturas contratadas (modalidad básica u opcionales)",
+        "Franquicias aplicables",
+        "Historial de siniestralidad previo",
+        "Existencia de multas en los últimos 3 años",
+        "Modificaciones del riesgo durante la vigencia del contrato"
+      ],
+      "discounts": [
+        "Descuentos por buen conductor (sin siniestros en los últimos años)",
+        "Descuentos por pago anual frente a fraccionado",
+        "Descuentos por contratación de múltiples pólizas con AXA",
+        "Descuentos por vehículos con sistemas de seguridad avanzados",
+        "Descuentos para vehículos eléctricos (ECO-KIT)"
+      ]
+    },
+    "geographic_coverage": {
+      "primary_territory": "España",
+      "worldwide_coverage": [
+        "Responsabilidad civil obligatoria",
+        "Responsabilidad civil voluntaria"
+      ],
+      "special_conditions_abroad": "Para cobertura en el extranjero, se requiere solicitar el certificado Internacional de seguro 'Carta Verde' para países adheridos al Convenio Inter-Bureaux. La asistencia en carretera tiene coberturas específicas según modalidad (Estándar, Completa, Extranjero)."
+    },
+    "source_documents": [
+      {
+        "filename": "motor_elige_ipid.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "motor_elige_nota.md",
+        "document_type": "other",
+        "extraction_confidence": 1.0
+      }
+    ]
+  }
+}

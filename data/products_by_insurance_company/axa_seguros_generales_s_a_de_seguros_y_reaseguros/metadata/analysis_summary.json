@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "analyzed_at": "2026-12-24T09:39:19.868821+00:00",
+  "analyzer": {
+    "name": "analyze_products",
+    "version": "1.0.0",
+    "model": "mistral-small-latest",
+    "schema_version": "1.0"
+  },
+  "company_key": "C0723",
+  "summary": {
+    "total_products": 13,
+    "successful": 13,
+    "skipped": 0,
+    "failed": 0,
+    "quality_issues": 0,
+    "total_markdown_files": 23,
+    "by_provider_mistral": 13,
+    "fallbacks": 0
+  },
+  "products": [
+    {
+      "product_name": "motor_elige",
+      "product_id": "urn:C0723-01",
+      "success": true,
+      "skipped": false,
+      "skip_reason": null,
+      "has_quality_issues": false,
+      "markdown_files_processed": 2,
+      "error": null,
+      "provider": "mistral",
+      "model": "mistral-small-latest"
+    },
+    {
+      "product_name": "siempre_seguro_moto",
+      "product_id": "urn:C0723-02",
+      "success": true,
+      "skipped": false,
+      "skip_reason": null,
+      "has_quality_issues": false,
+      "markdown_files_processed": 2,
+      "error": null,
+      "provider": "mistral",
+      "model": "mistral-small-latest"
+    },
+    {
+      "product_name": "hogar_360",
+      "product_id": "urn:C0723-03",
+      "success": true,
+      "skipped": false,
+      "skip_reason": null,
+      "has_quality_issues": false,
+      "markdown_files_processed": 2,
+      "error": null,
+      "provider": "mistral",
+      "model": "mistral-small-latest"
+    },
+    {
+      "product_name": "hogar_unico",
+      "product_id": "urn:C0723-04",
+      "success": true,
+      "skipped": false,
+      "skip_reason": null,
+      "has_quality_issues": false,
+      "markdown_files_processed": 1,
+      "error": null,
+      "provider": "mistral",
+      "model": "mistral-small-latest"
+    },
+    {
+      "product_name": "salud_optima_smart",
+      "product_id": "urn:C0723-05",
+      "success": true,
+      "skipped": false,
+      "skip_reason": null,
+      "has_quality_issues": false,
+      "markdown_files_processed": 2,
+      "error": null,
+      "provider": "mistral",
+      "model": "mistral-small-latest"
+    },
+    {
+      "product_name": "salud_optima",
+      "product_id": "urn:C0723-06",
+      "success": true,
+      "skipped": false,
+      "skip_reason": null,
+      "has_quality_issues": false,
+      "markdown_files_processed": 2,
+      "error": null,
+      "provider": "mistral",
+      "model": "mistral-small-latest"
+    },
+    {
+      "product_name": "salud_optima_familiar",
+      "product_id": "urn:C0723-07",
+      "success": true,
+      "skipped": false,
+      "skip_reason": null,
+      "has_quality_issues": false,
+      "markdown_files_processed": 2,
+      "error": null,
+      "provider": "mistral",
+      "model": "mistral-small-latest"
+    },
+    {
+      "product_name": "seguro_dental",
+      "product_id": "urn:C0723-08",
+      "success": true,
+      "skipped": false,
+      "skip_reason": null,
+      "has_quality_issues": false,
+      "markdown_files_processed": 1,
+      "error": null,
+      "provider": "mistral",
+      "model": "mistral-small-latest"
+    },
+    {
+      "product_name": "decesos",
+      "product_id": "urn:C0723-09",
+      "success": true,
+      "skipped": false,
+      "skip_reason": null,
+      "has_quality_issues": false,
+      "markdown_files_processed": 1,
+      "error": null,
+      "provider": "mistral",
+      "model": "mistral-small-latest"
+    },
+    {
+      "product_name": "accidentes_individual",
+      "product_id": "urn:C0723-10",
+      "success": true,
+      "skipped": false,
+      "skip_reason": null,
+      "has_quality_issues": false,
+      "markdown_files_processed": 2,
+      "error": null,
+      "provider": "mistral",
+      "model": "mistral-small-latest"
+    },
+    {
+      "product_name": "accidentes_flexible",
+      "product_id": "urn:C0723-11",
+      "success": true,
+      "skipped": false,
+      "skip_reason": null,
+      "has_quality_issues": false,
+      "markdown_files_processed": 2,
+      "error": null,
+      "provider": "mistral",
+      "model": "mistral-small-latest"
+    },
+    {
+      "product_name": "salud_optima_plus",
+      "product_id": "urn:C0723-12",
+      "success": true,
+      "skipped": false,
+      "skip_reason": null,
+      "has_quality_issues": false,
+      "markdown_files_processed": 2,
+      "error": null,
+      "provider": "mistral",
+      "model": "mistral-small-latest"
+    },
+    {
+      "product_name": "mascotas_veterinario",
+      "product_id": "urn:C0723-13",
+      "success": true,
+      "skipped": false,
+      "skip_reason": null,
+      "has_quality_issues": false,
+      "markdown_files_processed": 2,
+      "error": null,
+      "provider": "mistral",
+      "model": "mistral-small-latest"
+    }
+  ]
+}

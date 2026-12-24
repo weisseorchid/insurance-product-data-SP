@@ -1,0 +1,238 @@
+{
+  "product_id": "urn:C0711-03",
+  "company_key": "C0711",
+  "product_name": "rentabiliza",
+  "branches": [
+    "00"
+  ],
+  "source_url": "https://www.axa.es/rentabiliza",
+  "document_references": [],
+  "analysis_path": null,
+  "fetched_at": null,
+  "metadata": {
+    "analyzed_at": "2026-12-24T09:40:10.484091+00:00",
+    "analyzer_version": "1.0.0",
+    "quality_flags": {
+      "has_known_quality_issues": false,
+      "untrusted": false,
+      "incomplete_inputs": false
+    },
+    "analysis_provenance": {
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "schema_version": "1.0",
+      "prompt_hash": "101687f9bf23a517d087d63785a0641177d5d15e5adc5d52209cedccd8df78a5",
+      "input_hash": "c5e65cd80ecdda12c77b6b85ed8a0bc1fd058b9d699c95b78170210bec56d7d1",
+      "markdown_hashes": {
+        "rentabiliza_nota.md": "c5e65cd80ecdda12c77b6b85ed8a0bc1fd058b9d699c95b78170210bec56d7d1"
+      },
+      "markdown_files": [
+        "rentabiliza_nota.md"
+      ]
+    }
+  },
+  "analysis": {
+    "product_summary": {
+      "product_type": "Seguro de Vida y Ahorro a prima única",
+      "target_audience": "Particulares con perfil de bajo riesgo, horizonte de inversión de 3 a 5 años, sin necesidad de liquidez en el primer año, con capacidad para entender el producto y sus riesgos.",
+      "description_es": "Rent@biliza es un seguro de vida y ahorro a prima única, de duración vitalicia, que permite la constitución de un ahorro garantizado a través del Saldo en Cuenta. El Tomador asume el compromiso de ahorro mediante el pago de una aportación inicial y adicionales (si las hubiera), generando un Saldo en Cuenta incremental positivo. La rentabilidad se calcula mediante el Rendimiento Neto Anualizado, aplicado diariamente al Saldo de la cuenta. El producto no permite rescates durante la primera anualidad. En la segunda anualidad, el rescate solo puede realizarse en la 'Fecha Anual de garantía' (aniversario de la póliza), recibiendo el 100% del Saldo en Cuenta. Fuera de esta fecha, se recibe el 100% de la prima aportada y el 40% de los intereses generados. A partir de la tercera anualidad, el rescate puede realizarse en cualquier momento, recibiendo el 100% del Saldo en Cuenta. El Saldo en Cuenta está garantizado en las fechas de garantía y en caso de fallecimiento del Asegurado.",
+      "description_en": "Rent@biliza is a single-premium life insurance and savings product with lifetime duration, designed to build guaranteed savings through an Account Balance. The policyholder commits to saving by making an initial contribution and additional payments (if any), generating a positive incremental Account Balance. Returns are calculated using the Annualized Net Yield, applied daily to the Account Balance. The product does not allow withdrawals during the first year. In the second year, withdrawals are only possible on the 'Annual Guarantee Date' (policy anniversary), where the full Account Balance is received. Outside this date, the policyholder receives 100% of the paid premium and 40% of the generated interest. From the third year onwards, withdrawals can be made at any time, receiving 100% of the Account Balance. The Account Balance is guaranteed on guarantee dates and in the event of the insured's death.",
+      "key_benefits": [
+        "Ahorro garantizado a través del Saldo en Cuenta",
+        "Rentabilidad garantizada mediante Rendimiento Neto Anualizado",
+        "Flexibilidad en aportaciones adicionales (hasta 3.000.000€ en el contrato)",
+        "Disponibilidad parcial del Saldo en Cuenta a partir de la segunda anualidad (en Fecha Anual de garantía)",
+        "Capital garantizado en caso de fallecimiento del Asegurado (600€ adicionales al Saldo en Cuenta)",
+        "Duración vitalicia sin plazo definido",
+        "Posibilidad de rescate total a partir de la tercera anualidad"
+      ],
+      "insurance_company": "AXA Aurora Vida, S.A. de Seguros y Reaseguros",
+      "administrative_code": "C0711"
+    },
+    "coverages": [
+      {
+        "name": "Constitución de ahorro garantizado",
+        "category": "basic",
+        "description": "Constitución de un ahorro garantizado a través del Saldo en Cuenta, que incluye aportaciones iniciales y adicionales, intereses generados y disposiciones. El Saldo en Cuenta está garantizado en las fechas de garantía y en caso de fallecimiento del Asegurado.",
+        "covered_events": [
+          "Aportaciones iniciales y adicionales",
+          "Generación de intereses"
+        ],
+        "benefits": [
+          "Saldo en Cuenta garantizado en fechas de garantía y en caso de fallecimiento",
+          "Rentabilidad garantizada mediante Rendimiento Neto Anualizado"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "El Saldo en Cuenta está garantizado únicamente en las fechas de garantía del contrato y en caso de fallecimiento del Asegurado",
+          "No se permite rescate durante la primera anualidad",
+          "En la segunda anualidad, el rescate solo puede realizarse en la Fecha Anual de garantía para recibir el 100% del Saldo en Cuenta"
+        ]
+      },
+      {
+        "name": "Capital por fallecimiento",
+        "category": "basic",
+        "description": "En caso de fallecimiento del Asegurado, se garantiza el pago del Saldo en Cuenta alcanzado hasta el momento del fallecimiento, incrementado en un capital adicional de 600€.",
+        "covered_events": [
+          "Fallecimiento del Asegurado"
+        ],
+        "benefits": [
+          "Pago del Saldo en Cuenta + 600€"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "El capital adicional de 600€ no se paga en caso de suicidio durante el primer año"
+        ]
+      },
+      {
+        "name": "Disposición total del Saldo en Cuenta",
+        "category": "basic",
+        "description": "Posibilidad de disponer del 100% del Saldo en Cuenta en cualquier momento a partir de la tercera anualidad. En la segunda anualidad, solo puede realizarse en la Fecha Anual de garantía.",
+        "covered_events": [
+          "Solicitud de rescate total"
+        ],
+        "benefits": [
+          "Recepción del 100% del Saldo en Cuenta"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "No permitido durante la primera anualidad",
+          "En la segunda anualidad, solo permitido en la Fecha Anual de garantía",
+          "A partir de la tercera anualidad, permitido en cualquier momento"
+        ]
+      },
+      {
+        "name": "Disposición parcial del Saldo en Cuenta",
+        "category": "basic",
+        "description": "Posibilidad de disponer de hasta el 80% del Saldo en Cuenta, con un mínimo de 300€, siempre que el importe remanente sea igual o superior a 1.000€. Permitido a partir de la segunda anualidad.",
+        "covered_events": [
+          "Solicitud de rescate parcial"
+        ],
+        "benefits": [
+          "Recepción de hasta el 80% del Saldo en Cuenta"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "No permitido durante la primera anualidad",
+          "Permitido a partir de la segunda anualidad",
+          "Importe mínimo de 300€ y remanente mínimo de 1.000€"
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "description": "Suicidio del Asegurado durante el primer año del contrato (se excluye el capital adicional por fallecimiento, pero se paga la provisión matemática)",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Daños derivados de conflictos armados, riesgos nucleares, catástrofes naturales y actos delictivos del Asegurado",
+        "category": "General",
+        "legal_reference": null
+      }
+    ],
+    "limits_and_restrictions": [
+      {
+        "coverage_name": "Disposición total del Saldo en Cuenta",
+        "limit_type": "rescate_parcial_segunda_anualidad",
+        "limit_value": "100% de la prima aportada + 40% de los intereses generados (fuera de Fecha Anual de garantía)",
+        "conditions": "Solo aplicable durante la segunda anualidad fuera de la Fecha Anual de garantía"
+      },
+      {
+        "coverage_name": "Disposición total del Saldo en Cuenta",
+        "limit_type": "rescate_total_segunda_anualidad",
+        "limit_value": "100% del Saldo en Cuenta (en Fecha Anual de garantía)",
+        "conditions": "Solo aplicable en la Fecha Anual de garantía durante la segunda anualidad"
+      },
+      {
+        "coverage_name": "Disposición total del Saldo en Cuenta",
+        "limit_type": "rescate_total_tercera_anualidad",
+        "limit_value": "100% del Saldo en Cuenta (en cualquier momento)",
+        "conditions": "Aplicable a partir de la tercera anualidad"
+      },
+      {
+        "coverage_name": "Aportaciones",
+        "limit_type": "máximo_aportaciones",
+        "limit_value": "300.000€ (inicial) / 3.000.000€ (total en el contrato)",
+        "conditions": "Importe mínimo de 1.000€ para aportaciones iniciales y adicionales"
+      },
+      {
+        "coverage_name": "Disposición parcial del Saldo en Cuenta",
+        "limit_type": "máximo_disponible_parcial",
+        "limit_value": "80% del Saldo en Cuenta",
+        "conditions": "Con mínimo de 300€ y remanente mínimo de 1.000€"
+      },
+      {
+        "coverage_name": "Capital por fallecimiento",
+        "limit_type": "capital_adicional_fallecimiento",
+        "limit_value": "600€",
+        "conditions": "No aplicable en caso de suicidio durante el primer año"
+      }
+    ],
+    "obligations": {
+      "general_obligations": [
+        "Pago de la prima única inicial (mínimo 1.000€)",
+        "Realizar aportaciones adicionales si hay campañas vigentes (mínimo 1.000€)",
+        "Comunicar cualquier cambio en la documentación requerida (ej. DNI, NIE)",
+        "Cumplir con las normas de prevención de blanqueo de capitales (proporcionar documentación requerida en plazo de 2 meses)",
+        "Notificar el rescate con la documentación requerida (DNI, orden de disposición firmada)",
+        "Mantener la titularidad de la cuenta bancaria para domiciliación de aportaciones"
+      ],
+      "claim_notification_deadline_days": null,
+      "claim_obligations": [
+        "Presentar solicitud de rescate por escrito y firmada",
+        "Adjuntar fotocopia del DNI y documentación adicional requerida",
+        "Iniciar el proceso de rescate al día siguiente de la recepción de la solicitud y documentación",
+        "No se tendrán en cuenta los recibos en período de cobro para el cálculo del Saldo en Cuenta disponible"
+      ]
+    },
+    "contract_terms": {
+      "duration": "Vitalicia (sin plazo definido)",
+      "renewal_type": "No aplica (contrato vitalicio)",
+      "cancellation_notice_days_policyholder": 30,
+      "cancellation_notice_days_insurer": null,
+      "termination_causes": [
+        "Rescate total por el Tomador",
+        "Fallecimiento del Asegurado",
+        "Rescisión unilateral por el Tomador en los primeros 30 días (sin penalización)",
+        "Rescisión por inexactitudes en las declaraciones del Tomador o Asegurado (en plazo de 1 mes desde conocimiento)",
+        "Resolución por irregularidades en la documentación (plazo de 2 meses para subsanación)",
+        "Incumplimiento de obligaciones legales o contractuales"
+      ],
+      "payment_method": "Domiciliación bancaria",
+      "payment_frequency": [
+        "única"
+      ]
+    },
+    "pricing": {
+      "base_premium": null,
+      "copay_info": null,
+      "pricing_factors": [
+        "Rendimiento Neto Anualizado (garantizado por períodos de renovación)",
+        "Tipo de interés técnico (antes de deducción de costes técnicos)",
+        "Costes técnicos (recargos internos, recargos externos y prima de fallecimiento)",
+        "Tramos de aportación (1.000€-24.999,99€: 2,90%; 25.000€-74.999,99€: 2,95%; 75.000€-300.000€: 3,00%)",
+        "Plazo de garantía de tipos (hasta 31/12/2027 para nuevas emisiones desde 30/10/2026)"
+      ],
+      "discounts": [
+        "Tipos de interés promocionales en campañas específicas (consultar con mediador)"
+      ]
+    },
+    "geographic_coverage": {
+      "primary_territory": "España",
+      "worldwide_coverage": null,
+      "special_conditions_abroad": null
+    },
+    "source_documents": [
+      {
+        "filename": "rentabiliza_nota.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      }
+    ]
+  }
+}

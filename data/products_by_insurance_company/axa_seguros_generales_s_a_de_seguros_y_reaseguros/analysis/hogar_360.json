@@ -1,0 +1,890 @@
+{
+  "product_id": "urn:C0723-03",
+  "company_key": "C0723",
+  "product_name": "hogar_360",
+  "branches": [
+    "08",
+    "09"
+  ],
+  "source_url": "https://www.axa.es/seguros-hogar/confort",
+  "document_references": [],
+  "analysis_path": null,
+  "fetched_at": null,
+  "metadata": {
+    "analyzed_at": "2026-12-24T09:33:43.340066+00:00",
+    "analyzer_version": "1.0.0",
+    "quality_flags": {
+      "has_known_quality_issues": false,
+      "untrusted": false,
+      "incomplete_inputs": false
+    },
+    "analysis_provenance": {
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "schema_version": "1.0",
+      "prompt_hash": "101687f9bf23a517d087d63785a0641177d5d15e5adc5d52209cedccd8df78a5",
+      "input_hash": "2ec2bd6db476e2c9661dcfc7aef0de9a8d6c1d3c3e4e4b3371596288e90687fc",
+      "markdown_hashes": {
+        "hogar360_ipid.md": "87ee285cc77db749614283346ccc4af6bd6e49ba78e8acdc980021a7db952957",
+        "hogar360_nota.md": "28c28cf81e82e32fcc22b94d9f3813ef50973f2a9188e12dca41ca0bc44172f7"
+      },
+      "markdown_files": [
+        "hogar360_ipid.md",
+        "hogar360_nota.md"
+      ]
+    }
+  },
+  "analysis": {
+    "product_summary": {
+      "product_type": "Seguro de Hogar",
+      "target_audience": "Particulares (propietarios e inquilinos)",
+      "description_es": "Seguro de hogar que protege viviendas y bienes ubicados en ellas, cubriendo la responsabilidad civil del asegurado y garantizando protección en determinadas situaciones. Incluye coberturas básicas como incendio, explosión, caída del rayo, bomberos, asistencia hogar básica y responsabilidad civil. Ofrece múltiples coberturas opcionales para personalizar la protección según necesidades específicas.",
+      "description_en": "Home insurance that protects homes and belongings located within them, covering the insured's civil liability and guaranteeing protection in certain situations. It includes basic coverages such as fire, explosion, lightning strike, firefighters, basic home assistance, and civil liability. It offers multiple optional coverages to customize protection according to specific needs.",
+      "key_benefits": [
+        "Protección integral de la vivienda y bienes",
+        "Cobertura de responsabilidad civil para propietarios e inquilinos",
+        "Asistencia hogar básica y opcional (Plus)",
+        "Protección jurídica y defensa legal",
+        "Cobertura de daños por fenómenos atmosféricos, agua, robo, incendios y más",
+        "Servicios de reparación y mantenimiento a través de red de reparadores AXA Calidad",
+        "Cobertura mundial para responsabilidad civil y robo fuera de la vivienda",
+        "Opciones de personalización con coberturas adicionales"
+      ],
+      "insurance_company": "AXA SEGUROS GENERALES, S. A. DE SEGUROS Y REASEGUROS",
+      "administrative_code": "C-0723"
+    },
+    "coverages": [
+      {
+        "name": "Incendio, explosión y caída del rayo",
+        "category": "basic",
+        "description": "Cobertura por daños causados por incendio, explosión o caída de rayo en la vivienda asegurada, incluyendo daños al continente y contenido.",
+        "covered_events": [
+          "Incendio",
+          "Explosión",
+          "Caída de rayo"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales en la vivienda y bienes asegurados",
+          "Cobertura de gastos de desescombro y medidas para evitar siniestros"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Bomberos",
+        "category": "basic",
+        "description": "Cobertura por los gastos derivados de la intervención de bomberos en caso de siniestro cubierto por la póliza.",
+        "covered_events": [
+          "Siniestros que requieran intervención de bomberos"
+        ],
+        "benefits": [
+          "Gastos de intervención de bomberos"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Asistencia Hogar básica",
+        "category": "basic",
+        "description": "Servicio de asistencia para el hogar que incluye ayuda en caso de emergencias domésticas, averías o necesidades de reparación básica.",
+        "covered_events": [
+          "Averías en instalaciones de agua, gas, electricidad o telecomunicaciones",
+          "Roturas de cristales",
+          "Pérdidas de llaves",
+          "Bloqueos de cerraduras",
+          "Fugas de agua",
+          "Corte de suministro eléctrico"
+        ],
+        "benefits": [
+          "Intervención de profesionales para reparaciones básicas",
+          "Asistencia telefónica 24/7",
+          "Gastos de desplazamiento y mano de obra"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Responsabilidad Civil Propietario/Inquilino",
+        "category": "basic",
+        "description": "Cobertura por daños causados a terceros por el asegurado como propietario o inquilino de la vivienda, incluyendo daños a bienes y lesiones a personas.",
+        "covered_events": [
+          "Daños a terceros por negligencia del asegurado",
+          "Lesiones a terceros en la vivienda asegurada",
+          "Daños a bienes de terceros en la vivienda"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales y personales a terceros",
+          "Defensa legal en caso de reclamaciones"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Actos de vandalismo",
+        "category": "optional",
+        "description": "Cobertura por daños causados a la vivienda o bienes asegurados por actos de vandalismo o malicia.",
+        "covered_events": [
+          "Destrucción o deterioro intencionado de la propiedad",
+          "Grafitis y daños en fachadas"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Humo. Impacto objetos. Detonaciones sónicas",
+        "category": "optional",
+        "description": "Cobertura por daños causados por humo, impacto de objetos o detonaciones sónicas en la vivienda asegurada.",
+        "covered_events": [
+          "Daños por humo (ej. incendios en viviendas vecinas)",
+          "Impacto de objetos (ej. caída de árboles, vehículos)",
+          "Detonaciones sónicas (ej. explosiones cercanas)"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Fenómenos atmosféricos",
+        "category": "optional",
+        "description": "Cobertura por daños causados por fenómenos atmosféricos como lluvia intensa, viento fuerte, granizo o inundaciones.",
+        "covered_events": [
+          "Lluvia a partir de 40 l/m2/h",
+          "Viento superior a 80 km/h",
+          "Granizo",
+          "Inundaciones"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales en continente y contenido"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Daños por lluvia solo cubiertos si superan 40 l/m2/h",
+          "Daños por viento solo cubiertos si superan 80 km/h"
+        ]
+      },
+      {
+        "name": "Goteras y filtraciones",
+        "category": "optional",
+        "description": "Cobertura por daños causados por goteras o filtraciones de agua en la vivienda asegurada.",
+        "covered_events": [
+          "Filtraciones en techos, paredes o instalaciones",
+          "Humedades por condensación"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales",
+          "Gastos de reparación"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Derrames de agua u otros líquidos",
+        "category": "optional",
+        "description": "Cobertura por daños causados por derrames de agua u otros líquidos en la vivienda asegurada.",
+        "covered_events": [
+          "Rotura de tuberías",
+          "Derrames de electrodomésticos",
+          "Fugas en instalaciones"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales",
+          "Gastos de reparación"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 30,
+        "conditions": [
+          "Carencia de 30 días para esta cobertura"
+        ]
+      },
+      {
+        "name": "Localización y reparación de averías",
+        "category": "optional",
+        "description": "Cobertura por localización y reparación de averías en instalaciones de agua, gas, electricidad o telecomunicaciones.",
+        "covered_events": [
+          "Averías en instalaciones de la vivienda",
+          "Fugas de agua no cubiertas por otras garantías"
+        ],
+        "benefits": [
+          "Gastos de localización y reparación de averías"
+        ],
+        "capital_or_limit": "150€ por intervención",
+        "waiting_period_days": 30,
+        "conditions": [
+          "Límite de 150€ por intervención",
+          "Carencia de 30 días para esta cobertura"
+        ]
+      },
+      {
+        "name": "Reparación avería sin daños agua",
+        "category": "optional",
+        "description": "Cobertura por reparación de averías en instalaciones de agua, gas o electricidad sin que se produzcan daños materiales.",
+        "covered_events": [
+          "Averías en instalaciones que no generen daños materiales"
+        ],
+        "benefits": [
+          "Gastos de reparación de averías"
+        ],
+        "capital_or_limit": "150€ por intervención",
+        "waiting_period_days": 30,
+        "conditions": [
+          "Límite de 150€ por intervención",
+          "Carencia de 30 días para esta cobertura"
+        ]
+      },
+      {
+        "name": "Gastos de desatasco",
+        "category": "optional",
+        "description": "Cobertura por gastos de desatasco de tuberías o alcantarillado en la vivienda asegurada.",
+        "covered_events": [
+          "Obstrucciones en tuberías de agua o alcantarillado"
+        ],
+        "benefits": [
+          "Gastos de desatasco"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 30,
+        "conditions": [
+          "Carencia de 30 días para esta cobertura"
+        ]
+      },
+      {
+        "name": "Exceso de consumo de agua",
+        "category": "optional",
+        "description": "Cobertura por daños causados por exceso de consumo de agua en la vivienda asegurada.",
+        "covered_events": [
+          "Fugas o roturas en instalaciones que generen consumo excesivo de agua"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales",
+          "Gastos de reparación"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Restauración estética edificación / mobiliario",
+        "category": "optional",
+        "description": "Cobertura por reparación o restauración estética de la edificación o mobiliario dañado en la vivienda asegurada.",
+        "covered_events": [
+          "Daños estéticos en paredes, techos, suelos o mobiliario"
+        ],
+        "benefits": [
+          "Gastos de restauración estética"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Daños eléctricos",
+        "category": "optional",
+        "description": "Cobertura por daños causados por sobretensiones, cortocircuitos u otros problemas eléctricos en la vivienda asegurada.",
+        "covered_events": [
+          "Daños en electrodomésticos o instalaciones eléctricas por fallos eléctricos",
+          "Sobretensiones"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales",
+          "Reparación o reposición de electrodomésticos"
+        ],
+        "capital_or_limit": "5.000€ por siniestro al año",
+        "waiting_period_days": null,
+        "conditions": [
+          "Límite de 5.000€ por siniestro al año",
+          "Máximo 1 siniestro al año"
+        ]
+      },
+      {
+        "name": "Daños a bienes refrigerados",
+        "category": "optional",
+        "description": "Cobertura por daños en alimentos o medicamentos almacenados en frigoríficos o congeladores por fallos en el suministro eléctrico o averías.",
+        "covered_events": [
+          "Averías en frigoríficos o congeladores",
+          "Corte de suministro eléctrico prolongado"
+        ],
+        "benefits": [
+          "Indemnización por pérdida de alimentos o medicamentos"
+        ],
+        "capital_or_limit": "300€ por siniestro",
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Avería de electrodomésticos",
+        "category": "optional",
+        "description": "Cobertura por reparación o reposición de electrodomésticos dañados por causas no cubiertas por garantía del fabricante.",
+        "covered_events": [
+          "Averías mecánicas o eléctricas en electrodomésticos"
+        ],
+        "benefits": [
+          "Reparación o reposición de electrodomésticos",
+          "Gastos de reparación"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Máximo 2 intervenciones por anualidad"
+        ]
+      },
+      {
+        "name": "Robo",
+        "category": "optional",
+        "description": "Cobertura por sustracción de bienes asegurados en la vivienda por medios violentos o con fuerza.",
+        "covered_events": [
+          "Robo con fuerza en la vivienda",
+          "Robo con violencia"
+        ],
+        "benefits": [
+          "Indemnización por pérdida o daño de bienes robados",
+          "Gastos de reparación de cerraduras o sistemas de seguridad"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Dinero en efectivo",
+        "category": "optional",
+        "description": "Cobertura por pérdida o robo de dinero en efectivo en la vivienda asegurada.",
+        "covered_events": [
+          "Robo o hurto de dinero en efectivo"
+        ],
+        "benefits": [
+          "Indemnización por pérdida de dinero en efectivo"
+        ],
+        "capital_or_limit": "500€ (en caja fuerte) / 300€ (en cualquier situación)",
+        "waiting_period_days": null,
+        "conditions": [
+          "Límite de 500€ si está en caja fuerte",
+          "Límite de 300€ si está en cualquier situación"
+        ]
+      },
+      {
+        "name": "Hurto",
+        "category": "optional",
+        "description": "Cobertura por sustracción de bienes asegurados en la vivienda sin fuerza ni violencia.",
+        "covered_events": [
+          "Hurto de bienes en la vivienda"
+        ],
+        "benefits": [
+          "Indemnización por pérdida o daño de bienes hurtados"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Reposición de llaves y cerraduras",
+        "category": "optional",
+        "description": "Cobertura por gastos de reposición de llaves y cerraduras en caso de pérdida, robo o rotura.",
+        "covered_events": [
+          "Pérdida de llaves",
+          "Robo de llaves",
+          "Rotura de cerraduras"
+        ],
+        "benefits": [
+          "Gastos de reposición de llaves y cerraduras"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Uso fraudulento de cheques y tarjetas crédito",
+        "category": "optional",
+        "description": "Cobertura por pérdidas económicas derivadas del uso fraudulento de cheques o tarjetas de crédito del asegurado.",
+        "covered_events": [
+          "Uso fraudulento de cheques o tarjetas de crédito"
+        ],
+        "benefits": [
+          "Indemnización por pérdidas económicas"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Robo de objetos y dinero fuera de la vivienda",
+        "category": "optional",
+        "description": "Cobertura por robo o hurto de objetos y dinero fuera de la vivienda asegurada.",
+        "covered_events": [
+          "Robo o hurto de objetos personales fuera de la vivienda",
+          "Robo o hurto de dinero fuera de la vivienda"
+        ],
+        "benefits": [
+          "Indemnización por pérdida o daño de objetos o dinero"
+        ],
+        "capital_or_limit": "500€ (objetos) / 300€ (dinero)",
+        "waiting_period_days": null,
+        "conditions": [
+          "Límite de 500€ para objetos",
+          "Límite de 300€ para dinero"
+        ]
+      },
+      {
+        "name": "Roturas (cristales, mármoles u otras piedras y sanitarios, vitrocerámica)",
+        "category": "optional",
+        "description": "Cobertura por rotura de cristales, mármoles, sanitarios, vitrocerámicas u otros elementos similares en la vivienda asegurada.",
+        "covered_events": [
+          "Rotura accidental de cristales",
+          "Rotura de mármoles o piedras",
+          "Rotura de sanitarios",
+          "Rotura de vitrocerámicas"
+        ],
+        "benefits": [
+          "Indemnización por reparación o reposición de elementos rotos"
+        ],
+        "capital_or_limit": "1.000€ por siniestro (mármoles, sanitarios, vitrocerámica) / 1 siniestro al año (cristales)",
+        "waiting_period_days": null,
+        "conditions": [
+          "Límite de 1.000€ por siniestro para mármoles, sanitarios y vitrocerámica",
+          "Máximo 1 siniestro al año para roturas de cristales"
+        ]
+      },
+      {
+        "name": "Ruina total",
+        "category": "optional",
+        "description": "Cobertura por daños estructurales graves que afecten a la estabilidad de la vivienda asegurada.",
+        "covered_events": [
+          "Daños estructurales que comprometan la estabilidad de la vivienda"
+        ],
+        "benefits": [
+          "Indemnización por reparación o reconstrucción de la vivienda"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Inhabitabilidad por siniestro",
+        "category": "optional",
+        "description": "Cobertura por gastos adicionales derivados de la inhabitabilidad de la vivienda asegurada tras un siniestro cubierto.",
+        "covered_events": [
+          "Siniestros que dejen la vivienda inhabitable (incendio, inundación, etc.)"
+        ],
+        "benefits": [
+          "Gastos de alojamiento temporal",
+          "Gastos de manutención",
+          "Gastos de mudanza"
+        ],
+        "capital_or_limit": "12 meses de indemnización",
+        "waiting_period_days": null,
+        "conditions": [
+          "Límite de 12 meses de indemnización"
+        ]
+      },
+      {
+        "name": "Pérdida de alquileres",
+        "category": "optional",
+        "description": "Cobertura por pérdida de ingresos por alquileres en caso de que la vivienda asegurada quede inhabitable por un siniestro cubierto.",
+        "covered_events": [
+          "Siniestros que dejen la vivienda inhabitable y afecten a ingresos por alquiler"
+        ],
+        "benefits": [
+          "Indemnización por pérdida de alquileres"
+        ],
+        "capital_or_limit": "12 meses de indemnización",
+        "waiting_period_days": null,
+        "conditions": [
+          "Límite de 12 meses de indemnización"
+        ]
+      },
+      {
+        "name": "Mudanzas y traslados",
+        "category": "optional",
+        "description": "Cobertura por gastos de mudanza o traslado de bienes asegurados en caso de siniestro que obligue a abandonar la vivienda.",
+        "covered_events": [
+          "Siniestros que obliguen a abandonar la vivienda temporal o permanentemente"
+        ],
+        "benefits": [
+          "Gastos de mudanza",
+          "Gastos de transporte de bienes"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Reposición de documentos",
+        "category": "optional",
+        "description": "Cobertura por gastos de reposición de documentos personales perdidos o dañados en un siniestro.",
+        "covered_events": [
+          "Pérdida o daño de documentos personales por siniestro"
+        ],
+        "benefits": [
+          "Gastos de reposición de documentos"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Accidentes por calor",
+        "category": "optional",
+        "description": "Cobertura por daños causados por golpes de calor o sobrecalentamiento en electrodomésticos o instalaciones.",
+        "covered_events": [
+          "Daños por sobrecalentamiento en electrodomésticos",
+          "Golpes de calor en personas"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales",
+          "Gastos médicos en caso de golpes de calor"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Asistencia Hogar Plus",
+        "category": "optional",
+        "description": "Servicio de asistencia hogar ampliado que incluye coberturas adicionales a la asistencia básica, como reparaciones más complejas o servicios especializados.",
+        "covered_events": [
+          "Averías complejas en instalaciones",
+          "Reparaciones que requieran mano de obra especializada",
+          "Servicios de mantenimiento preventivo"
+        ],
+        "benefits": [
+          "Intervenciones de reparación con mano de obra especializada",
+          "Asistencia 24/7",
+          "Gastos de desplazamiento y mano de obra"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Responsabilidad Civil Privada y Familiar",
+        "category": "optional",
+        "description": "Cobertura ampliada de responsabilidad civil que incluye daños causados por el asegurado o su familia en su vida privada.",
+        "covered_events": [
+          "Daños a terceros por negligencia del asegurado o su familia en vida privada",
+          "Lesiones a terceros en actividades cotidianas"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales y personales a terceros",
+          "Defensa legal en caso de reclamaciones"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Protección Jurídica / Protección Jurídica Plus",
+        "category": "optional",
+        "description": "Cobertura que incluye asesoramiento legal, defensa jurídica y cobertura de gastos legales en caso de conflictos relacionados con la vivienda o el hogar.",
+        "covered_events": [
+          "Conflictos legales relacionados con la vivienda",
+          "Reclamaciones por daños a terceros",
+          "Defensa en juicios"
+        ],
+        "benefits": [
+          "Asesoramiento legal",
+          "Cobertura de gastos legales",
+          "Defensa jurídica"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Servicio de bricolaje",
+        "category": "optional",
+        "description": "Servicio de asistencia para reparaciones básicas de bricolaje en la vivienda asegurada.",
+        "covered_events": [
+          "Reparaciones menores en la vivienda",
+          "Montaje de muebles o elementos decorativos"
+        ],
+        "benefits": [
+          "Intervención de profesionales para reparaciones de bricolaje",
+          "Gastos de mano de obra"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Máximo 1 intervención de 2 horas de mano de obra por anualidad"
+        ]
+      },
+      {
+        "name": "Todo Riesgo",
+        "category": "optional",
+        "description": "Cobertura integral que incluye la mayoría de los riesgos posibles para la vivienda y su contenido, salvo exclusiones específicas.",
+        "covered_events": [
+          "Daños materiales en la vivienda y contenido por causas no excluidas"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales",
+          "Cobertura amplia de riesgos"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Control de plagas",
+        "category": "included_service",
+        "description": "Servicio de control y eliminación de plagas en la vivienda asegurada.",
+        "covered_events": [
+          "Presencia de plagas (ratas, cucarachas, termitas, etc.)"
+        ],
+        "benefits": [
+          "Intervención de profesionales para control de plagas",
+          "Gastos de tratamiento"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      }
+    ],
+    "exclusions": [
+      {
+        "description": "Daños provocados intencionadamente por el contratante o miembros de su familia, salvo que se encuentren contemplados como riesgo asegurado.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Daños derivados de Guerra civil o internacional.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Daños por el poder público como catástrofe o calamidad nacional.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Dedicación u ocupación de la vivienda a actividades profesionales, comerciales o industriales distintas a las normales de casa-habitación.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Hechos cubiertos por el Consorcio de Compensación de Seguros.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Daños como consecuencia de un traslado o ubicación distinta a la descrita en la póliza, salvo que ello se hubiera comunicado a la entidad aseguradora por escrito y no se hubiese manifestado en el plazo de quince días la disconformidad.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Daños como consecuencia de la omisión de realización de las reparaciones u operaciones de mantenimiento indispensables para el normal estado de conservación del inmueble y sus instalaciones.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Vicios o defectos existentes en los bienes al contratar el seguro, así como errores/defectos de diseño o construcción.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Perjuicios o pérdidas indirectas que se produzcan con ocasión del daño.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Siniestros que hubieran sido provocados intencionadamente por el asegurado o los convivientes, salvo que se encuentren específicamente contemplados como riesgo cubierto.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Efectos mecánicos, térmicos o radioactivos debidos a reacciones o transmutaciones nucleares, cualquier causa que las produzca y los gastos de descontaminación, búsqueda y recuperación de isotopos radioactivos.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Hundimiento y corrimiento de tierras. Desprendimiento de rocas y aludes, salvo que esté contratada la garantía Todo Riesgo.",
+        "category": "Específica (Todo Riesgo)",
+        "legal_reference": null
+      },
+      {
+        "description": "Obras llevadas a cabo en el inmueble o sus instalaciones que no tengan la consideración administrativa de obras menores.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Tampoco serán indemnizables las diferencias entre los daños producidos y las cantidades que indemnice el Consorcio de Compensación de Seguros, debido a la aplicación de franquicias, detracciones, aplicación de reglas proporcionales, de equidad u otras limitaciones.",
+        "category": "General",
+        "legal_reference": null
+      }
+    ],
+    "limits_and_restrictions": [
+      {
+        "coverage_name": "Fenómenos atmosféricos",
+        "limit_type": "minimum_conditions",
+        "limit_value": "Lluvia a partir de 40 l/m2/h y viento superior a 80 km/h",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Reparación avería sin daños agua",
+        "limit_type": "maximum_amount",
+        "limit_value": "150€ por intervención",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Reparación de electrodomésticos",
+        "limit_type": "sessions_per_year",
+        "limit_value": "2 intervenciones por anualidad",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Asistencia en bricolaje",
+        "limit_type": "sessions_per_year",
+        "limit_value": "1 intervención de 2 horas de mano de obra por anualidad",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Daños eléctricos",
+        "limit_type": "maximum_amount_per_year",
+        "limit_value": "5.000€ por siniestro al año",
+        "conditions": "Máximo 1 siniestro al año"
+      },
+      {
+        "coverage_name": "Derrames de agua / Reparación de averías sin daños agua / Gastos de desatasco",
+        "limit_type": "waiting_period",
+        "limit_value": "30 días",
+        "conditions": "Carencia de cobertura durante los 30 primeros días que la póliza esté en vigor"
+      },
+      {
+        "coverage_name": "Roturas de cristales y espejos",
+        "limit_type": "sessions_per_year",
+        "limit_value": "1 siniestro al año",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Rotura de mármoles u otras piedras, sanitarios y vitrocerámica",
+        "limit_type": "maximum_amount_per_sinister",
+        "limit_value": "1.000€ por siniestro",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Pérdida de bienes refrigerados",
+        "limit_type": "maximum_amount_per_sinister",
+        "limit_value": "300€ por siniestro",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Inhabitabilidad de la vivienda",
+        "limit_type": "maximum_duration",
+        "limit_value": "12 meses",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Dinero en efectivo",
+        "limit_type": "maximum_amount",
+        "limit_value": "500€ (en caja fuerte) / 300€ (en cualquier situación)",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Robo de objetos y dinero fuera de la vivienda",
+        "limit_type": "maximum_amount",
+        "limit_value": "500€ (objetos) / 300€ (dinero)",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Reparación de electrodomésticos",
+        "limit_type": "sessions_per_year",
+        "limit_value": "2 intervenciones por anualidad",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Reparadores AXA Calidad",
+        "limit_type": "obligation",
+        "limit_value": "Reparación obligatoria por red de reparadores designados por AXA",
+        "conditions": "En caso contrario el siniestro no quedará cubierto"
+      }
+    ],
+    "obligations": {
+      "general_obligations": [
+        "Declarar con exactitud la información solicitada para evaluar el riesgo al contratar el seguro.",
+        "Comunicar por escrito cualquier modificación de la información facilitada al contratar el seguro o la existencia de otros seguros que garanticen alguna de las prestaciones de este contrato.",
+        "Realizar la reparación de los daños que sufra la edificación y/o enseres asegurados por la red de reparadores AXA Calidad (reparadores designados por la entidad aseguradora).",
+        "Verificar que el alcance de las coberturas corresponde a sus expectativas y que no existen diferencias entre las informaciones facilitadas y lo que refleja la póliza en cuanto a la descripción del riesgo y a las sumas aseguradas. En caso de diferencias, el asegurado dispondrá del plazo de 1 mes para requerir su subsanación.",
+        "Comunicar cualquier variación que se produzca en cuanto a la naturaleza y descripción del riesgo que pueda influir en su valoración o en los valores asegurables.",
+        "Pagar el precio del seguro en el momento de la contratación y los sucesivos vencimientos de la prima.",
+        "Emplear todos los medios a su alcance para aminorar los resultados del siniestro."
+      ],
+      "claim_notification_deadline_days": 7,
+      "claim_obligations": [
+        "Comunicar el siniestro a la entidad aseguradora en el plazo máximo de siete días desde su ocurrencia.",
+        "Facilitar toda la información sobre las circunstancias y consecuencias del siniestro.",
+        "Acreditar sin duda alguna la ocurrencia del siniestro, constando por escrito: fecha, hora y duración del siniestro; causas conocidas o presuntas; daños sufridos; y, para siniestros de robo, copia de la denuncia efectuada a la autoridad competente.",
+        "Comunicar cualquier notificación judicial, extrajudicial o administrativa relacionada con el siniestro.",
+        "Si el asegurado tiene más de un contrato cubriendo la misma garantía afectada en el siniestro en distintas entidades aseguradoras, debe comunicar a cada una la existencia del resto y sus nombres."
+      ]
+    },
+    "contract_terms": {
+      "duration": "Anual con renovación automática",
+      "renewal_type": "automatic",
+      "cancellation_notice_days_policyholder": 30,
+      "cancellation_notice_days_insurer": null,
+      "termination_causes": [
+        "Incumplimiento de obligaciones del asegurado (ej. no pago de primas)",
+        "Falta de veracidad en la declaración del riesgo",
+        "Cambios significativos en el riesgo no comunicados",
+        "Decisión del asegurado con preaviso de 1 mes antes de la fecha de conclusión del periodo en curso",
+        "Decisión del asegurador con preaviso según normativa aplicable"
+      ],
+      "payment_method": "Domiciliación bancaria o pago con tarjeta",
+      "payment_frequency": [
+        "mensual",
+        "trimestral",
+        "anual"
+      ]
+    },
+    "pricing": {
+      "base_premium": null,
+      "copay_info": null,
+      "pricing_factors": [
+        "Ubicación de la vivienda (urbana/rural)",
+        "Año de construcción y calidad de la construcción",
+        "Superficie construida",
+        "Uso de la vivienda (propietario/inquilino)",
+        "Protecciones físicas de la vivienda (alarmas, cerramientos)",
+        "Suma asegurada para continente y contenido",
+        "Coberturas contratadas (básicas y opcionales)",
+        "Valoración de los bienes (valor real o valor de reposición a nuevo)",
+        "Franquicias aplicables",
+        "Actualización de capitales (ej. IPC)"
+      ],
+      "discounts": [
+        "Descuentos por contratación de coberturas opcionales",
+        "Descuentos por pago anual en lugar de fraccionado",
+        "Descuentos por bundling con otros productos AXA"
+      ]
+    },
+    "geographic_coverage": {
+      "primary_territory": "España",
+      "worldwide_coverage": [
+        "Responsabilidad Civil (Propietario/Inquilino, Privada y Familiar)",
+        "Robo fuera de la vivienda"
+      ],
+      "special_conditions_abroad": "Coberturas de responsabilidad civil y robo aplican a nivel mundial, salvo exclusiones específicas."
+    },
+    "source_documents": [
+      {
+        "filename": "hogar360_ipid.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "hogar360_nota.md",
+        "document_type": "other",
+        "extraction_confidence": 1.0
+      }
+    ]
+  }
+}

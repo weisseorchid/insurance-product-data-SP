@@ -1,0 +1,607 @@
+{
+  "product_id": "urn:C0723-10",
+  "company_key": "C0723",
+  "product_name": "accidentes_individual",
+  "branches": [
+    "01"
+  ],
+  "source_url": "https://www.axa.es/seguros-accidentes/individual",
+  "document_references": [],
+  "analysis_path": null,
+  "fetched_at": null,
+  "metadata": {
+    "analyzed_at": "2026-12-24T09:37:43.340052+00:00",
+    "analyzer_version": "1.0.0",
+    "quality_flags": {
+      "has_known_quality_issues": false,
+      "untrusted": false,
+      "incomplete_inputs": false
+    },
+    "analysis_provenance": {
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "schema_version": "1.0",
+      "prompt_hash": "101687f9bf23a517d087d63785a0641177d5d15e5adc5d52209cedccd8df78a5",
+      "input_hash": "b20dabc17d167531148d70acadcedadfc0b6afeebee79832d1963d9bbc34155e",
+      "markdown_hashes": {
+        "accidentes_individual_ipid.md": "9fc0aeb63a075eb403961952ee6ec6e633eaea37a9f8242ac945f7c84dd342f9",
+        "accidentes_individual_nota.md": "6e672cd1bc1cc50afebe3b29b8c6a0def819a37dba65c250a50be0a510735ddf"
+      },
+      "markdown_files": [
+        "accidentes_individual_ipid.md",
+        "accidentes_individual_nota.md"
+      ]
+    }
+  },
+  "analysis": {
+    "product_summary": {
+      "product_type": "Seguro de Accidentes Individual",
+      "target_audience": "Particulares (personas físicas)",
+      "description_es": "Seguro que garantiza el pago de prestaciones o servicios a consecuencia de un accidente, entendido como lesión corporal derivada de una causa violenta, súbita, externa y ajena a la intencionalidad del asegurado. Cubre tanto la vida privada como profesional del asegurado, con opciones de personalización mediante garantías básicas y adicionales. Incluye coberturas por muerte, invalidez permanente, incapacidad temporal, gastos médicos, asistencia familiar, responsabilidad civil privada y servicios de apoyo psicológico.",
+      "description_en": "Insurance that guarantees the payment of benefits or services as a result of an accident, understood as bodily injury derived from a violent, sudden, external cause unrelated to the insured's intent. Covers both private and professional life of the insured, with options for customization through basic and additional guarantees. Includes coverage for death, permanent disability, temporary incapacity, medical expenses, family assistance, private liability, and psychological support services.",
+      "key_benefits": [
+        "Cobertura por muerte por accidente (garantía obligatoria)",
+        "Cobertura por invalidez permanente por accidente (garantía obligatoria)",
+        "Opciones de capitales adicionales por muerte o invalidez en circunstancias específicas (ej. atraco, agresión)",
+        "Cobertura de gastos médicos y quirúrgicos derivados de accidentes",
+        "Indemnización diaria por hospitalización (por enfermedad o accidente)",
+        "Asistencia familiar y psicológica telefónica",
+        "Responsabilidad civil privada y familiar",
+        "Cobertura mundial (excepto incapacidad temporal, limitada a España)",
+        "Personalización mediante garantías opcionales adaptables a necesidades individuales"
+      ],
+      "insurance_company": "AXA SEGUROS GENERALES, S.A. DE SEGUROS Y REASEGUROS",
+      "administrative_code": "C-0723"
+    },
+    "coverages": [
+      {
+        "name": "Muerte por accidente",
+        "category": "basic",
+        "description": "Pago del capital asegurado al beneficiario designado o, en su defecto, a los derechohabientes en caso de fallecimiento del asegurado causado por un accidente cubierto.",
+        "covered_events": [
+          "Fallecimiento del asegurado como consecuencia directa de un accidente cubierto"
+        ],
+        "benefits": [
+          "Capital asegurado por fallecimiento"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "El capital se pagará según lo establecido en las Condiciones Particulares"
+        ]
+      },
+      {
+        "name": "Invalidez permanente por accidente",
+        "category": "basic",
+        "description": "Indemnización al asegurado en caso de accidente con secuelas permanentes, calculada en función del capital asegurado y del baremo de invalidez incluido en la póliza.",
+        "covered_events": [
+          "Accidente que cause invalidez permanente según baremo"
+        ],
+        "benefits": [
+          "Indemnización calculada según grado de invalidez y capital asegurado"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Se aplicará el baremo de invalidez incluido en la póliza"
+        ]
+      },
+      {
+        "name": "Muerte por infarto de miocardio o derrame cerebral",
+        "category": "optional",
+        "description": "Pago del capital asegurado en caso de fallecimiento del asegurado como consecuencia probada de infarto de miocardio o derrame cerebral (accidente cerebrovascular).",
+        "covered_events": [
+          "Fallecimiento por infarto de miocardio o derrame cerebral"
+        ],
+        "benefits": [
+          "Capital asegurado por fallecimiento"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "La cobertura finaliza al cumplir el asegurado 65 años"
+        ]
+      },
+      {
+        "name": "Muerte por accidente en medio de transporte público",
+        "category": "optional",
+        "description": "Pago del capital asegurado en caso de fallecimiento del asegurado como consecuencia de un accidente ocurrido en transporte público (aéreo, marítimo, fluvial o ferrocarril en líneas regulares).",
+        "covered_events": [
+          "Fallecimiento en accidente de transporte público"
+        ],
+        "benefits": [
+          "Capital asegurado por fallecimiento"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Incapacidad laboral transitoria por accidente",
+        "category": "optional",
+        "description": "Indemnización diaria al asegurado en caso de incapacidad temporal para el ejercicio de su profesión habitual como consecuencia de un accidente.",
+        "covered_events": [
+          "Incapacidad temporal por accidente"
+        ],
+        "benefits": [
+          "Indemnización diaria con máximo de 365 días"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Gastos médicos-quirúrgicos-farmacéuticos",
+        "category": "optional",
+        "description": "Cobertura de gastos médicos, quirúrgicos y farmacéuticos derivados de un accidente durante un plazo máximo de un año. En centros concertados con AXA, la cobertura es ilimitada; en centros no concertados, está limitada según lo establecido en el contrato.",
+        "covered_events": [
+          "Gastos médicos derivados de accidente"
+        ],
+        "benefits": [
+          "Pago de gastos médicos, quirúrgicos y farmacéuticos"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Plazo máximo de cobertura: 1 año"
+        ]
+      },
+      {
+        "name": "Gastos quirúrgicos",
+        "category": "optional",
+        "description": "Cobertura específica de gastos quirúrgicos derivados de un accidente.",
+        "covered_events": [
+          "Gastos quirúrgicos por accidente"
+        ],
+        "benefits": [
+          "Pago de gastos quirúrgicos"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Indemnización diaria por hospitalización (por enfermedad o accidente)",
+        "category": "optional",
+        "description": "Indemnización diaria al asegurado en caso de hospitalización por enfermedad o accidente.",
+        "covered_events": [
+          "Hospitalización por enfermedad o accidente"
+        ],
+        "benefits": [
+          "Indemnización diaria"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 180,
+        "conditions": [
+          "6 meses de carencia si es por enfermedad; 10 meses si es por parto"
+        ]
+      },
+      {
+        "name": "Cirugía plástica estética por accidente",
+        "category": "optional",
+        "description": "Cobertura de gastos derivados de cirugía plástica estética necesaria como consecuencia de un accidente.",
+        "covered_events": [
+          "Cirugía plástica estética por accidente"
+        ],
+        "benefits": [
+          "Pago de gastos de cirugía plástica estética"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Asistencia familiar",
+        "category": "optional",
+        "description": "Servicio de asistencia en viaje (nacional y extranjero) y en el domicilio en caso de accidente, incluyendo apoyo logístico y organizativo.",
+        "covered_events": [
+          "Accidente que requiera asistencia familiar"
+        ],
+        "benefits": [
+          "Asistencia en viaje y en domicilio"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Asistencia psicológica telefónica",
+        "category": "optional",
+        "description": "Servicio telefónico de asistencia psicológica al asegurado.",
+        "covered_events": [
+          "Necesidad de apoyo psicológico tras accidente"
+        ],
+        "benefits": [
+          "Asesoramiento psicológico telefónico"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Capital adicional en caso de muerte por accidente de circulación",
+        "category": "optional",
+        "description": "Pago de un capital adicional en caso de fallecimiento del asegurado como consecuencia de un accidente de circulación.",
+        "covered_events": [
+          "Fallecimiento por accidente de circulación"
+        ],
+        "benefits": [
+          "Capital adicional"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Capital adicional en caso de invalidez por accidente de circulación",
+        "category": "optional",
+        "description": "Pago de un capital adicional en caso de invalidez permanente del asegurado como consecuencia de un accidente de circulación.",
+        "covered_events": [
+          "Invalidez permanente por accidente de circulación"
+        ],
+        "benefits": [
+          "Capital adicional"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Responsabilidad civil privada y familiar",
+        "category": "optional",
+        "description": "Indemnización a terceros por daños materiales o corporales ocasionados involuntariamente por el asegurado o personas que convivan con él.",
+        "covered_events": [
+          "Daños a terceros por responsabilidad del asegurado"
+        ],
+        "benefits": [
+          "Indemnización a terceros"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Invalidez permanente \"progresiva\"",
+        "category": "optional",
+        "description": "Modalidad de invalidez permanente que indemniza con porcentajes superiores al baremo tradicional, pudiendo alcanzar hasta el 225%, 350%, triple o quíntuple del capital contratado según la modalidad seleccionada.",
+        "covered_events": [
+          "Invalidez permanente con progresión de capital"
+        ],
+        "benefits": [
+          "Indemnización superior al baremo tradicional"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "La cobertura de indemnización progresiva finaliza al cumplir el asegurado 60 años, pasando a modalidad sin progresión"
+        ]
+      },
+      {
+        "name": "Capitales adicionales por atraco, agresión o secuestro",
+        "category": "optional",
+        "description": "Pagos adicionales en caso de fallecimiento o invalidez permanente del 100% como consecuencia probada de atraco, agresión o tentativa de secuestro por parte de terceros.",
+        "covered_events": [
+          "Fallecimiento o invalidez por atraco, agresión o secuestro"
+        ],
+        "benefits": [
+          "Capital adicional por fallecimiento o invalidez"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Capitales adicionales por fallecimiento de ambos cónyuges",
+        "category": "optional",
+        "description": "Pago de capital adicional si el asegurado y su cónyuge fallecen a resultas de un mismo accidente y existen hijos menores de 18 años o mayores incapacitados permanentemente como beneficiarios.",
+        "covered_events": [
+          "Fallecimiento simultáneo de ambos cónyuges"
+        ],
+        "benefits": [
+          "Capital adicional"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "No aplica progresión en capitales adicionales por muerte de ambos cónyuges en invalidez progresiva"
+        ]
+      },
+      {
+        "name": "Capital para cancelación de saldos de tarjetas de crédito",
+        "category": "optional",
+        "description": "Pago de un capital para cancelar saldos pendientes de tarjetas de crédito del asegurado el día anterior al siniestro.",
+        "covered_events": [
+          "Siniestro que origine invalidez o fallecimiento"
+        ],
+        "benefits": [
+          "Capital para cancelación de saldos"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Aplicable en caso de invalidez permanente superior al 50% o fallecimiento"
+        ]
+      },
+      {
+        "name": "Capital para sufragar primas de seguros con AXA",
+        "category": "optional",
+        "description": "Pago de un capital equivalente al importe de una anualidad de los contratos de seguro en vigor suscritos por el asegurado con AXA (excepto pensiones y productos financieros).",
+        "covered_events": [
+          "Siniestro que origine invalidez o fallecimiento"
+        ],
+        "benefits": [
+          "Capital para primas de seguros"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Aplicable en caso de invalidez permanente superior al 50% o fallecimiento"
+        ]
+      },
+      {
+        "name": "Capital para gastos de liquidación del Impuesto sobre Sucesiones",
+        "category": "optional",
+        "description": "Pago de un capital para cubrir los gastos derivados de la liquidación del Impuesto sobre Sucesiones.",
+        "covered_events": [
+          "Fallecimiento del asegurado"
+        ],
+        "benefits": [
+          "Capital para gastos de liquidación fiscal"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Capital para acondicionamiento de vivienda o vehículo",
+        "category": "optional",
+        "description": "Pago de un capital para sufragar gastos relacionados con el acondicionamiento especial de accesos en la vivienda o modificaciones técnicas imprescindibles del automóvil.",
+        "covered_events": [
+          "Invalidez permanente superior al 50%"
+        ],
+        "benefits": [
+          "Capital para adaptaciones"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      }
+    ],
+    "exclusions": [
+      {
+        "description": "Autolesiones, suicidio o tentativa de suicidio.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Accidentes ocurridos en estado de embriaguez alcohólica o tóxica.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Accidentes ocurridos antes de la fecha de entrada en vigor del contrato, aunque sus consecuencias se manifiesten durante la vigencia de la póliza.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Actos dolosos o criminales cometidos por el asegurado y/o beneficiario, o con su cooperación.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Enfermedades de cualquier naturaleza, lesiones u otras consecuencias debidas a operaciones, infecciones o tratamientos médicos, cuando no sean resultado de un accidente.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Hernias de cualquier tipo y naturaleza, salvo que se establezca una relación directa con un accidente cubierto por la póliza. Si la hernia no es operable, se pagará un capital en concepto de indemnización por invalidez no superior al 15% del capital base para invalidez permanente.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Para personas con miopía entre 8 y 12 dioptrías: coágulos y hemorragias del globo ocular, córnea, cristalino y retina, así como desprendimientos de retina.",
+        "category": "Específica (salud)",
+        "legal_reference": null
+      },
+      {
+        "description": "Ejercicio de la actividad de piloto, alumno piloto o miembro de la tripulación de una aeronave (civil o militar), salvo pacto expreso en contra.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Accidentes ocurridos durante la práctica de deportes aéreos (incluido paracaidismo), práctica profesional de cualquier deporte, carreras, competiciones, desafíos, apuestas o acciones ilegales.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Uso de ciclomotores/motocicletas en asegurados menores de 25 años, salvo pacto expreso con sobreprima.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Hechos cubiertos por el Consorcio de Compensación de Seguros, así como diferencias entre indemnizaciones del Consorcio y daños reales por aplicación de franquicias o limitaciones.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Daños ocasionados por radiación nuclear, contaminación radiactiva o fenómenos nucleares, cualquiera que sea la causa.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Daños ocasionados por conflictos armados, guerra, confiscación, nacionalización, expropiación, requisa o destrucción de bienes por orden de cualquier gobierno o autoridad.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Todo lo relacionado con epidemias y pandemias declaradas oficialmente.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Infartos de miocardio o derrames cerebrales, salvo pacto expreso en contra.",
+        "category": "Específica (cobertura de muerte por accidente)",
+        "legal_reference": null
+      },
+      {
+        "description": "Actos de mala fe, incumplimiento de obligaciones contractuales, ejercicio de actividad profesional, conducción de aeronaves, embarcaciones con motor o de longitud superior a 4 m, vehículos terrestres a motor, animales en explotación comercial/ganadera y perros potencialmente peligrosos (en cobertura de Responsabilidad Civil).",
+        "category": "Específica (Responsabilidad Civil)",
+        "legal_reference": null
+      },
+      {
+        "description": "Prestaciones no solicitadas a la compañía, enfermedades (salvo consecuencia de accidente), gastos médicos en el país de residencia y práctica de deportes en competición o rescate en mar, montaña y desierto (en cobertura de Asistencia Familiar).",
+        "category": "Específica (Asistencia Familiar)",
+        "legal_reference": null
+      },
+      {
+        "description": "Personas no asegurables: ceguera o fuerte miopía (>12 dioptrías), sordera completa, parálisis, epilepsia, enajenación mental, alcoholismo, ataques de apoplejía, cardiopatías o afecciones cerebrovasculares (salvo pacto expreso), y mayores de 70 años (salvo pacto expreso).",
+        "category": "Específica (personas no asegurables)",
+        "legal_reference": null
+      }
+    ],
+    "limits_and_restrictions": [
+      {
+        "coverage_name": "Invalidez permanente \"progresiva\"",
+        "limit_type": "age_limit",
+        "limit_value": "60 años",
+        "conditions": "La cobertura de indemnización progresiva finaliza al cumplir el asegurado 60 años, pasando a modalidad sin progresión."
+      },
+      {
+        "coverage_name": "Muerte por infarto de miocardio o derrame cerebral",
+        "limit_type": "age_limit",
+        "limit_value": "65 años",
+        "conditions": "La cobertura finaliza al cumplir el asegurado 65 años."
+      },
+      {
+        "coverage_name": "Indemnización diaria por hospitalización",
+        "limit_type": "waiting_period",
+        "limit_value": "180 días (enfermedad) / 300 días (parto)",
+        "conditions": "6 meses de carencia si es por enfermedad; 10 meses si es por parto."
+      },
+      {
+        "coverage_name": "Incapacidad laboral transitoria por accidente",
+        "limit_type": "duration",
+        "limit_value": "365 días",
+        "conditions": "Máximo de 365 días de indemnización."
+      },
+      {
+        "coverage_name": "Gastos médicos-quirúrgicos-farmacéuticos",
+        "limit_type": "duration",
+        "limit_value": "1 año",
+        "conditions": "Plazo máximo de cobertura: 1 año."
+      },
+      {
+        "coverage_name": "Gastos médicos en centros no concertados con AXA",
+        "limit_type": "monetary",
+        "limit_value": "Limitada conforme a lo establecido en el contrato",
+        "conditions": "En centros no concertados, la cobertura es limitada según lo pactado."
+      },
+      {
+        "coverage_name": "Edad de entrada y permanencia",
+        "limit_type": "age_range",
+        "limit_value": "2 a 64 años (entrada) / hasta 70 años (permanencia)",
+        "conditions": "La edad de entrada debe estar entre 2 y 64 años para garantías principales. Límite de permanencia hasta 70 años."
+      },
+      {
+        "coverage_name": "Uso de motos y ciclomotores",
+        "limit_type": "age_restriction",
+        "limit_value": "Menores de 25 años requieren sobreprima",
+        "conditions": "Si el asegurado es menor de 25 años, se requiere pago de sobreprima para cobertura de accidentes en motos/ciclomotores."
+      },
+      {
+        "coverage_name": "Práctica de deportes",
+        "limit_type": "professional_amateur_restriction",
+        "limit_value": "Solo como aficionado/amateur",
+        "conditions": "La práctica de deportes está cubierta solo si se realiza como aficionado/amateur, nunca como profesional."
+      },
+      {
+        "coverage_name": "Invalidez permanente por accidente de circulación",
+        "limit_type": "monetary",
+        "limit_value": "Capital contratado para estas garantías",
+        "conditions": "El capital adicional se abonará según el capital contratado para la garantía de accidente de circulación."
+      },
+      {
+        "coverage_name": "Muerte por accidente de circulación",
+        "limit_type": "monetary",
+        "limit_value": "Capital contratado para estas garantías",
+        "conditions": "El capital adicional se abonará según el capital contratado para la garantía de accidente de circulación."
+      }
+    ],
+    "obligations": {
+      "general_obligations": [
+        "Declarar con exactitud la información solicitada para evaluar el riesgo al contratar el seguro.",
+        "Informar por escrito a AXA de cualquier modificación de la información declarada durante la vigencia del contrato.",
+        "Pagar el precio del seguro en el momento de la contratación y las sucesivas anualidades en los vencimientos correspondientes.",
+        "Emplear todos los medios a su alcance para aminorar los resultados del accidente en caso de siniestro."
+      ],
+      "claim_notification_deadline_days": 7,
+      "claim_obligations": [
+        "Comunicar el siniestro a AXA a la mayor brevedad, dentro del plazo máximo de siete días desde el evento.",
+        "Facilitar toda la información sobre las circunstancias y consecuencias del siniestro."
+      ]
+    },
+    "contract_terms": {
+      "duration": "Anual con renovación automática",
+      "renewal_type": "automatic",
+      "cancellation_notice_days_policyholder": 30,
+      "cancellation_notice_days_insurer": 60,
+      "termination_causes": [
+        "Finalización de la anualidad en que el asegurado cumpla 70 años.",
+        "Comunicación por escrito del tomador con preaviso mínimo de 1 mes antes de la fecha de conclusión del periodo en curso.",
+        "Comunicación por escrito de la aseguradora con preaviso mínimo de 2 meses antes de la fecha de conclusión del periodo en curso.",
+        "Incumplimiento de obligaciones contractuales por parte del tomador o asegurado."
+      ],
+      "payment_method": "Domiciliación bancaria o pago con tarjeta",
+      "payment_frequency": [
+        "anual",
+        "semestral",
+        "trimestral",
+        "mensual"
+      ]
+    },
+    "pricing": {
+      "base_premium": null,
+      "copay_info": null,
+      "pricing_factors": [
+        "Actividad profesional declarada",
+        "Práctica de actividades deportivas o uso de motocicletas",
+        "Garantías y capitales contratados",
+        "Comportamiento siniestral",
+        "Evolución del IPC",
+        "Estado de salud previo y preexistencias declaradas",
+        "Edad del asegurado"
+      ],
+      "discounts": [
+        "Fraccionamiento de prima con recargo (4% semestral, 8% trimestral, 12% mensual)"
+      ]
+    },
+    "geographic_coverage": {
+      "primary_territory": "Mundial",
+      "worldwide_coverage": [
+        "Muerte por accidente",
+        "Invalidez permanente por accidente",
+        "Gastos médicos-quirúrgicos-farmacéuticos",
+        "Indemnización diaria por hospitalización (por accidente)",
+        "Cirugía plástica estética por accidente",
+        "Asistencia familiar",
+        "Asistencia psicológica telefónica",
+        "Responsabilidad civil privada y familiar",
+        "Capitales adicionales por atraco/agresión/accidente de circulación",
+        "Capitales por fallecimiento de ambos cónyuges"
+      ],
+      "special_conditions_abroad": "La cobertura de incapacidad temporal por accidente está limitada al territorio nacional."
+    },
+    "source_documents": [
+      {
+        "filename": "accidentes_individual_ipid.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "accidentes_individual_nota.md",
+        "document_type": "brochure",
+        "extraction_confidence": 1.0
+      }
+    ]
+  }
+}

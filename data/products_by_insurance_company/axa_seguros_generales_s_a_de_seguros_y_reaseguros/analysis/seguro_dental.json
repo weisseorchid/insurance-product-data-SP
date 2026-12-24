@@ -1,0 +1,206 @@
+{
+  "product_id": "urn:C0723-08",
+  "company_key": "C0723",
+  "product_name": "seguro_dental",
+  "branches": [
+    "02"
+  ],
+  "source_url": "https://www.axa.es/seguros-salud-dental",
+  "document_references": [],
+  "analysis_path": null,
+  "fetched_at": null,
+  "metadata": {
+    "analyzed_at": "2026-12-24T09:36:58.309529+00:00",
+    "analyzer_version": "1.0.0",
+    "quality_flags": {
+      "has_known_quality_issues": false,
+      "untrusted": false,
+      "incomplete_inputs": false
+    },
+    "analysis_provenance": {
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "schema_version": "1.0",
+      "prompt_hash": "101687f9bf23a517d087d63785a0641177d5d15e5adc5d52209cedccd8df78a5",
+      "input_hash": "53af330dd7580406bc3b0bea1949c8e47460d5b4d418cc2d197e6dcdc32698fe",
+      "markdown_hashes": {
+        "dental_nota.md": "53af330dd7580406bc3b0bea1949c8e47460d5b4d418cc2d197e6dcdc32698fe"
+      },
+      "markdown_files": [
+        "dental_nota.md"
+      ]
+    }
+  },
+  "analysis": {
+    "product_summary": {
+      "product_type": "Seguro de asistencia odontológica",
+      "target_audience": "Particulares (incluyendo niños de 0 a 10 años con acompañante mayor de 11 años)",
+      "description_es": "Segurdental es un seguro de asistencia odontológica que proporciona acceso a un cuadro dental concertado con prestaciones odontológicas gratuitas y servicios a precios especiales. Cubre tratamientos odontológicos comunes como odontología general, prótesis, periodoncia, implantología, cirugía oral (excluida maxilofacial), ortodoncia y estética. No requiere cuestionario médico y ofrece cobertura 100% en determinadas prestaciones sin participación del asegurado en el coste. Los asegurados de 0 a 10 años no pagan prima si están acompañados por un mayor de 11 años.",
+      "description_en": "Segurdental is a dental assistance insurance that provides access to a contracted dental network with free dental services and special-priced services. It covers common dental treatments such as general dentistry, prosthetics, periodontics, implantology, oral surgery (excluding maxillofacial), orthodontics, and aesthetics. No medical questionnaire is required, and it offers 100% coverage for certain services without the insured's participation in the cost. Insured individuals aged 0 to 10 years do not pay premiums if accompanied by an adult over 11 years.",
+      "key_benefits": [
+        "Acceso libre a prestaciones odontológicas gratuitas en cuadro concertado",
+        "Cobertura 100% en visitas, exodoncias, prótesis (composturas y rebases), y odontología preventiva",
+        "Sin cuestionario médico",
+        "Descuentos por pago fraccionado (hasta 4% anual) y por número de asegurados (hasta 39.39%)",
+        "Primas exentas de impuesto sobre primas de seguro (excepto parte destinada a garantías de asistencia en viaje)",
+        "Cobertura para niños de 0 a 10 años sin coste si acompañados por un mayor de 11 años"
+      ],
+      "insurance_company": "AXA SEGUROS GENERALES, S. A. DE SEGUROS Y REASEGUROS",
+      "administrative_code": "C-0723"
+    },
+    "coverages": [
+      {
+        "name": "Visitas odontológicas",
+        "category": "basic",
+        "description": "Cobertura de primeras visitas, visitas de revisión y visitas de urgencia en odontología general, ortodoncia, periodoncia, implantología y odontopediatría con 100% de cobertura sin participación del asegurado.",
+        "covered_events": [
+          "Primeras visitas de odontología, ortodoncia, periodoncia, implantología y odontopediatría",
+          "Visitas de revisión",
+          "Visitas de urgencia"
+        ],
+        "benefits": [
+          "Cobertura al 100% sin coste para el asegurado"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Exodoncias",
+        "category": "basic",
+        "description": "Cobertura de extracciones simples de piezas dentales con 100% de cobertura sin participación del asegurado.",
+        "covered_events": [
+          "Extracciones simples de piezas dentales"
+        ],
+        "benefits": [
+          "Cobertura al 100% sin coste para el asegurado"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Prótesis (composturas y rebases)",
+        "category": "basic",
+        "description": "Cobertura de composturas y rebases de prótesis durante la vigencia de la póliza con 100% de cobertura sin participación del asegurado.",
+        "covered_events": [
+          "Composturas de prótesis",
+          "Rebases de prótesis"
+        ],
+        "benefits": [
+          "Cobertura al 100% sin coste para el asegurado durante la vigencia de la póliza"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Odontología preventiva",
+        "category": "basic",
+        "description": "Cobertura de tratamientos preventivos como fluorizaciones, sellados oclusales, limpieza de boca, educación bucal y pruebas diagnósticas (radiografías intrabucales, ortopantomografías, telerradiografía) con 100% de cobertura sin participación del asegurado.",
+        "covered_events": [
+          "Fluorizaciones",
+          "Sellados oclusales",
+          "Limpieza de boca",
+          "Educación bucal",
+          "Pruebas diagnósticas (radiología, ortopantomografías, telerradiografía)"
+        ],
+        "benefits": [
+          "Cobertura al 100% sin coste para el asegurado"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Resto de prestaciones odontológicas",
+        "category": "basic",
+        "description": "Prestaciones odontológicas no incluidas en la cobertura 100% que se aplican según el cuadro franquiciado detallado en función de la patología. Los importes máximos (franquicias) aplicables por los proveedores pueden consultarse en www.axa.es.",
+        "covered_events": [
+          "Tratamientos odontológicos comunes no especificados en cobertura 100% (ej. endodoncias, obturaciones, etc.)"
+        ],
+        "benefits": [
+          "Acceso a servicios a precios especiales según cuadro franquiciado"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Aplicación de franquicias según cuadro odontológico concertado"
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "description": "Asistencia sanitaria odontológica prestada por profesionales o en centros distintos a los incluidos en el Cuadro odontológico concertado.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Composturas y piezas a añadir a las prótesis colocadas en la boca del asegurado antes de concertar la presente póliza.",
+        "category": "General",
+        "legal_reference": null
+      }
+    ],
+    "limits_and_restrictions": [],
+    "obligations": {
+      "general_obligations": [
+        "Pago de la prima en la forma y plazo establecidos (domiciliación bancaria obligatoria)",
+        "Comunicar cualquier cambio en los datos del asegurado que pueda afectar al riesgo",
+        "Utilizar los servicios del cuadro odontológico concertado para acceder a las coberturas",
+        "Cumplir con las condiciones de uso del seguro y las indicaciones de los profesionales del cuadro concertado"
+      ],
+      "claim_notification_deadline_days": null,
+      "claim_obligations": [
+        "Presentar la tarjeta individual de asegurado al acceder a los servicios",
+        "Consultar las franquicias aplicables en www.axa.es antes de recibir tratamientos no cubiertos al 100%",
+        "En caso de reclamación, seguir el procedimiento establecido por AXA para la atención de quejas y reclamaciones"
+      ]
+    },
+    "contract_terms": {
+      "duration": "Anual con prórroga tácita por períodos no superiores a un año",
+      "renewal_type": "automatic",
+      "cancellation_notice_days_policyholder": 1,
+      "cancellation_notice_days_insurer": 2,
+      "termination_causes": [
+        "Falta de pago de la prima",
+        "Oposición a la prórroga por cualquiera de las partes con el plazo de preaviso correspondiente",
+        "Resolución del contrato por incumplimiento de obligaciones del tomador",
+        "Extinción por baja de asegurado"
+      ],
+      "payment_method": "Domiciliación bancaria obligatoria",
+      "payment_frequency": [
+        "mensual",
+        "trimestral",
+        "semestral",
+        "anual"
+      ]
+    },
+    "pricing": {
+      "base_premium": "9,9€ por asegurado y mes (mayores de 11 años). 0€ para asegurados de 0 a 10 años acompañados por un mayor de 11 años.",
+      "copay_info": null,
+      "pricing_factors": [
+        "Edad del asegurado",
+        "Número de asegurados en la póliza (descuentos por volumen)",
+        "Forma de pago (descuentos por pago fraccionado)",
+        "IPC sanitario, evolución de costes de servicios sanitarios e innovaciones tecnológicas médicas (para actualización de primas en renovaciones)"
+      ],
+      "discounts": [
+        "Descuento por pago fraccionado: 2% (trimestral), 3% (semestral), 4% (anual)",
+        "Descuento por número de asegurados: 19.23% (2 asegurados), 29.31% (3 asegurados), 39.39% (>3 asegurados)",
+        "Exención de prima para asegurados de 0 a 10 años acompañados por un mayor de 11 años"
+      ]
+    },
+    "geographic_coverage": {
+      "primary_territory": "España",
+      "worldwide_coverage": null,
+      "special_conditions_abroad": null
+    },
+    "source_documents": [
+      {
+        "filename": "dental_nota.md",
+        "document_type": "other",
+        "extraction_confidence": 1.0
+      }
+    ]
+  }
+}

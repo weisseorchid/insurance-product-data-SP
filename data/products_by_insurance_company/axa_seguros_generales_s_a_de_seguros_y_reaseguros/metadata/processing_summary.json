@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "processed_at": "2026-12-24T09:31:05.452535+00:00",
+  "processor": {
+    "name": "process_pdfs",
+    "version": "1.0.0",
+    "converter": "markitdown[pdf]"
+  },
+  "company_key": "C0723",
+  "summary": {
+    "total_files": 3,
+    "successful": 0,
+    "failed": 3
+  },
+  "products": [
+    {
+      "product_name": "decesos",
+      "total_files": 1,
+      "successful": 0,
+      "failed": 1,
+      "files": [
+        {
+          "file_name": "8c6adfa2df4c6754e20c25e7160c2fd31fe9b033f3d602253f424d1c736a56df.pdf",
+          "success": false,
+          "error": "Empty or near-empty markdown (14 chars < 100 required)"
+        }
+      ]
+    },
+    {
+      "product_name": "hogar_unico",
+      "total_files": 1,
+      "successful": 0,
+      "failed": 1,
+      "files": [
+        {
+          "file_name": "4c03891f23da976c3821d7ec4fa99f546c1485197815a8cba050e6641ea7e51f.pdf",
+          "success": false,
+          "error": "Empty or near-empty markdown (0 chars < 100 required)"
+        }
+      ]
+    },
+    {
+      "product_name": "seguro_dental",
+      "total_files": 1,
+      "successful": 0,
+      "failed": 1,
+      "files": [
+        {
+          "file_name": "2cede216d6d4c9211947c913c11aba91aa16698ab3c96d756deccb516cbfe3c5.pdf",
+          "success": false,
+          "error": "Empty or near-empty markdown (8 chars < 100 required)"
+        }
+      ]
+    }
+  ]
+}

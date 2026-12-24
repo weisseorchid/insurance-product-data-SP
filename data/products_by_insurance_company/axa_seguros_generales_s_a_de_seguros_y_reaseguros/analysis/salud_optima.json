@@ -1,0 +1,1232 @@
+{
+  "product_id": "urn:C0723-06",
+  "company_key": "C0723",
+  "product_name": "salud_optima",
+  "branches": [
+    "02"
+  ],
+  "source_url": "https://www.axa.es/seguros-de-salud/optima-familiar",
+  "document_references": [],
+  "analysis_path": null,
+  "fetched_at": null,
+  "metadata": {
+    "analyzed_at": "2026-12-24T09:35:55.754406+00:00",
+    "analyzer_version": "1.0.0",
+    "quality_flags": {
+      "has_known_quality_issues": false,
+      "untrusted": false,
+      "incomplete_inputs": false
+    },
+    "analysis_provenance": {
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "schema_version": "1.0",
+      "prompt_hash": "101687f9bf23a517d087d63785a0641177d5d15e5adc5d52209cedccd8df78a5",
+      "input_hash": "c92c97a227f81af46556f82a457ec0bbe4d07a89aabb41de62551a1326f00548",
+      "markdown_hashes": {
+        "optima_ipid.md": "4d3eae970ec3b21c4d3e9095d5b8cbdebcbdae2024648823240dff22a0f7ce8e",
+        "optima_nota.md": "99f2eee478e80983cd02057a77be924d1c4b2ae19d2b74a9edd29ed0e18eb5cb"
+      },
+      "markdown_files": [
+        "optima_ipid.md",
+        "optima_nota.md"
+      ]
+    }
+  },
+  "analysis": {
+    "product_summary": {
+      "product_type": "Seguro de Salud",
+      "target_audience": "Particulares (individuales y/o familiares)",
+      "description_es": "Seguro de asistencia sanitaria con cuadro médico concertado que ofrece acceso fácil y rápido a más de 44.000 servicios médicos, incluyendo medicina hospitalaria y extrahospitalaria a nivel nacional. Modalidad sin copagos, con cobertura dental básica y opcional, y acceso a programas de medicina preventiva. Incluye servicios de urgencias 24 horas, hospitalización médica y quirúrgica, rehabilitación, psicología (con límite de 20 sesiones anuales), orientación médica telefónica, segunda opinión médica, y asistencia en viaje (15.000€).",
+      "description_en": "Health insurance with a contracted medical network offering easy and quick access to over 44,000 medical services, including hospital and outpatient care nationwide. No copayments, with basic and optional dental coverage, and access to preventive medicine programs. Includes 24-hour emergency services, medical and surgical hospitalization, rehabilitation, psychology (with a limit of 20 annual sessions), telephone medical guidance, second medical opinion, and travel assistance (15,000€).",
+      "key_benefits": [
+        "Acceso a más de 44.000 servicios médicos concertados",
+        "Sin copagos en la modalidad contratada",
+        "Cobertura dental básica incluida",
+        "Cobertura dental opcional con reembolso",
+        "Programas de medicina preventiva",
+        "Urgencias 24 horas",
+        "Hospitalización médica y quirúrgica sin límite de días",
+        "Rehabilitación funcional y fisioterapia",
+        "Psicología con límite de 20 sesiones anuales",
+        "Orientación médica telefónica y segunda opinión médica",
+        "Asistencia en viaje (15.000€)",
+        "Protección de pagos (hasta 6 meses)",
+        "Servicios de bienestar y salud con descuentos",
+        "Amplia gama de especialidades médicas y quirúrgicas"
+      ],
+      "insurance_company": "AXA SEGUROS GENERALES, S.A. DE SEGUROS Y REASEGUROS",
+      "administrative_code": "C-0723"
+    },
+    "coverages": [
+      {
+        "name": "Medicina general, pediatría y puericultura",
+        "category": "basic",
+        "description": "Consultas de medicina general, pediatría y puericultura incluidas en el cuadro médico concertado.",
+        "covered_events": [
+          "Consultas de medicina general",
+          "Consultas de pediatría",
+          "Consultas de puericultura"
+        ],
+        "benefits": [
+          "Acceso a profesionales médicos concertados",
+          "Consultas sin copagos"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Servicio de enfermería",
+        "category": "basic",
+        "description": "Servicios de enfermería incluidos en el cuadro médico concertado.",
+        "covered_events": [
+          "Consultas de enfermería",
+          "Cuidados de enfermería"
+        ],
+        "benefits": [
+          "Acceso a profesionales de enfermería concertados",
+          "Servicios sin copagos"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Urgencias a domicilio (Medicina General, Pediatría y Enfermería)",
+        "category": "basic",
+        "description": "Servicio de urgencias a domicilio para medicina general, pediatría y enfermería, con reembolso de gastos previa valoración.",
+        "covered_events": [
+          "Urgencias médicas a domicilio",
+          "Urgencias pediátricas a domicilio",
+          "Urgencias de enfermería a domicilio"
+        ],
+        "benefits": [
+          "Reembolso de hasta 306,44€ por visita (tras justificación y aceptación del siniestro)",
+          "Acceso a profesionales ajenos al cuadro médico en casos de urgencia"
+        ],
+        "capital_or_limit": "306,44€ por visita",
+        "waiting_period_days": null,
+        "conditions": [
+          "Reembolso sujeto a justificación de gastos y aceptación del siniestro por AXA",
+          "No aplicable a urgencias vitales"
+        ]
+      },
+      {
+        "name": "Centro de urgencias 24 horas",
+        "category": "basic",
+        "description": "Acceso a centros de urgencias disponibles 24 horas al día.",
+        "covered_events": [
+          "Atención en centros de urgencias 24 horas"
+        ],
+        "benefits": [
+          "Atención médica inmediata en centros concertados"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Amplia gama de especialidades médicas y quirúrgicas",
+        "category": "basic",
+        "description": "Cobertura de consultas y tratamientos en múltiples especialidades médicas y quirúrgicas incluidas en el cuadro médico.",
+        "covered_events": [
+          "Consultas y tratamientos en alergología, cardiología, endocrinología, hematología, medicina interna, nefrología, neumología, oncología, psiquiatría, rehabilitación, reumatología, tratamiento del dolor",
+          "Cirugía cardíaca, cirugía general, cirugía maxilofacial, cirugía pediátrica, cirugía torácica, cirugía vascular, dermatología, ginecología y obstetricia, neurocirugía, oftalmología, otorrinolaringología, traumatología, urología"
+        ],
+        "benefits": [
+          "Acceso a especialistas concertados",
+          "Consultas y tratamientos sin copagos"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Servicios y medios de diagnóstico y tratamiento",
+        "category": "basic",
+        "description": "Cobertura de pruebas diagnósticas y tratamientos incluidos en el cuadro médico.",
+        "covered_events": [
+          "Análisis clínicos y biológicos",
+          "Aerosolterapia",
+          "Ecografías",
+          "Mamografías",
+          "Radiología y medios de contraste",
+          "Amniocentesis",
+          "Anatomía patológica",
+          "Arteriografía digital",
+          "Densitometría ósea",
+          "Ergometría",
+          "Estudios genéticos",
+          "Gammagrafía",
+          "Resonancia magnética nuclear (RNM)",
+          "Scanner-TAC",
+          "PET para seguimiento oncológico",
+          "TAC DMD",
+          "Mamografía 3D (Tomosíntesis)",
+          "Diagnóstico precoz de glaucoma",
+          "Cápsula endoscópica",
+          "Ecobroncoscopia (EBUS)",
+          "Elastografía hepática (Fibroscan)",
+          "Microscopía de epiluminiscencia digitalizada"
+        ],
+        "benefits": [
+          "Acceso a pruebas diagnósticas concertadas",
+          "Tratamientos incluidos sin copagos"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 180,
+        "conditions": [
+          "Algunas pruebas requieren autorización previa de AXA"
+        ]
+      },
+      {
+        "name": "Servicio de fisioterapia y rehabilitación funcional",
+        "category": "basic",
+        "description": "Cobertura de servicios de fisioterapia y rehabilitación funcional del aparato locomotor.",
+        "covered_events": [
+          "Sesiones de fisioterapia",
+          "Rehabilitación funcional"
+        ],
+        "benefits": [
+          "Acceso a servicios concertados",
+          "Tratamientos sin copagos"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 180,
+        "conditions": null
+      },
+      {
+        "name": "Poliquimioterapia ambulatoria y en clínica/u hospital",
+        "category": "basic",
+        "description": "Cobertura de tratamientos de poliquimioterapia ambulatoria, incluyendo medicación Port-a-cath y bombas de infusión en quimioterapia.",
+        "covered_events": [
+          "Tratamientos de poliquimioterapia ambulatoria",
+          "Tratamientos de poliquimioterapia en clínica u hospital"
+        ],
+        "benefits": [
+          "Acceso a tratamientos concertados",
+          "Inclusión de medicación específica"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 180,
+        "conditions": null
+      },
+      {
+        "name": "Servicio de ambulancia",
+        "category": "basic",
+        "description": "Cobertura de servicios de ambulancia para traslados médicos.",
+        "covered_events": [
+          "Traslados en ambulancia por motivos médicos"
+        ],
+        "benefits": [
+          "Acceso a servicios concertados"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Hospitalización médica, quirúrgica y Unidad de Cuidados Intensivos (UCI)",
+        "category": "basic",
+        "description": "Cobertura de hospitalización médica, quirúrgica y en UCI sin límite de días.",
+        "covered_events": [
+          "Hospitalización médica",
+          "Hospitalización quirúrgica",
+          "Estancia en UCI"
+        ],
+        "benefits": [
+          "Acceso a centros hospitalarios concertados",
+          "Sin límite de días de estancia"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 180,
+        "conditions": [
+          "Algunos casos requieren autorización previa de AXA"
+        ]
+      },
+      {
+        "name": "Embarazo y parto",
+        "category": "basic",
+        "description": "Cobertura de asistencia al embarazo, parto (normal o cesárea) y hospitalización asociada.",
+        "covered_events": [
+          "Asistencia al embarazo",
+          "Parto normal o cesárea",
+          "Hospitalización por parto"
+        ],
+        "benefits": [
+          "Acceso a servicios concertados",
+          "Hospitalización incluida"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 240,
+        "conditions": [
+          "No aplicable en partos con riesgo vital para madre o feto, o partos prematuros (antes de 259 días o 37 semanas)"
+        ]
+      },
+      {
+        "name": "Programas AXA de medicina preventiva",
+        "category": "basic",
+        "description": "Acceso a programas de medicina preventiva incluidos en el seguro.",
+        "covered_events": [
+          "Programas de prevención y detección precoz"
+        ],
+        "benefits": [
+          "Acceso a chequeos médicos y pruebas preventivas"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Cobertura dental básica",
+        "category": "basic",
+        "description": "Cobertura dental básica que incluye limpieza de boca anual, consultas, extracciones, etc.",
+        "covered_events": [
+          "Consultas dentales",
+          "Extracciones dentales",
+          "Limpieza de boca anual"
+        ],
+        "benefits": [
+          "Acceso a servicios dentales concertados"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Cobertura dental ampliada (opcional)",
+        "category": "optional",
+        "description": "Cobertura dental opcional que incluye reembolso para 4 empastes anuales por asegurado, con límite de 181,05€ anuales.",
+        "covered_events": [
+          "Empastes dentales"
+        ],
+        "benefits": [
+          "Reembolso de hasta 181,05€ anuales por asegurado",
+          "Hasta 4 empastes anuales"
+        ],
+        "capital_or_limit": "181,05€ anuales",
+        "waiting_period_days": 210,
+        "conditions": [
+          "Reembolso sujeto a justificación de gastos y aceptación del siniestro por AXA"
+        ]
+      },
+      {
+        "name": "Orientación médica telefónica",
+        "category": "basic",
+        "description": "Servicio de orientación médica telefónica 24 horas.",
+        "covered_events": [
+          "Consultas médicas por teléfono"
+        ],
+        "benefits": [
+          "Asesoramiento médico telefónico 24 horas"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Segunda opinión médica",
+        "category": "basic",
+        "description": "Servicio de segunda opinión médica con acceso a centros de referencia en EEUU.",
+        "covered_events": [
+          "Segunda opinión médica"
+        ],
+        "benefits": [
+          "Acceso a segunda opinión médica",
+          "Descuentos en centros de referencia en EEUU"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Asistencia psicológica telefónica",
+        "category": "basic",
+        "description": "Servicio de asistencia psicológica telefónica 24 horas.",
+        "covered_events": [
+          "Consultas psicológicas por teléfono"
+        ],
+        "benefits": [
+          "Asesoramiento psicológico telefónico 24 horas"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Psicología (con límite de 20 sesiones anuales)",
+        "category": "basic",
+        "description": "Cobertura de sesiones de psicología con un límite de 20 sesiones anuales.",
+        "covered_events": [
+          "Sesiones de psicología"
+        ],
+        "benefits": [
+          "Hasta 20 sesiones anuales por asegurado"
+        ],
+        "capital_or_limit": "20 sesiones anuales",
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Protección de pagos",
+        "category": "basic",
+        "description": "Cobertura de protección de pagos en caso de desempleo o incapacidad temporal (máximo 6 meses).",
+        "covered_events": [
+          "Desempleo",
+          "Incapacidad temporal"
+        ],
+        "benefits": [
+          "Cobertura de pagos del seguro durante un máximo de 6 meses"
+        ],
+        "capital_or_limit": "6 meses",
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Servicios franquiciados de bienestar y salud",
+        "category": "basic",
+        "description": "Acceso a servicios de bienestar y salud con descuentos en tratamientos alternativos y terapias complementarias.",
+        "covered_events": [
+          "Tratamientos alternativos",
+          "Terapias complementarias"
+        ],
+        "benefits": [
+          "Descuentos en servicios de bienestar y salud"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Asistencia en viaje",
+        "category": "basic",
+        "description": "Cobertura de asistencia médica en viaje con un límite de 15.000€.",
+        "covered_events": [
+          "Asistencia médica durante viajes"
+        ],
+        "benefits": [
+          "Cobertura de gastos médicos en viaje hasta 15.000€"
+        ],
+        "capital_or_limit": "15.000€",
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Monitorización neurofisiológica intraoperatoria (opcional)",
+        "category": "optional",
+        "description": "Cobertura opcional de monitorización neurofisiológica intraoperatoria.",
+        "covered_events": [
+          "Monitorización neurofisiológica durante intervenciones quirúrgicas"
+        ],
+        "benefits": [
+          "Acceso a monitorización especializada"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Sujeto a autorización previa de AXA"
+        ]
+      },
+      {
+        "name": "Factores de crecimiento (opcional)",
+        "category": "optional",
+        "description": "Cobertura opcional de tratamientos con factores de crecimiento.",
+        "covered_events": [
+          "Tratamientos con factores de crecimiento"
+        ],
+        "benefits": [
+          "Acceso a tratamientos con factores de crecimiento"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Sujeto a autorización previa de AXA"
+        ]
+      },
+      {
+        "name": "Conservación de células del cordón umbilical (opcional)",
+        "category": "optional",
+        "description": "Cobertura opcional de conservación de células del cordón umbilical.",
+        "covered_events": [
+          "Conservación de células del cordón umbilical"
+        ],
+        "benefits": [
+          "Acceso a servicios de conservación de células del cordón umbilical"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 240,
+        "conditions": null
+      },
+      {
+        "name": "Firmas genéticas (Oncotype®, Prosigna®) (opcional)",
+        "category": "optional",
+        "description": "Cobertura opcional de pruebas genéticas como Oncotype® y Prosigna®.",
+        "covered_events": [
+          "Pruebas genéticas Oncotype®",
+          "Pruebas genéticas Prosigna®"
+        ],
+        "benefits": [
+          "Acceso a pruebas genéticas avanzadas"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 720,
+        "conditions": [
+          "Sujeto a autorización previa de AXA"
+        ]
+      },
+      {
+        "name": "Reembolso de gastos hasta 32.254,49€",
+        "category": "basic",
+        "description": "Cobertura de reembolso de gastos médicos hasta un límite de 32.254,49€.",
+        "covered_events": [
+          "Gastos médicos no cubiertos por el cuadro médico"
+        ],
+        "benefits": [
+          "Reembolso de gastos hasta 32.254,49€"
+        ],
+        "capital_or_limit": "32.254,49€",
+        "waiting_period_days": null,
+        "conditions": [
+          "Sujeto a justificación de gastos y aceptación del siniestro por AXA"
+        ]
+      },
+      {
+        "name": "Hospitalización psiquiátrica",
+        "category": "basic",
+        "description": "Cobertura de hospitalización psiquiátrica con un límite de 60 días al año.",
+        "covered_events": [
+          "Hospitalización psiquiátrica"
+        ],
+        "benefits": [
+          "Acceso a servicios psiquiátricos concertados",
+          "Hasta 60 días de hospitalización anuales"
+        ],
+        "capital_or_limit": "60 días al año",
+        "waiting_period_days": null,
+        "conditions": [
+          "Sujeto a autorización previa de AXA"
+        ]
+      },
+      {
+        "name": "Programa de Hospitalización en Domicilio",
+        "category": "basic",
+        "description": "Cobertura de hospitalización en domicilio para tratamientos médicos específicos.",
+        "covered_events": [
+          "Hospitalización en domicilio"
+        ],
+        "benefits": [
+          "Tratamientos médicos en domicilio"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Sujeto a autorización previa de AXA"
+        ]
+      },
+      {
+        "name": "Ingresos por trastornos alimentarios en centro ITA",
+        "category": "basic",
+        "description": "Cobertura de ingresos por trastornos alimentarios en centros especializados ITA.",
+        "covered_events": [
+          "Ingresos por trastornos alimentarios"
+        ],
+        "benefits": [
+          "Acceso a centros especializados ITA"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Sujeto a autorización previa de AXA"
+        ]
+      },
+      {
+        "name": "Dianas terapéuticas",
+        "category": "basic",
+        "description": "Cobertura de tratamientos con dianas terapéuticas.",
+        "covered_events": [
+          "Tratamientos con dianas terapéuticas"
+        ],
+        "benefits": [
+          "Acceso a tratamientos avanzados"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Sujeto a autorización previa de AXA"
+        ]
+      },
+      {
+        "name": "Rehabilitación de la incontinencia urinaria",
+        "category": "basic",
+        "description": "Cobertura de rehabilitación de la incontinencia urinaria.",
+        "covered_events": [
+          "Rehabilitación de incontinencia urinaria"
+        ],
+        "benefits": [
+          "Acceso a servicios de rehabilitación"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 360,
+        "conditions": null
+      },
+      {
+        "name": "Diagnóstico precoz cáncer de colon",
+        "category": "basic",
+        "description": "Cobertura de diagnóstico precoz de cáncer de colon.",
+        "covered_events": [
+          "Pruebas de diagnóstico precoz de cáncer de colon"
+        ],
+        "benefits": [
+          "Acceso a pruebas de detección precoz"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Podología en consultorio",
+        "category": "basic",
+        "description": "Cobertura de servicios de podología en consultorio.",
+        "covered_events": [
+          "Consultas de podología"
+        ],
+        "benefits": [
+          "Acceso a servicios de podología concertados"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Foniatría y logopedia",
+        "category": "basic",
+        "description": "Cobertura de servicios de foniatría y logopedia, incluyendo patologías del habla, lenguaje y voz.",
+        "covered_events": [
+          "Sesiones de foniatría y logopedia",
+          "Patologías del habla, lenguaje y voz"
+        ],
+        "benefits": [
+          "Acceso a servicios concertados"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Incluye patologías oncológicas, infecciosas o traumáticas de las cuerdas vocales"
+        ]
+      },
+      {
+        "name": "Oxigenoterapia y ventiloterapia a domicilio",
+        "category": "basic",
+        "description": "Cobertura de servicios de oxigenoterapia y ventiloterapia a domicilio.",
+        "covered_events": [
+          "Tratamientos de oxigenoterapia a domicilio",
+          "Tratamientos de ventiloterapia a domicilio"
+        ],
+        "benefits": [
+          "Acceso a servicios a domicilio"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Amplio catálogo de prótesis",
+        "category": "basic",
+        "description": "Cobertura de prótesis incluidas en el cuadro médico, como mallas quirúrgicas para hernias, stents coronarios, lentes intraoculares, etc.",
+        "covered_events": [
+          "Prótesis médicas concertadas"
+        ],
+        "benefits": [
+          "Acceso a prótesis incluidas en el cuadro médico"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Clases preparación al parto",
+        "category": "basic",
+        "description": "Cobertura de clases de preparación al parto.",
+        "covered_events": [
+          "Clases de preparación al parto"
+        ],
+        "benefits": [
+          "Acceso a clases concertadas"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 240,
+        "conditions": null
+      },
+      {
+        "name": "Pruebas diagnósticas de esterilidad",
+        "category": "basic",
+        "description": "Cobertura de pruebas diagnósticas de esterilidad.",
+        "covered_events": [
+          "Pruebas diagnósticas de esterilidad"
+        ],
+        "benefits": [
+          "Acceso a pruebas concertadas"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Chequeo médico",
+        "category": "basic",
+        "description": "Cobertura de chequeos médicos preventivos.",
+        "covered_events": [
+          "Chequeos médicos"
+        ],
+        "benefits": [
+          "Acceso a chequeos médicos concertados"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Programa de salud dental para embarazadas",
+        "category": "basic",
+        "description": "Cobertura de programa de salud dental específico para embarazadas.",
+        "covered_events": [
+          "Atención dental durante el embarazo"
+        ],
+        "benefits": [
+          "Acceso a servicios dentales concertados para embarazadas"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      },
+      {
+        "name": "Cuidados postparto a domicilio",
+        "category": "basic",
+        "description": "Cobertura de cuidados postparto a domicilio.",
+        "covered_events": [
+          "Cuidados postparto en el hogar"
+        ],
+        "benefits": [
+          "Acceso a servicios de cuidados postparto a domicilio"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 240,
+        "conditions": null
+      },
+      {
+        "name": "Micropigmentación areolar",
+        "category": "basic",
+        "description": "Cobertura de micropigmentación areolar.",
+        "covered_events": [
+          "Micropigmentación areolar"
+        ],
+        "benefits": [
+          "Acceso a servicios de micropigmentación areolar"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 240,
+        "conditions": null
+      },
+      {
+        "name": "Telerehabilitación infanto-juvenil",
+        "category": "basic",
+        "description": "Cobertura de telerehabilitación para pacientes infanto-juveniles.",
+        "covered_events": [
+          "Sesiones de telerehabilitación infanto-juvenil"
+        ],
+        "benefits": [
+          "Acceso a servicios de telerehabilitación"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 360,
+        "conditions": null
+      },
+      {
+        "name": "Determinación BRCA Plus",
+        "category": "basic",
+        "description": "Cobertura de determinación BRCA Plus.",
+        "covered_events": [
+          "Pruebas genéticas BRCA Plus"
+        ],
+        "benefits": [
+          "Acceso a pruebas genéticas avanzadas"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 720,
+        "conditions": [
+          "Sujeto a autorización previa de AXA"
+        ]
+      },
+      {
+        "name": "Mastectomía/Ooferectomía preventivas",
+        "category": "basic",
+        "description": "Cobertura de mastectomía u ooferectomía preventivas.",
+        "covered_events": [
+          "Mastectomía preventiva",
+          "Ooferectomía preventiva"
+        ],
+        "benefits": [
+          "Acceso a intervenciones preventivas"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 720,
+        "conditions": [
+          "Sujeto a autorización previa de AXA"
+        ]
+      },
+      {
+        "name": "Terapia de Presión Negativa (TPN)",
+        "category": "basic",
+        "description": "Cobertura de terapia de presión negativa (TPN).",
+        "covered_events": [
+          "Tratamientos con terapia de presión negativa"
+        ],
+        "benefits": [
+          "Acceso a terapia de presión negativa"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Sujeto a autorización previa de AXA"
+        ]
+      },
+      {
+        "name": "Láser en intervenciones quirúrgicas",
+        "category": "basic",
+        "description": "Cobertura de uso de láser en intervenciones quirúrgicas específicas (otorrino, ginecología, coloproctología).",
+        "covered_events": [
+          "Intervenciones quirúrgicas con láser en otorrinolaringología, ginecología y coloproctología"
+        ],
+        "benefits": [
+          "Acceso a intervenciones con láser concertadas"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Sujeto a autorización previa de AXA"
+        ]
+      },
+      {
+        "name": "Láser verde para intervenciones de próstata",
+        "category": "basic",
+        "description": "Cobertura de uso de láser verde en intervenciones de próstata.",
+        "covered_events": [
+          "Intervenciones de próstata con láser verde"
+        ],
+        "benefits": [
+          "Acceso a intervenciones con láser verde concertadas"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Sujeto a autorización previa de AXA"
+        ]
+      },
+      {
+        "name": "Láser holmio/thulio enucleación cáncer de próstata/HBP",
+        "category": "basic",
+        "description": "Cobertura de uso de láser holmio/thulio para enucleación de cáncer de próstata o HBP.",
+        "covered_events": [
+          "Intervenciones de enucleación con láser holmio/thulio"
+        ],
+        "benefits": [
+          "Acceso a intervenciones con láser especializado concertadas"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Sujeto a autorización previa de AXA"
+        ]
+      },
+      {
+        "name": "Utilización de radiofrecuencia y crioablación",
+        "category": "basic",
+        "description": "Cobertura de uso de radiofrecuencia y crioablación en tratamientos médicos.",
+        "covered_events": [
+          "Tratamientos con radiofrecuencia",
+          "Tratamientos con crioablación"
+        ],
+        "benefits": [
+          "Acceso a tratamientos avanzados concertados"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Sujeto a autorización previa de AXA"
+        ]
+      },
+      {
+        "name": "Corrección por técnica láser de la miopía, astigmatismo e hipermetropía",
+        "category": "basic",
+        "description": "Cobertura de corrección de defectos visuales mediante técnica láser (miopía, astigmatismo, hipermetropía).",
+        "covered_events": [
+          "Cirugía refractiva con láser"
+        ],
+        "benefits": [
+          "Acceso a cirugía refractiva concertada"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Sujeto a autorización previa de AXA"
+        ]
+      },
+      {
+        "name": "Diálisis y hemodiálisis para insuficiencia renal aguda",
+        "category": "basic",
+        "description": "Cobertura de diálisis y hemodiálisis para insuficiencia renal aguda (máximo 10 sesiones al año).",
+        "covered_events": [
+          "Tratamientos de diálisis",
+          "Tratamientos de hemodiálisis"
+        ],
+        "benefits": [
+          "Hasta 10 sesiones anuales de diálisis/hemodiálisis"
+        ],
+        "capital_or_limit": "10 sesiones al año",
+        "waiting_period_days": 180,
+        "conditions": null
+      },
+      {
+        "name": "Intervenciones de ligadura de trompas o vasectomía",
+        "category": "basic",
+        "description": "Cobertura de intervenciones de ligadura de trompas o vasectomía y su hospitalización asociada.",
+        "covered_events": [
+          "Ligadura de trompas",
+          "Vasectomía",
+          "Hospitalización por estas intervenciones"
+        ],
+        "benefits": [
+          "Acceso a intervenciones concertadas",
+          "Hospitalización incluida"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 240,
+        "conditions": null
+      },
+      {
+        "name": "Intervenciones quirúrgicas por insuficiencia coronaria, trasplantes de órganos o ACV",
+        "category": "basic",
+        "description": "Cobertura de intervenciones quirúrgicas por insuficiencia coronaria, trasplantes de órganos o accidentes cerebrovasculares (ACV) y su hospitalización.",
+        "covered_events": [
+          "Intervenciones por insuficiencia coronaria",
+          "Trasplantes de órganos",
+          "Accidentes cerebrovasculares (ACV)",
+          "Hospitalización por estos motivos"
+        ],
+        "benefits": [
+          "Acceso a intervenciones y hospitalización concertadas"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 180,
+        "conditions": [
+          "Sujeto a autorización previa de AXA"
+        ]
+      },
+      {
+        "name": "Orientación Médica, Pediátrica, Psicológica y Nutricional 24h",
+        "category": "basic",
+        "description": "Servicio de orientación médica, pediátrica, psicológica y nutricional disponible 24 horas.",
+        "covered_events": [
+          "Consultas médicas, pediátricas, psicológicas y nutricionales por teléfono"
+        ],
+        "benefits": [
+          "Asesoramiento 24 horas en múltiples áreas"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": null
+      }
+    ],
+    "exclusions": [
+      {
+        "description": "Todas las enfermedades, lesiones, defectos o deformidades y sus secuelas que ya existiesen en el momento de la inclusión del Asegurado en el Contrato.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Diálisis y hemodiálisis en afecciones crónicas.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Interrupción voluntaria del embarazo (incluidas las pruebas relacionadas con dicha interrupción).",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Tratamientos de esterilidad, reproducción asistida u otros estudios como el mapa genético.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Cirugía plástica y reparadora (excepto las necesarias para eliminar secuelas de accidentes o intervenciones quirúrgicas cubiertas en la póliza contratada, sufridas durante la vigencia del seguro).",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Todo lo relacionado con el alcoholismo, tabaquismo, drogadicción y estupefacientes.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Las técnicas médicas y el uso de aparatos necesarios para la realización de las mismas que no hayan sido incorporadas en las Condiciones Especiales o Particulares del seguro contratado, así como los tratamientos médicos o medios técnicos y/o de diagnóstico que no sean los habituales en las Redes Públicas o Privadas de la Sanidad Española.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "La asistencia en centros privados no concertados y en centros de titularidad pública.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "El suministro o importe de los productos farmacéuticos (salvo los administrados durante el ingreso hospitalario o en los casos de poliquimioterapia ambulatoria).",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Las enfermedades, lesiones, estados o condiciones de salud, defectos o deformidades y sus secuelas preexistentes a la inclusión del Asegurado en la Póliza, salvo que hayan sido declaradas y no excluidas por AXA.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "El suministro o importe de los productos farmacéuticos (salvo los administrados durante el ingreso del Asegurado en centros hospitalarios, o los citostáticos en los casos de poliquimioterapia). Se excluyen también las vacunas y, en caso de procesos alérgicos, los extractos.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "La interrupción voluntaria del embarazo, incluso en los supuestos legales, así como las pruebas diagnósticas relacionadas con dicha interrupción. También se excluyen los estudios del mapa genético y también el estudio, diagnóstico y tratamiento (inclusive la cirugía) de la disfunción eréctil y el tratamiento de la esterilidad y la reproducción asistida.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Las intervenciones de Cirugía Plástica y Reparadora, salvo las necesarias para eliminar las secuelas de un accidente o de una intervención quirúrgica cubiertos en la póliza contratada, y sufridos por el Asegurado durante el período de vigencia de la misma. También se excluyen las intervenciones, tratamientos e infiltraciones de Cirugía Estética y las secuelas de las mismas. Queda excluida la cirugía de reducción mamaria en cualquiera de sus indicaciones (excepto en caso de mastectomía por cáncer en la mama afectada) y la cirugía para el cambio de sexo.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Cualquier complicación y/o secuelas derivadas de actos médicos no cubiertos por estas Condiciones Generales.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Todo lo relacionado con la estimulación precoz, psicoanálisis, hipnosis, psicoterapia individual o en grupo, test psicológicos, rehabilitación psicosocial o neuropsiquiátrica, narcolepsia y curas de reposo o sueño. La cobertura de Psicología se presta de acuerdo con lo establecido en los apartados de reembolso de gastos y de cuadro médico del Condicionado General.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "El tratamiento y rehabilitación, en régimen ambulatorio u hospitalario, y de sus complicaciones y secuelas del alcoholismo, tabaquismo, drogadicción y otras adicciones, así como el intento de suicidio, o las autolesiones. Los tratamientos dietéticos y médicos, en régimen ambulatorio u hospitalario, para adelgazar o engordar, así como el tratamiento de la anorexia y otras alteraciones de la conducta alimentaria y el tratamiento quirúrgico de la obesidad.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Las técnicas médicas y el uso de aparatos necesarios para la realización de las mismas que no hayan sido incorporadas en las Condiciones Especiales o Particulares de la póliza contratada, así como los tratamientos médicos o medios técnicos y/o de diagnóstico que no sean los habituales en las Redes Públicas o Privadas de la Sanidad Española. Las técnicas se incorporarán en el apartado 1.2 del Condicionado cuando se considere contrastada su utilidad y eficacia clínica. No quedarán cubiertas aquellas pruebas y técnicas que se encuentren en fase de investigación, o cuya utilidad diagnóstica o terapéutica, y su relevancia clínica o evidencia científica no esté debidamente demostradas y contrastadas en el momento de la entrada en vigor del contrato, así como la cirugía robótica y la medicina genómica.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Las estancias en asilos, residencias, balnearios y similares, así como los tratamientos balneoterápicos o hidroterápicos, aunque sean prescritos por facultativos.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "La hospitalización fundada en problemas de tipo social o familiar, así como la que sea substituible por una asistencia domiciliaria o ambulatoria.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Quedan excluidos en todos los casos de Hospitalización los siguientes gastos: gastos por uso de teléfono, televisión y otros servicios no imprescindibles para la necesaria asistencia hospitalaria; gastos consecuencia de revisiones o tratamientos preventivos; la pensión alimenticia del acompañante en clínica.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Las intervenciones de cirugía por láser, excepto en las que esta técnica figure cubierta.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Las prótesis de cualquier tipo, salvo las incluidas en las Condiciones Generales. También quedan excluidas las piezas anatómicas ortopédicas de cualquier tipo, los fijadores externos, el coste de las gafas, lentillas y/o prótesis auditivas, las medias de compresión elástica, suspensorios, tobilleras, fajas, corsés, cabestrillos, y otros métodos de inmovilización. También queda excluida la lente tórica.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "En los trasplantes de órganos, tejidos y células, el coste del órgano, tejido o célula a trasplantar y la gestión para su obtención. Se excluyen los huesos, tendones y ligamentos provenientes de banco de huesos y tejidos.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Las enfermedades o lesiones derivadas de la práctica profesional de cualquier deporte, de la participación en apuestas o competiciones, así como la práctica como aficionado o profesional de actividades de alto riesgo (como la lidia de reses bravas) o la práctica de deportes peligrosos, incluidos los entrenamientos (tales como boxeo, actividades aéreas, de navegación o en aguas bravas, puenting, escalada, barranquismo, espeleología, carreras de vehículos a motor).",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Enfermedades y accidentes que sean consecuencia de guerras, terrorismo, movimientos sísmicos, tumultos, riñas (excepto caso probado de legítima defensa), inundaciones, erupciones volcánicas, así como las consecuencias directas e indirectas de reacción o radiación nuclear y cualquier otro fenómeno de carácter catastrófico.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Epidemias declaradas oficialmente.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Las pruebas de laboratorio de determinaciones inmunológicas y/o genéticas con finalidad predictiva, preventiva o que no tengan repercusión terapéutica y las pruebas diagnósticas con fines cosméticos. El consejo genético, las pruebas de paternidad o de parentesco, así como las plataformas de microarrays con interpretación automatizada de resultados.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "La asistencia en centros privados no concertados, y la prestada en hospitales, centros y otros establecimientos de titularidad pública integrados en el Sistema Nacional de Salud de España y/o dependientes de las Comunidades Autónomas que no estén expresamente incluidos en la cartera de servicios de AXA.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Análisis y otras exploraciones que sean necesarias para la expedición de certificados, emisión de informes y la entrega de cualquier tipo de certificado médico que no tenga una clara función asistencial.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "La atención médica prestada en el contexto de disciplinas que no estén incluidas en la lista de especialidades oficial, vigente y publicada por los Ministerios de Sanidad y Educación.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Las pruebas de detección precoz de enfermedades congénitas, excepto las específicamente incluidas en estas garantías.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Los accidentes sufridos en estado de embriaguez o bajo los efectos de drogas o estupefacientes, o a consecuencia de acciones delictivas propias, imprudencia o negligencia grave establecidas judicialmente.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Intervenciones realizadas sobre no nacidos.",
+        "category": "General",
+        "legal_reference": null
+      }
+    ],
+    "limits_and_restrictions": [
+      {
+        "coverage_name": "Hospitalización psiquiátrica",
+        "limit_type": "days_per_year",
+        "limit_value": "60 días al año",
+        "conditions": "Sujeto a autorización previa de AXA"
+      },
+      {
+        "coverage_name": "Diálisis y hemodiálisis para insuficiencia renal aguda",
+        "limit_type": "sessions_per_year",
+        "limit_value": "10 sesiones al año",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Psicología",
+        "limit_type": "sessions_per_year",
+        "limit_value": "20 sesiones anuales",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Protección de pagos",
+        "limit_type": "months",
+        "limit_value": "6 meses",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Asistencia en viaje",
+        "limit_type": "maximum_amount",
+        "limit_value": "15.000€",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Cobertura dental opcional",
+        "limit_type": "maximum_amount",
+        "limit_value": "181,05€ anuales",
+        "conditions": "Hasta 4 empastes anuales por asegurado"
+      },
+      {
+        "coverage_name": "Reembolso de gastos",
+        "limit_type": "maximum_amount",
+        "limit_value": "32.254,49€",
+        "conditions": "Sujeto a justificación de gastos y aceptación del siniestro por AXA"
+      },
+      {
+        "coverage_name": "Urgencias a domicilio (Medicina General, Pediatría y Enfermería)",
+        "limit_type": "maximum_amount_per_visit",
+        "limit_value": "306,44€ por visita",
+        "conditions": "Reembolso sujeto a justificación de gastos y aceptación del siniestro por AXA"
+      }
+    ],
+    "obligations": {
+      "general_obligations": [
+        "Declarar con exactitud la información solicitada en el cuestionario de salud antes de la firma del contrato.",
+        "Comunicar por escrito cualquier modificación de la información declarada durante la vigencia del contrato.",
+        "Comunicar a AXA Seguros el cambio de domicilio habitual por escrito.",
+        "Pagar el precio del seguro en el momento de la contratación y las sucesivas anualidades en los vencimientos correspondientes.",
+        "Facilitar copia del último recibo abonado si se desea eliminar las carencias de 6 meses al cambiar de otro seguro de salud."
+      ],
+      "claim_notification_deadline_days": null,
+      "claim_obligations": [
+        "Presentar solicitud de reembolso de gastos y factura original para acceder a reembolsos.",
+        "Comunicar a AXA Seguros tan pronto como sea posible cualquier siniestro o cambio relevante."
+      ]
+    },
+    "contract_terms": {
+      "duration": "Anual, renovable",
+      "renewal_type": "automatic",
+      "cancellation_notice_days_policyholder": 30,
+      "cancellation_notice_days_insurer": 60,
+      "termination_causes": [
+        "Dolo o mala fe del asegurado",
+        "Falta de pago de la prima",
+        "Incumplimiento de obligaciones contractuales",
+        "Rescisión por parte del tomador con preaviso de 1 mes",
+        "Rescisión por parte de AXA con preaviso de 2 meses (en casos de pacto expreso)"
+      ],
+      "payment_method": "Domiciliación bancaria obligatoria",
+      "payment_frequency": [
+        "mensual",
+        "trimestral",
+        "semestral",
+        "anual"
+      ]
+    },
+    "pricing": {
+      "base_premium": null,
+      "copay_info": "Sin copagos en la modalidad contratada",
+      "pricing_factors": [
+        "Edad del asegurado",
+        "Código postal del domicilio",
+        "Tramo de edad actuaria",
+        "Variación de costes de servicios incluidos",
+        "Revalorización de capitales de reembolso de gastos",
+        "Nuevas prestaciones incorporadas",
+        "Suficiencia de primas para satisfacer obligaciones"
+      ],
+      "discounts": [
+        "Descuento del 2% para pago trimestral",
+        "Descuento del 4% para pago semestral",
+        "Descuento del 6% para pago anual"
+      ]
+    },
+    "geographic_coverage": {
+      "primary_territory": "España",
+      "worldwide_coverage": [
+        "Asistencia en viaje (15.000€)",
+        "Orientación médica telefónica 24h",
+        "Segunda opinión médica con descuentos en centros de EEUU"
+      ],
+      "special_conditions_abroad": "El asegurado debe tener su domicilio habitual en España, residir habitualmente en él y no permanecer fuera de dicha residencia más de 90 días consecutivos por viaje o desplazamiento."
+    },
+    "source_documents": [
+      {
+        "filename": "optima_ipid.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "optima_nota.md",
+        "document_type": "other",
+        "extraction_confidence": 1.0
+      }
+    ]
+  }
+}

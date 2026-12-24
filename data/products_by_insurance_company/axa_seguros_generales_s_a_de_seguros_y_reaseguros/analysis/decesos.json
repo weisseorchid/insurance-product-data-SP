@@ -1,0 +1,266 @@
+{
+  "product_id": "urn:C0723-09",
+  "company_key": "C0723",
+  "product_name": "decesos",
+  "branches": [
+    "19"
+  ],
+  "source_url": "https://www.axa.es/seguros-decesos",
+  "document_references": [],
+  "analysis_path": null,
+  "fetched_at": null,
+  "metadata": {
+    "analyzed_at": "2026-12-24T09:37:14.061976+00:00",
+    "analyzer_version": "1.0.0",
+    "quality_flags": {
+      "has_known_quality_issues": false,
+      "untrusted": false,
+      "incomplete_inputs": false
+    },
+    "analysis_provenance": {
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "schema_version": "1.0",
+      "prompt_hash": "101687f9bf23a517d087d63785a0641177d5d15e5adc5d52209cedccd8df78a5",
+      "input_hash": "3c6b8f225670cf04ccf21ed95098e6ec3838a4098fe4dd3491715302a8a9596d",
+      "markdown_hashes": {
+        "decesos_nota.md": "3c6b8f225670cf04ccf21ed95098e6ec3838a4098fe4dd3491715302a8a9596d"
+      },
+      "markdown_files": [
+        "decesos_nota.md"
+      ]
+    }
+  },
+  "analysis": {
+    "product_summary": {
+      "product_type": "Seguro de Decesos Individual",
+      "target_audience": "Particulares (individuos)",
+      "description_es": "Seguro de Decesos que garantiza la prestación de servicios funerarios y de asistencia post-mortem a los asegurados en caso de fallecimiento, independientemente de la causa o lugar del suceso. Incluye cobertura de servicios funerarios básicos, traslados, asistencia familiar y jurídica, y revalorización automática de capitales y primas. El producto es anual renovable, con posibilidad de prima nivelada a partir de los 71 años y exoneración de prima a partir de los 90 años con antigüedad mínima de 30 años.",
+      "description_en": "Life insurance policy that guarantees the provision of funeral services and post-mortem assistance to insured individuals in the event of death, regardless of cause or location. Includes coverage for basic funeral services, transfers, family and legal assistance, and automatic revaluation of capital and premiums. The product is annually renewable, with the option of level premiums from age 71 and premium exemption from age 90 with a minimum seniority of 30 years.",
+      "key_benefits": [
+        "Prestación de servicios funerarios completos (urna, traslado, ceremonia, etc.)",
+        "Asistencia familiar, jurídica y psicológica post-mortem",
+        "Cobertura mundial para viajes de hasta 60 días fuera de España",
+        "Revalorización automática de capitales y primas para evitar desfase por inflación",
+        "Prima nivelada a partir de los 71 años y exoneración de prima a partir de los 90 años con antigüedad mínima de 30 años",
+        "Libre elección de cementerio dentro de España para traslados"
+      ],
+      "insurance_company": "AXA SEGUROS GENERALES, S. A. DE SEGUROS Y REASEGUROS",
+      "administrative_code": "C0723"
+    },
+    "coverages": [
+      {
+        "name": "Prestación de servicio de decesos",
+        "category": "basic",
+        "description": "Servicio funerario completo que incluye: arca, coche fúnebre, corona de flores naturales con lazo de inscripción, coche para acompañamiento, recordatorios, ceremonia civil o religiosa, derechos de inscripción en registro civil y parroquial, tramitación y agenciado, certificado médico, impuestos y tasas, vestición y acondicionamiento, estancia en tanatorio, derechos de inhumación en nicho o sepultura propios o en nicho de concesión por la mínima temporalidad o incineración y urna.",
+        "covered_events": [
+          "Fallecimiento del asegurado por cualquier causa y en cualquier lugar"
+        ],
+        "benefits": [
+          "Prestación de todos los servicios funerarios detallados en la póliza",
+          "Cobertura de gastos funerarios hasta el capital asegurado"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "El fallecimiento debe ocurrir durante la vigencia de la póliza",
+          "El capital asegurado se revaloriza automáticamente según lo indicado en las condiciones particulares"
+        ]
+      },
+      {
+        "name": "Prestación complementaria o reguladora",
+        "category": "basic",
+        "description": "Atención de desviaciones en el coste del servicio funerario contratado o inclusión de elementos funerarios no previstos, hasta donde alcance la cantidad asegurada o por petición del asegurado/familiares o fuerza mayor.",
+        "covered_events": [
+          "Desviaciones en el coste del servicio funerario",
+          "Inclusión de elementos funerarios no previstos en la descripción del servicio contratado"
+        ],
+        "benefits": [
+          "Cobertura de gastos adicionales no previstos en el servicio funerario básico",
+          "Atención a solicitudes especiales de familiares o por fuerza mayor"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Aplica hasta el límite del capital asegurado para esta prestación",
+          "Se detallan delimitaciones y exclusiones en las condiciones particulares de la póliza"
+        ]
+      },
+      {
+        "name": "Traslado. Libre elección de cementerio",
+        "category": "basic",
+        "description": "Conducción del fallecido a un cementerio distinto al del municipio donde se ha producido la defunción, siempre que las instalaciones estén dentro del territorio nacional. Para fallecimientos en el extranjero, la cobertura aplica si el tiempo de permanencia fuera de España no excede de 60 días por viaje o desplazamiento.",
+        "covered_events": [
+          "Fallecimiento del asegurado en territorio nacional y necesidad de traslado a otro cementerio",
+          "Fallecimiento del asegurado en el extranjero con permanencia fuera de España ≤ 60 días"
+        ],
+        "benefits": [
+          "Cobertura del traslado del fallecido a cementerio elegido dentro de España",
+          "Cobertura del traslado del fallecido a España si el fallecimiento ocurrió en el extranjero (hasta 60 días de permanencia)"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "El traslado debe realizarse dentro del territorio nacional para fallecimientos en España",
+          "Para fallecimientos en el extranjero, la permanencia fuera de España no debe exceder 60 días"
+        ]
+      },
+      {
+        "name": "Asistencia familiar, jurídica, psicológica y mundial",
+        "category": "basic",
+        "description": "Servicio post-mortem que incluye: atención familiar, asesoramiento jurídico, elaboración de testamento online, gestión del final de la vida digital, acompañamiento frente al duelo y asistencia mundial a personas físicas residentes en España que consten en las condiciones particulares de la póliza.",
+        "covered_events": [
+          "Fallecimiento del asegurado"
+        ],
+        "benefits": [
+          "Asesoramiento jurídico y psicológico para familiares",
+          "Elaboración de testamento online",
+          "Gestión del final de la vida digital",
+          "Acompañamiento frente al duelo",
+          "Asistencia mundial a residentes en España incluidos en la póliza"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Aplica a residentes en España incluidos en las condiciones particulares de la póliza",
+          "Se detallan delimitaciones y exclusiones en las condiciones particulares"
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "description": "Riesgos derivados de conflictos armados, manifestaciones, huelgas, energía nuclear o aquellos calificados por el Gobierno de la Nación como 'catástrofe o calamidad nacional'.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Accidentes ocurridos durante la práctica de actividades o deportes de alto riesgo (ej. parapente, alpinismo), competiciones deportivas oficiales o competiciones privadas no legalmente permitidas, incluyendo entrenamientos o pruebas y apuestas.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Muerte por suicidio o a consecuencia de lesiones causadas intencionadamente por el propio asegurado.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Siniestros relacionados con cuestiones de salud existentes en el momento de contratar la póliza y no declaradas en los cuestionarios de salud.",
+        "category": "Específica a contratación",
+        "legal_reference": null
+      },
+      {
+        "description": "Siniestros que se produzcan antes de que se haya pagado la prima inicial.",
+        "category": "Específica a contratación",
+        "legal_reference": null
+      },
+      {
+        "description": "Siniestros en los que el tomador, asegurado o beneficiario no faciliten a AXA la información sobre las circunstancias o consecuencias del siniestro.",
+        "category": "Específica a siniestro",
+        "legal_reference": null
+      },
+      {
+        "description": "Siniestros derivados de mala fe del asegurado, tomador o beneficiario.",
+        "category": "Específica a siniestro",
+        "legal_reference": null
+      },
+      {
+        "description": "Fallecimientos ocurridos fuera de España con permanencia superior a 60 días por viaje o desplazamiento.",
+        "category": "Geográfica",
+        "legal_reference": null
+      }
+    ],
+    "limits_and_restrictions": [
+      {
+        "coverage_name": "Prestación de servicio de decesos",
+        "limit_type": "capital_amount",
+        "limit_value": "Capital asegurado según condiciones particulares (revalorizable automáticamente)",
+        "conditions": "El capital asegurado se revaloriza automáticamente según lo indicado en las condiciones particulares de la póliza."
+      },
+      {
+        "coverage_name": "Prestación complementaria o reguladora",
+        "limit_type": "capital_amount",
+        "limit_value": "Capital asegurado según condiciones particulares (revalorizable automáticamente)",
+        "conditions": "Aplica hasta el límite del capital asegurado para esta prestación."
+      },
+      {
+        "coverage_name": "Edad de entrada",
+        "limit_type": "age_range",
+        "limit_value": "0 a 70 años",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Prima mínima",
+        "limit_type": "monetary",
+        "limit_value": "15€",
+        "conditions": "Recibo mínimo aplicable a la prima."
+      },
+      {
+        "coverage_name": "Permanencia en el extranjero",
+        "limit_type": "time",
+        "limit_value": "60 días por viaje o desplazamiento",
+        "conditions": "Para fallecimientos en el extranjero, la cobertura aplica si el tiempo de permanencia fuera de España no excede de 60 días."
+      }
+    ],
+    "obligations": {
+      "general_obligations": [
+        "Proporcionar información veraz y concreta sobre el estado de salud durante el proceso de contratación mediante cuestionario de salud",
+        "Pagar las primas en la forma y plazo acordados (obligatoriamente por domiciliación bancaria para el primer recibo)",
+        "Comunicar cualquier cambio relevante en la información proporcionada (ej. estado de salud)",
+        "Notificar el siniestro y facilitar toda la información requerida por AXA sobre las circunstancias y consecuencias del mismo",
+        "Respetar las condiciones y exclusiones establecidas en la póliza"
+      ],
+      "claim_notification_deadline_days": null,
+      "claim_obligations": [
+        "Facilitar información veraz y completa sobre las circunstancias del fallecimiento y cualquier circunstancia relevante relacionada con el siniestro",
+        "No ocultar información ni actuar con mala fe en la gestión del siniestro",
+        "Permitir la verificación de la información proporcionada por AXA"
+      ]
+    },
+    "contract_terms": {
+      "duration": "Anual con renovación automática",
+      "renewal_type": "automatic",
+      "cancellation_notice_days_policyholder": 30,
+      "cancellation_notice_days_insurer": null,
+      "termination_causes": [
+        "Incumplimiento de pago de la prima inicial (contrato nulo a todos los efectos)",
+        "Reserva o inexactitud en el cuestionario de salud (rescisión en plazo de 1 mes desde conocimiento)",
+        "Siniestro antes de pago de prima inicial",
+        "Falta de información sobre circunstancias del siniestro o actuación con mala fe",
+        "Falta de pago de primas siguientes (cobertura suspendida tras 1 mes de vencimiento, extinción tras 6 meses sin reclamo)",
+        "Rescisión por parte del tomador o asegurado con 1 mes de antelación a la fecha de vencimiento"
+      ],
+      "payment_method": "Domiciliación bancaria (obligatoria para el primer recibo)",
+      "payment_frequency": [
+        "anual",
+        "semestral",
+        "trimestral",
+        "mensual"
+      ]
+    },
+    "pricing": {
+      "base_premium": null,
+      "copay_info": null,
+      "pricing_factors": [
+        "Edad del asegurado",
+        "Capital asegurado",
+        "Frecuencia de pago (recargos: 2% semestral, 3% trimestral, 5% mensual)",
+        "Sistema de prima: temporal renovable hasta 70 años, nivelada a partir de 71 años, exoneración a partir de 90 años con antigüedad mínima de 30 años"
+      ],
+      "discounts": []
+    },
+    "geographic_coverage": {
+      "primary_territory": "España",
+      "worldwide_coverage": [
+        "Asistencia familiar, jurídica, psicológica y mundial (para residentes en España incluidos en la póliza)"
+      ],
+      "special_conditions_abroad": "Para fallecimientos en el extranjero, la cobertura aplica si el tiempo de permanencia fuera de España no excede de 60 días por viaje o desplazamiento."
+    },
+    "source_documents": [
+      {
+        "filename": "decesos_nota.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      }
+    ]
+  }
+}
