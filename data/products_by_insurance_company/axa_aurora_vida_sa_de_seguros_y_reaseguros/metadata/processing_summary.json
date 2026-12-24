@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "processed_at": "2026-12-24T09:31:06.154571+00:00",
+  "processor": {
+    "name": "process_pdfs",
+    "version": "1.0.0",
+    "converter": "markitdown[pdf]"
+  },
+  "company_key": "C0711",
+  "summary": {
+    "total_files": 0,
+    "successful": 0,
+    "failed": 0
+  },
+  "products": []
+}

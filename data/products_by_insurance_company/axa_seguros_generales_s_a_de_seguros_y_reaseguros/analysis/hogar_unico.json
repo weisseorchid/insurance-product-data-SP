@@ -1,0 +1,541 @@
+{
+  "product_id": "urn:C0723-04",
+  "company_key": "C0723",
+  "product_name": "hogar_unico",
+  "branches": [
+    "08",
+    "09"
+  ],
+  "source_url": "https://www.axa.es/hogar-unico",
+  "document_references": [],
+  "analysis_path": null,
+  "fetched_at": null,
+  "metadata": {
+    "analyzed_at": "2026-12-24T09:34:19.774567+00:00",
+    "analyzer_version": "1.0.0",
+    "quality_flags": {
+      "has_known_quality_issues": false,
+      "untrusted": false,
+      "incomplete_inputs": false
+    },
+    "analysis_provenance": {
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "schema_version": "1.0",
+      "prompt_hash": "101687f9bf23a517d087d63785a0641177d5d15e5adc5d52209cedccd8df78a5",
+      "input_hash": "d28d5ef7a41b4799bb899679135ab93bb7b6e353768b3985897d5e3ed70c103e",
+      "markdown_hashes": {
+        "hogar_unico_nota.md": "d28d5ef7a41b4799bb899679135ab93bb7b6e353768b3985897d5e3ed70c103e"
+      },
+      "markdown_files": [
+        "hogar_unico_nota.md"
+      ]
+    }
+  },
+  "analysis": {
+    "product_summary": {
+      "product_type": "Seguro de Hogar Multirriesgo",
+      "target_audience": "Particulares (propietarios e inquilinos)",
+      "description_es": "Seguro multirriesgo para viviendas que cubre el continente (edificio y sus elementos fijos) y el contenido (bienes personales) frente a diversos riesgos como daños por incendio, agua, robo, responsabilidad civil, etc. Incluye servicios adicionales como reparaciones a través de la red AXA Calidad y protección frente a riesgos extraordinarios gestionados por el Consorcio de Compensación de Seguros. Permite la contratación a valor total o a primer riesgo, con franquicias y sumas aseguradas definidas en póliza.",
+      "description_en": "Multi-risk home insurance covering the building (structure and fixed elements) and contents (personal belongings) against various risks such as fire, water damage, theft, civil liability, etc. Includes additional services like repairs through the AXA Calidad network and protection against extraordinary risks managed by the Consorcio de Compensación de Seguros. Allows contracting at full value or first risk, with deductibles and sums insured defined in the policy.",
+      "key_benefits": [
+        "Cobertura integral para continente y contenido",
+        "Servicio de reparaciones a través de red AXA Calidad",
+        "Protección frente a riesgos extraordinarios (Consorcio de Compensación de Seguros)",
+        "Asistencia 24/7 para declaración de siniestros",
+        "Opción de contratación a valor total o a primer riesgo",
+        "Cobertura de responsabilidad civil familiar y de mascotas",
+        "Protección jurídica opcional",
+        "Servicio de bricolaje incluido con límites específicos"
+      ],
+      "insurance_company": "AXA SEGUROS GENERALES, S. A. DE SEGUROS Y REASEGUROS",
+      "administrative_code": "C-0723"
+    },
+    "coverages": [
+      {
+        "name": "Incendio y explosión",
+        "category": "basic",
+        "description": "Cobertura por daños materiales en el continente y contenido causados por incendio, explosión o caída de rayo en la vivienda asegurada. Incluye daños por humo y gases resultantes.",
+        "covered_events": [
+          "Incendio accidental o intencionado",
+          "Explosión de instalaciones de gas, calefacción o electrodomésticos",
+          "Caída de rayo en la vivienda"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales en continente y contenido",
+          "Gastos de extinción y salvamento",
+          "Gastos de alojamiento temporal si la vivienda queda inhabitable"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Exclusión de incendios intencionados por el asegurado o con su consentimiento",
+          "Cobertura limitada a daños directos e indirectos derivados del evento"
+        ]
+      },
+      {
+        "name": "Daños por agua",
+        "category": "basic",
+        "description": "Cobertura por daños materiales en el continente y contenido causados por escapes, filtraciones, roturas de tuberías, inundaciones o humedades en la vivienda asegurada.",
+        "covered_events": [
+          "Escape de agua de instalaciones fijas (tuberías, calderas, radiadores)",
+          "Filtraciones por lluvia o nieve a través de techos o fachadas",
+          "Inundaciones internas por desbordamiento de bañeras, lavabos o electrodomésticos",
+          "Humedades por condensación o filtraciones no cubiertas por seguros de comunidad"
+        ],
+        "benefits": [
+          "Indemnización por reparación de daños en continente y contenido",
+          "Gastos de localización y reparación de la causa del daño",
+          "Gastos de secado y deshumidificación"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Exclusión de daños por falta de mantenimiento o negligencia",
+          "Cobertura limitada a daños súbitos e imprevistos"
+        ]
+      },
+      {
+        "name": "Robo y hurto",
+        "category": "basic",
+        "description": "Cobertura por pérdida o daño de bienes del contenido asegurado como consecuencia de robo, hurto o expoliación en la vivienda asegurada. Incluye objetos de valor artístico y joyas con límites específicos.",
+        "covered_events": [
+          "Robo con fuerza en la vivienda (entrada forzada)",
+          "Hurto sin fuerza (sustracción sin violencia)",
+          "Expoliación (robo con violencia o intimidación)",
+          "Robo de objetos fuera de la vivienda (con límites)"
+        ],
+        "benefits": [
+          "Indemnización por el valor de los bienes robados o dañados",
+          "Gastos de reparación o reposición de cerraduras y sistemas de seguridad dañados",
+          "Asistencia en caso de robo (cambio de cerraduras, etc.)"
+        ],
+        "capital_or_limit": "Límite por objetos de valor artístico: obras de arte y antigüedades con valor unitario superior a 10.000€; colecciones e incunables sin límite de valor. Joyas: hasta el 25% de la suma asegurada para mobiliario.",
+        "waiting_period_days": null,
+        "conditions": [
+          "Exclusión de robos sin denuncia policial",
+          "Cobertura limitada a bienes asegurados en póliza",
+          "Requisito de protección física de la vivienda (huecos accesibles protegidos o alarma conectada)"
+        ]
+      },
+      {
+        "name": "Responsabilidad Civil Familiar",
+        "category": "basic",
+        "description": "Cobertura por daños personales, materiales o patrimoniales causados involuntariamente a terceros por el asegurado, su familia o mascotas, dentro o fuera de la vivienda asegurada.",
+        "covered_events": [
+          "Daños a terceros por negligencia del asegurado o familiares",
+          "Daños causados por mascotas aseguradas (perros, gatos, etc.)",
+          "Daños por objetos caídos desde la vivienda (balcones, ventanas)",
+          "Daños por obras en la vivienda realizadas por profesionales"
+        ],
+        "benefits": [
+          "Indemnización por daños personales y materiales a terceros",
+          "Gastos de defensa jurídica en reclamaciones de terceros",
+          "Cobertura de daños a inquilinos de la vivienda (si aplica)"
+        ],
+        "capital_or_limit": "Límite estándar: 300.000€ por siniestro (puede variar según condiciones particulares)",
+        "waiting_period_days": null,
+        "conditions": [
+          "Exclusión de daños intencionados o por actividades profesionales no declaradas",
+          "Cobertura limitada a daños cubiertos por la póliza"
+        ]
+      },
+      {
+        "name": "Defensa Jurídica",
+        "category": "optional",
+        "description": "Cobertura que incluye asesoramiento y defensa jurídica en conflictos relacionados con la vivienda asegurada, como reclamaciones a vecinos, arrendadores, o disputas por daños a terceros.",
+        "covered_events": [
+          "Reclamaciones por daños a terceros",
+          "Disputas con vecinos por límites de propiedad",
+          "Conflictos con arrendadores o inquilinos",
+          "Defensa en procedimientos judiciales o administrativos"
+        ],
+        "benefits": [
+          "Asesoramiento jurídico telefónico",
+          "Cobertura de honorarios de abogados y procuradores",
+          "Gastos de peritos y pruebas documentales",
+          "Indemnización por costas judiciales"
+        ],
+        "capital_or_limit": "Límite estándar: 600€ por siniestro (puede variar según condiciones particulares)",
+        "waiting_period_days": null,
+        "conditions": [
+          "Exclusión de conflictos previos a la contratación del seguro",
+          "Cobertura limitada a conflictos derivados de la vivienda asegurada"
+        ]
+      },
+      {
+        "name": "Asistencia en el Hogar",
+        "category": "included_service",
+        "description": "Servicio de asistencia 24 horas para emergencias en el hogar, incluyendo reparaciones urgentes, fontanería, electricidad, cerrajería y otros servicios técnicos.",
+        "covered_events": [
+          "Averías en instalaciones de agua, gas o electricidad",
+          "Bloqueo de cerraduras o pérdida de llaves",
+          "Fugas de agua o gas",
+          "Averías en electrodomésticos (con límites)"
+        ],
+        "benefits": [
+          "Intervención de técnicos especializados en menos de 24 horas",
+          "Gastos de desplazamiento y mano de obra cubiertos (con franquicia)",
+          "Reparaciones urgentes hasta el límite establecido"
+        ],
+        "capital_or_limit": "Límite para servicio de bricolaje: dos siniestros por anualidad o bien cuatro horas de mano de obra.",
+        "waiting_period_days": null,
+        "conditions": [
+          "Exclusión de averías por falta de mantenimiento",
+          "Cobertura limitada a reparaciones urgentes y necesarias"
+        ]
+      },
+      {
+        "name": "Protección de Riesgos Extraordinarios",
+        "category": "basic",
+        "description": "Cobertura complementaria gestionada por el Consorcio de Compensación de Seguros para daños directos en personas y bienes asegurados como consecuencia de eventos extraordinarios no cubiertos por el seguro privado.",
+        "covered_events": [
+          "Terremotos",
+          "Inundaciones (según definición del Consorcio)",
+          "Tempestades ciclónicas atípicas",
+          "Terrorismo",
+          "Erupción volcánica",
+          "Caída de cuerpos siderales o aeronaves"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales y personales",
+          "Gastos de alojamiento temporal si la vivienda queda inhabitable",
+          "Pérdida de beneficios como consecuencia de los daños"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Cobertura limitada a daños asegurados en la póliza y no cubiertos por el seguro privado",
+          "Exclusión de daños indirectos o preexistentes"
+        ]
+      },
+      {
+        "name": "Reparaciones a través de AXA Calidad",
+        "category": "included_service",
+        "description": "Servicio de reparación de daños en el continente o contenido mediante la red de reparadores designados por AXA, con garantía de calidad y plazos de ejecución.",
+        "covered_events": [
+          "Daños cubiertos por la póliza que requieran reparación",
+          "Reparaciones urgentes en instalaciones fijas (agua, gas, electricidad)"
+        ],
+        "benefits": [
+          "Intervención de reparadores autorizados por AXA",
+          "Garantía de calidad en las reparaciones (AXA Calidad)",
+          "Plazos de ejecución definidos"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Obligatoriedad de utilizar reparadores de la red AXA Calidad para que el siniestro quede cubierto",
+          "Exclusión de reparaciones realizadas por terceros no autorizados"
+        ]
+      },
+      {
+        "name": "Protección de Objetos de Valor Artístico",
+        "category": "optional",
+        "description": "Cobertura específica para obras de arte, antigüedades, colecciones e incunables con valor unitario superior a 10.000€ o sin límite de valor para colecciones.",
+        "covered_events": [
+          "Robo o hurto de obras de arte",
+          "Daños por incendio, agua o otros riesgos cubiertos",
+          "Pérdida o deterioro por traslado o manipulación"
+        ],
+        "benefits": [
+          "Indemnización por el valor de reposición a nuevo de los objetos",
+          "Gastos de restauración o reparación de obras dañadas"
+        ],
+        "capital_or_limit": "Límite: valor unitario superior a 10.000€ para obras individuales; colecciones e incunables sin límite de valor declarado.",
+        "waiting_period_days": null,
+        "conditions": [
+          "Exclusión de objetos no declarados en póliza",
+          "Cobertura limitada a objetos asegurados en caja fuerte o en la vivienda"
+        ]
+      },
+      {
+        "name": "Protección de Joyas",
+        "category": "optional",
+        "description": "Cobertura para joyas de oro, plata, platino, piedras preciosas y monedas de oro y plata no coleccionables, con límites específicos según la suma asegurada para mobiliario.",
+        "covered_events": [
+          "Robo o hurto de joyas",
+          "Daños por incendio, agua u otros riesgos cubiertos",
+          "Pérdida o extravío"
+        ],
+        "benefits": [
+          "Indemnización por el valor de reposición a nuevo de las joyas",
+          "Gastos de reparación de joyas dañadas"
+        ],
+        "capital_or_limit": "Límite: hasta el 25% de la suma asegurada para mobiliario (puede variar según condiciones particulares)",
+        "waiting_period_days": null,
+        "conditions": [
+          "Exclusión de joyas no declaradas en póliza",
+          "Cobertura limitada a joyas aseguradas en caja fuerte o en la vivienda"
+        ]
+      },
+      {
+        "name": "Protección de Animales Domésticos",
+        "category": "basic",
+        "description": "Cobertura para animales domésticos (perros, gatos, pájaros, peces) incluidos en el contenido asegurado, con límites específicos.",
+        "covered_events": [
+          "Enfermedades o accidentes de los animales",
+          "Robo o pérdida de los animales",
+          "Daños causados por los animales a terceros (incluido en Responsabilidad Civil)"
+        ],
+        "benefits": [
+          "Gastos veterinarios por enfermedad o accidente (con límite)",
+          "Indemnización por robo o pérdida del animal (con límite)",
+          "Cobertura de daños a terceros causados por el animal"
+        ],
+        "capital_or_limit": "Límite: según suma asegurada para mobiliario y condiciones particulares",
+        "waiting_period_days": null,
+        "conditions": [
+          "Exclusión de animales no declarados en póliza",
+          "Cobertura limitada a animales asegurados en la vivienda"
+        ]
+      },
+      {
+        "name": "Protección de Objetos de Uso Profesional",
+        "category": "optional",
+        "description": "Cobertura para objetos de uso profesional hasta un máximo del 25% de la suma asegurada para mobiliario.",
+        "covered_events": [
+          "Robo o hurto de objetos profesionales",
+          "Daños por incendio, agua u otros riesgos cubiertos",
+          "Pérdida o deterioro por uso profesional"
+        ],
+        "benefits": [
+          "Indemnización por el valor de reposición a nuevo de los objetos",
+          "Gastos de reparación de objetos dañados"
+        ],
+        "capital_or_limit": "Límite: hasta el 25% de la suma asegurada para mobiliario",
+        "waiting_period_days": null,
+        "conditions": [
+          "Exclusión de objetos no declarados en póliza",
+          "Cobertura limitada a objetos asegurados en la vivienda"
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "description": "Daños causados por guerra, invasión, actos de enemigos extranjeros, hostilidades (con o sin declaración de guerra), guerra civil, rebelión, revolución, insurrección, motín o tumulto popular.",
+        "category": "General",
+        "legal_reference": "Ley 50/1980 de Contrato de Seguro, Art. 32"
+      },
+      {
+        "description": "Daños causados por terremotos, inundaciones, tempestades ciclónicas atípicas, terrorismo, erupción volcánica o caída de cuerpos siderales o aeronaves, no cubiertos por el seguro privado (gestionados por el Consorcio de Compensación de Seguros).",
+        "category": "General",
+        "legal_reference": "R.D.L. 7/2004, Art. 1"
+      },
+      {
+        "description": "Daños causados por negligencia grave o dolo del asegurado o beneficiarios (ej.: dejar grifos abiertos, no cerrar ventanas en caso de tormenta previsible).",
+        "category": "General",
+        "legal_reference": "Ley 50/1980 de Contrato de Seguro, Art. 19"
+      },
+      {
+        "description": "Daños preexistentes a la contratación del seguro o conocidos por el asegurado antes de la firma de la póliza.",
+        "category": "General",
+        "legal_reference": "Ley 50/1980 de Contrato de Seguro, Art. 22"
+      },
+      {
+        "description": "Daños causados por falta de mantenimiento de las instalaciones (ej.: tuberías oxidadas, instalaciones eléctricas en mal estado).",
+        "category": "General",
+        "legal_reference": "Condiciones Generales del Seguro"
+      },
+      {
+        "description": "Daños causados por fenómenos atmosféricos normales (ej.: lluvia, nieve, viento) no considerados como tempestades ciclónicas atípicas.",
+        "category": "Específica a cobertura de Daños por Agua",
+        "legal_reference": "Condiciones Generales del Seguro"
+      },
+      {
+        "description": "Robos sin denuncia policial o sin pruebas documentales suficientes (ej.: falta de huellas, testigos o sistemas de seguridad activados).",
+        "category": "Específica a cobertura de Robo y Hurto",
+        "legal_reference": "Condiciones Generales del Seguro"
+      },
+      {
+        "description": "Daños causados por mascotas no declaradas en la póliza o no incluidas en el contenido asegurado.",
+        "category": "Específica a cobertura de Protección de Animales Domésticos",
+        "legal_reference": "Condiciones Generales del Seguro"
+      },
+      {
+        "description": "Objetos de valor artístico o joyas no declarados en la póliza o no asegurados en caja fuerte o en la vivienda.",
+        "category": "Específica a coberturas de Protección de Objetos de Valor Artístico y Joyas",
+        "legal_reference": "Condiciones Generales del Seguro"
+      },
+      {
+        "description": "Daños causados por actividades profesionales no declaradas en la póliza (ej.: uso de herramientas peligrosas en el hogar).",
+        "category": "Específica a cobertura de Protección de Objetos de Uso Profesional",
+        "legal_reference": "Condiciones Generales del Seguro"
+      },
+      {
+        "description": "Daños causados por el asegurado o beneficiarios de forma intencionada o con su consentimiento (ej.: incendio provocado).",
+        "category": "General",
+        "legal_reference": "Ley 50/1980 de Contrato de Seguro, Art. 19"
+      },
+      {
+        "description": "Daños causados por el incumplimiento de las obligaciones del asegurado (ej.: no comunicar cambios en el riesgo, no facilitar información veraz).",
+        "category": "General",
+        "legal_reference": "Ley 50/1980 de Contrato de Seguro, Art. 10"
+      },
+      {
+        "description": "Daños causados por el uso de la vivienda para fines distintos a los declarados (ej.: alquiler turístico no declarado).",
+        "category": "General",
+        "legal_reference": "Condiciones Generales del Seguro"
+      },
+      {
+        "description": "Daños causados por el asegurado o beneficiarios en estado de embriaguez o bajo efectos de drogas.",
+        "category": "General",
+        "legal_reference": "Condiciones Generales del Seguro"
+      },
+      {
+        "description": "Daños causados por el asegurado o beneficiarios en actividades delictivas o ilegales.",
+        "category": "General",
+        "legal_reference": "Condiciones Generales del Seguro"
+      }
+    ],
+    "limits_and_restrictions": [
+      {
+        "coverage_name": "Robo y Hurto",
+        "limit_type": "maximum_amount",
+        "limit_value": "Límite por objetos de valor artístico: obras de arte y antigüedades con valor unitario superior a 10.000€; colecciones e incunables sin límite de valor. Joyas: hasta el 25% de la suma asegurada para mobiliario.",
+        "conditions": "Cobertura limitada a bienes asegurados en póliza y declarados en caja fuerte o en la vivienda."
+      },
+      {
+        "coverage_name": "Responsabilidad Civil Familiar",
+        "limit_type": "maximum_amount",
+        "limit_value": "300.000€ por siniestro",
+        "conditions": "Límite estándar; puede variar según condiciones particulares de la póliza."
+      },
+      {
+        "coverage_name": "Defensa Jurídica",
+        "limit_type": "maximum_amount",
+        "limit_value": "600€ por siniestro",
+        "conditions": "Cobertura limitada a conflictos derivados de la vivienda asegurada."
+      },
+      {
+        "coverage_name": "Asistencia en el Hogar",
+        "limit_type": "sessions_per_year",
+        "limit_value": "Dos siniestros por anualidad o bien cuatro horas de mano de obra",
+        "conditions": "Exclusión de averías por falta de mantenimiento; cobertura limitada a reparaciones urgentes y necesarias."
+      },
+      {
+        "coverage_name": "Protección de Joyas",
+        "limit_type": "percentage_of_sum_insured",
+        "limit_value": "Hasta el 25% de la suma asegurada para mobiliario",
+        "conditions": "Cobertura limitada a joyas aseguradas en caja fuerte o en la vivienda."
+      },
+      {
+        "coverage_name": "Protección de Objetos de Uso Profesional",
+        "limit_type": "percentage_of_sum_insured",
+        "limit_value": "Hasta el 25% de la suma asegurada para mobiliario",
+        "conditions": "Cobertura limitada a objetos declarados en póliza y asegurados en la vivienda."
+      },
+      {
+        "coverage_name": "Protección de Animales Domésticos",
+        "limit_type": "maximum_amount",
+        "limit_value": "Según suma asegurada para mobiliario y condiciones particulares",
+        "conditions": "Cobertura limitada a animales declarados en póliza y asegurados en la vivienda."
+      },
+      {
+        "coverage_name": "Franquicia",
+        "limit_type": "deductible_per_claim",
+        "limit_value": "Cantidad estipulada en la póliza (no especificada en documento)",
+        "conditions": "El asegurado soporta la parte de los daños que le corresponda según la franquicia establecida."
+      }
+    ],
+    "obligations": {
+      "general_obligations": [
+        "Comunicar a la entidad aseguradora cualquier cambio en el riesgo (ej.: reformas en la vivienda, cambio de uso, aumento de objetos de valor).",
+        "Facilitar información veraz y completa en el momento de la contratación y durante la vigencia del seguro.",
+        "Pagar la prima en los plazos establecidos.",
+        "Mantener las protecciones físicas de la vivienda (huecos accesibles protegidos o alarma conectada a central de seguridad).",
+        "Utilizar los reparadores de la red AXA Calidad para reparaciones cubiertas por la póliza (obligatorio para que el siniestro quede cubierto).",
+        "Notificar cualquier siniestro en el plazo máximo de siete días desde su ocurrencia.",
+        "Facilitar toda la información y documentación requerida por la entidad para la gestión del siniestro.",
+        "Minimizar los daños y evitar su agravamiento tras un siniestro.",
+        "Presentar denuncia policial en caso de robo o expoliación.",
+        "Acreditar la ocurrencia del siniestro con documentación fehaciente (informes, peritaciones, etc.)."
+      ],
+      "claim_notification_deadline_days": 7,
+      "claim_obligations": [
+        "Comunicar el siniestro a la entidad aseguradora en el plazo máximo de siete días.",
+        "Facilitar toda la información sobre las circunstancias y consecuencias del siniestro.",
+        "Emplear todos los medios a su alcance para minimizar los daños.",
+        "Presentar copia de la denuncia policial en caso de robo o expoliación.",
+        "Acreditar sin duda alguna la ocurrencia del siniestro con documentación escrita (fecha, hora, causas, daños sufridos).",
+        "Permitir la inspección de la vivienda y los bienes dañados por parte de la entidad o sus peritos.",
+        "No realizar reparaciones sin autorización previa de la entidad (excepto reparaciones urgentes para evitar mayores daños).",
+        "Colaborar con la entidad en la investigación y valoración del siniestro.",
+        "No iniciar reparaciones por cuenta propia sin autorización (salvo reparaciones urgentes para evitar agravamiento de daños)."
+      ]
+    },
+    "contract_terms": {
+      "duration": "Anual con renovación automática",
+      "renewal_type": "automatic",
+      "cancellation_notice_days_policyholder": 30,
+      "cancellation_notice_days_insurer": 30,
+      "termination_causes": [
+        "Incumplimiento grave de las obligaciones del asegurado (ej.: no pago de primas, fraude, ocultación de información relevante).",
+        "Cambio en el riesgo que haga que el seguro no sea viable (ej.: cambio de uso de la vivienda a local comercial no declarado).",
+        "Mutuo acuerdo entre las partes.",
+        "Fusión, absorción o liquidación de la entidad aseguradora.",
+        "Resolución judicial o administrativa.",
+        "Falta de pago de la prima en los plazos establecidos."
+      ],
+      "payment_method": "Transferencia bancaria, domiciliación bancaria, tarjeta de crédito/débito",
+      "payment_frequency": [
+        "mensual",
+        "trimestral",
+        "semestral",
+        "anual"
+      ]
+    },
+    "pricing": {
+      "base_premium": null,
+      "copay_info": "Existencia de franquicias por siniestro (cantidad estipulada en póliza, no especificada en documento).",
+      "pricing_factors": [
+        "Ubicación de la vivienda (código postal, casco urbano/rural).",
+        "Año de construcción y calidad de la construcción.",
+        "Superficie construida de la vivienda.",
+        "Uso de la vivienda (propietario/inquilino).",
+        "Tipo de vivienda (unifamiliar, piso, chalet).",
+        "Protecciones físicas (huecos accesibles protegidos o alarma conectada a central de seguridad).",
+        "Suma asegurada para continente y contenido.",
+        "Coberturas contratadas (básicas, opcionales o adicionales).",
+        "Historial de siniestros del asegurado.",
+        "Número de vehículos en garaje.",
+        "Año de rehabilitación de instalaciones (agua, gas, electricidad, calefacción, refrigeración)."
+      ],
+      "discounts": [
+        "Descuentos por contratación de múltiples coberturas (paquetes).",
+        "Descuentos por protección física avanzada (ej.: alarma conectada a central de seguridad).",
+        "Descuentos por no siniestralidad en los últimos años.",
+        "Descuentos por pago anual (frente a pagos fraccionados)."
+      ]
+    },
+    "geographic_coverage": {
+      "primary_territory": "España",
+      "worldwide_coverage": [
+        "Protección de Riesgos Extraordinarios (gestión por Consorcio de Compensación de Seguros)"
+      ],
+      "special_conditions_abroad": "Cobertura limitada a daños en bienes asegurados en la vivienda principal en España. Para estancias temporales en el extranjero, consultar condiciones particulares."
+    },
+    "source_documents": [
+      {
+        "filename": "hogar_unico_nota.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "hogar_unico_condiciones_generales.pdf",
+        "document_type": "general_conditions",
+        "extraction_confidence": 0.9
+      },
+      {
+        "filename": "hogar_unico_folleto.pdf",
+        "document_type": "brochure",
+        "extraction_confidence": 0.8
+      },
+      {
+        "filename": "hogar_unico_guia_uso.pdf",
+        "document_type": "usage_guide",
+        "extraction_confidence": 0.7
+      }
+    ]
+  }
+}

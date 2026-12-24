@@ -1,0 +1,330 @@
+{
+  "product_id": "urn:C0711-02",
+  "company_key": "C0711",
+  "product_name": "pias_rendimiento",
+  "branches": [
+    "00"
+  ],
+  "source_url": "https://www.axa.es/plan-ahorro-pias-rendimiento",
+  "document_references": [],
+  "analysis_path": null,
+  "fetched_at": null,
+  "metadata": {
+    "analyzed_at": "2026-12-24T09:39:52.226866+00:00",
+    "analyzer_version": "1.0.0",
+    "quality_flags": {
+      "has_known_quality_issues": false,
+      "untrusted": false,
+      "incomplete_inputs": false
+    },
+    "analysis_provenance": {
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "schema_version": "1.0",
+      "prompt_hash": "101687f9bf23a517d087d63785a0641177d5d15e5adc5d52209cedccd8df78a5",
+      "input_hash": "be33f6fd566972ed9912fc9e80075b72343ecb9c5707c4b68984af703e9191c1",
+      "markdown_hashes": {
+        "pias_rendimiento_ddf_prima_periodica.md": "a8631b7ef79a9cfe45745d7d19c06ace404b758a7375755e238f92148a18f482",
+        "pias_rendimiento_ddf_prima_unica.md": "d616d1b5f0a5ee17549564863b3cf694952b63a2547c117997c2dfe2845ebf42",
+        "pias_rendimiento_nota.md": "e9ccf41d524c5c9f752737b542ae103479ceb5119ad4b902701a6503afd0d8da"
+      },
+      "markdown_files": [
+        "pias_rendimiento_ddf_prima_periodica.md",
+        "pias_rendimiento_ddf_prima_unica.md",
+        "pias_rendimiento_nota.md"
+      ]
+    }
+  },
+  "analysis": {
+    "product_summary": {
+      "product_type": "Plan Individual de Ahorro Sistemático (PIAS) configurado como seguro de vida Unit Linked",
+      "target_audience": "Inversores minoristas a largo plazo con distintos perfiles de riesgo (desde medio-bajo hasta alto), que buscan acumular ahorro con rentabilidad potencial y cobertura por fallecimiento. Requiere experiencia en inversión y capacidad para asumir pérdidas.",
+      "description_es": "El PIAS RENDIMIENTO es un producto de inversión a largo plazo (Unit Linked) que combina ahorro con cobertura por fallecimiento. El tomador asume el riesgo de la inversión vinculada a fondos de inversión no complejos, seleccionando entre varias estrategias de inversión según su perfil de riesgo (Tranquila, Moderada, Creciente o Decidida). El producto permite aportaciones únicas o periódicas, con posibilidad de movilización a otros PIAS, cambios de estrategia sin coste, y rescates parciales o totales (con penalización del 3% en los primeros 3 años). Incluye un capital adicional de 600€ en caso de fallecimiento del asegurado. El contrato tiene carácter vitalicio y puede transformarse en renta vitalicia tras 5 años desde la primera aportación. El producto promueve características medioambientales y sociales si se seleccionan opciones de inversión alineadas con Taxonomía, SFDR y Principales Incidencias Adversas.",
+      "description_en": "The PIAS RENDIMIENTO is a long-term investment product (Unit Linked) that combines savings with life coverage. The policyholder assumes the investment risk linked to non-complex investment funds, selecting from various investment strategies according to their risk profile (Tranquila, Moderada, Creciente or Decidida). The product allows single or periodic contributions, with the possibility of transferring to other PIAS, changing strategies at no cost, and partial or total withdrawals (with a 3% penalty in the first 3 years). It includes an additional capital of €600 in case of the insured's death. The contract is lifelong and can be converted into a lifetime annuity after 5 years from the first contribution. The product promotes environmental and social characteristics if investment options aligned with Taxonomy, SFDR and Principal Adverse Impacts are selected.",
+      "key_benefits": [
+        "Cobertura por fallecimiento con capital adicional de 600€",
+        "Flexibilidad en aportaciones (únicas o periódicas) y movilización a otros PIAS",
+        "Posibilidad de cambiar de estrategia de inversión sin coste",
+        "Rescates parciales o totales (con penalización del 3% en los primeros 3 años)",
+        "Transformación en renta vitalicia tras 5 años desde la primera aportación",
+        "Promoción de características medioambientales y sociales si se seleccionan opciones de inversión alineadas con normativas sostenibles",
+        "Exención fiscal de rendimientos si se mantienen 5 años y se percibe como renta vitalicia"
+      ],
+      "insurance_company": "AXA AURORA VIDA, S.A. DE SEGUROS Y REASEGUROS",
+      "administrative_code": "C-0711"
+    },
+    "coverages": [
+      {
+        "name": "Cobertura por fallecimiento",
+        "category": "basic",
+        "description": "El asegurador garantiza el pago a los beneficiarios designados de un capital equivalente a la suma del Capital Principal (Valor Liquidativo del contrato) más un Capital Adicional de 600€ en caso de fallecimiento del asegurado, independientemente de la causa.",
+        "covered_events": [
+          "Fallecimiento del asegurado"
+        ],
+        "benefits": [
+          "Pago del Valor Liquidativo del contrato + 600€ a los beneficiarios"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "El capital adicional de 600€ se paga independientemente del Valor Liquidativo del contrato",
+          "La prima de cobertura de fallecimiento se detrae mensualmente del valor acumulado en la póliza y varía con la edad del asegurado"
+        ]
+      },
+      {
+        "name": "Cobertura de rescate total o parcial",
+        "category": "included_service",
+        "description": "El tomador tiene derecho a solicitar la disposición total o parcial del capital acumulado en la póliza, con un límite máximo del 80% sobre el saldo disponible y un mínimo de 2.000€. Se aplica una penalización del 3% sobre el saldo dispuesto durante la segunda y tercera anualidad. No hay penalización en años posteriores.",
+        "covered_events": [
+          "Solicitud de rescate total o parcial por parte del tomador"
+        ],
+        "benefits": [
+          "Disposición del Valor Liquidativo del contrato (total o parcial)",
+          "Sin penalización después de la tercera anualidad"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Transcurrida la primera anualidad",
+          "Límite mínimo de 2.000€ para rescates parciales",
+          "Penalización del 3% en rescates durante la segunda y tercera anualidad"
+        ]
+      },
+      {
+        "name": "Cobertura de movilización a otro PIAS",
+        "category": "included_service",
+        "description": "El tomador puede movilizar total o parcialmente el saldo de ahorro a otro Plan Individual de Ahorro Sistemático (PIAS) del que sea tomador, siempre que cumpla con los requisitos legalmente establecidos para PIAS y con un límite mínimo de 500€. En movilizaciones parciales, se puede solicitar hasta el 80% del valor de la inversión, con un mínimo de 2.000€ y siempre que el valor restante no sea inferior a 2.000€.",
+        "covered_events": [
+          "Solicitud de movilización a otro PIAS"
+        ],
+        "benefits": [
+          "Transferencia del Valor Liquidativo a otro PIAS sin penalización"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Límite mínimo de 500€ para movilizaciones totales",
+          "En movilizaciones parciales: hasta 80% del valor, mínimo 2.000€ y valor restante ≥ 2.000€"
+        ]
+      },
+      {
+        "name": "Cobertura de cambio de estrategia de inversión",
+        "category": "included_service",
+        "description": "El tomador puede realizar cambios de estrategia de inversión (entre las opciones Tranquila, Moderada, Creciente, Decidida o Libre) sin coste alguno. El proceso de compra y venta de unidades de cuenta se inicia al día siguiente de la recepción de la solicitud firmada por el tomador, siempre que sea día hábil en Madrid y antes de las 11:00 horas.",
+        "covered_events": [
+          "Solicitud de cambio de estrategia de inversión"
+        ],
+        "benefits": [
+          "Cambio de estrategia sin coste",
+          "Flexibilidad para adaptar la inversión al perfil de riesgo del tomador"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Sin coste por cambios de estrategia",
+          "Proceso de compra/venta de unidades de cuenta al día siguiente de la solicitud (si es día hábil y antes de 11:00)"
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "description": "Suicidio del asegurado durante el primer año de vigencia de la póliza (se paga el Valor Liquidativo del contrato en ese momento)",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Hechos derivados de conflictos armados, con o sin declaración oficial de guerra",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Hechos derivados de otros eventos extraordinarios, cuya cobertura dependerá de declaración del Gobierno",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Pérdidas derivadas de la evolución negativa de los mercados financieros (riesgo de mercado)",
+        "category": "Riesgo de mercado",
+        "legal_reference": null
+      },
+      {
+        "description": "Pérdidas derivadas de la insolvencia de la contraparte de un activo financiero (riesgo de contraparte)",
+        "category": "Riesgo de contraparte",
+        "legal_reference": null
+      },
+      {
+        "description": "Dificultad para convertir activos en efectivo por falta de liquidez en los mercados (riesgo de liquidez)",
+        "category": "Riesgo de liquidez",
+        "legal_reference": null
+      },
+      {
+        "description": "Pérdidas derivadas del uso de instrumentos derivados (riesgo de instrumentos derivados)",
+        "category": "Riesgo de instrumentos derivados",
+        "legal_reference": null
+      },
+      {
+        "description": "Pérdidas derivadas de fluctuaciones en los tipos de interés (riesgo de tipos de interés)",
+        "category": "Riesgo de tipos de interés",
+        "legal_reference": null
+      },
+      {
+        "description": "Pérdidas derivadas de fluctuaciones en los tipos de cambio de divisas (riesgo de divisas)",
+        "category": "Riesgo de divisas",
+        "legal_reference": null
+      }
+    ],
+    "limits_and_restrictions": [
+      {
+        "coverage_name": "Cobertura por fallecimiento",
+        "limit_type": "capital_additional",
+        "limit_value": "600€",
+        "conditions": "Se paga independientemente del Valor Liquidativo del contrato"
+      },
+      {
+        "coverage_name": "Cobertura de rescate total o parcial",
+        "limit_type": "minimum_amount",
+        "limit_value": "2.000€",
+        "conditions": "Límite mínimo para rescates parciales"
+      },
+      {
+        "coverage_name": "Cobertura de rescate total o parcial",
+        "limit_type": "maximum_percentage",
+        "limit_value": "80%",
+        "conditions": "Límite máximo del saldo disponible para rescates parciales"
+      },
+      {
+        "coverage_name": "Cobertura de rescate total o parcial",
+        "limit_type": "penalty",
+        "limit_value": "3% (segunda y tercera anualidad)",
+        "conditions": "Penalización aplicada durante la segunda y tercera anualidad"
+      },
+      {
+        "coverage_name": "Cobertura de movilización a otro PIAS",
+        "limit_type": "minimum_amount",
+        "limit_value": "500€",
+        "conditions": "Límite mínimo para movilizaciones totales"
+      },
+      {
+        "coverage_name": "Cobertura de movilización a otro PIAS (parcial)",
+        "limit_type": "maximum_percentage",
+        "limit_value": "80%",
+        "conditions": "Límite máximo del valor de la inversión para movilizaciones parciales"
+      },
+      {
+        "coverage_name": "Cobertura de movilización a otro PIAS (parcial)",
+        "limit_type": "minimum_amount",
+        "limit_value": "2.000€",
+        "conditions": "Valor restante después de la movilización parcial no puede ser inferior a 2.000€"
+      },
+      {
+        "coverage_name": "Aportaciones",
+        "limit_type": "annual_maximum",
+        "limit_value": "8.000€",
+        "conditions": "Límite legal anual para aportaciones"
+      },
+      {
+        "coverage_name": "Aportaciones",
+        "limit_type": "total_maximum",
+        "limit_value": "240.000€",
+        "conditions": "Límite legal total para aportaciones a lo largo de la vida del contrato"
+      },
+      {
+        "coverage_name": "Aportaciones periódicas",
+        "limit_type": "minimum_duration",
+        "limit_value": "10 años",
+        "conditions": "Duración mínima del plan de primas periódicas hasta la jubilación (67 años), con posibilidad de ampliación hasta 77 años"
+      }
+    ],
+    "obligations": {
+      "general_obligations": [
+        "Declarar con veracidad la información requerida en el cuestionario de salud y situación personal al contratar el seguro",
+        "Comunicar cualquier cambio en la información declarada que pueda afectar al riesgo asegurado",
+        "Pagar las primas en los plazos establecidos (domiciliación bancaria o transferencia)",
+        "Mantener el saldo suficiente para cubrir las comisiones del contrato",
+        "Solicitar rescates o movilizaciones mediante escrito firmado y con la documentación requerida",
+        "Cumplir con los requisitos legales para movilizaciones a otros PIAS (mínimo 500€, valor restante ≥ 2.000€ en movilizaciones parciales)",
+        "Respetar los límites legales de aportaciones (8.000€ anuales y 240.000€ totales)",
+        "Seleccionar opciones de inversión alineadas con Taxonomía, SFDR y Principales Incidencias Adversas si se desea promover características medioambientales o sociales"
+      ],
+      "claim_notification_deadline_days": null,
+      "claim_obligations": [
+        "Notificar el fallecimiento del asegurado a la entidad aseguradora mediante solicitud firmada",
+        "Presentar la documentación requerida para el pago de la prestación (solicitud de pago, certificado de defunción, etc.)",
+        "Solicitar rescates o movilizaciones con al menos 10 días de antelación para garantizar la liquidación en plazo"
+      ]
+    },
+    "contract_terms": {
+      "duration": "Vitalicia (hasta fallecimiento del asegurado o rescate total)",
+      "renewal_type": "No aplica (contrato vitalicio)",
+      "cancellation_notice_days_policyholder": 30,
+      "cancellation_notice_days_insurer": null,
+      "termination_causes": [
+        "Fallecimiento del asegurado",
+        "Rescate total por parte del tomador",
+        "Anulación por reserva o inexactitud en las declaraciones del tomador o asegurado",
+        "Incumplimiento de la Ley 10/2010 de Prevención de Blanqueo de Capitales (resolución unilateral por parte del asegurador)",
+        "Devolución de recibos (anulación del contrato si es el primer recibo)",
+        "Saldo insuficiente para cubrir comisiones (anulación tras 1 mes de comunicación)"
+      ],
+      "payment_method": "Domiciliación bancaria (pagos periódicos) o transferencia bancaria (aportaciones únicas o suplementarias)",
+      "payment_frequency": [
+        "Mensual",
+        "Trimestral",
+        "Semestral",
+        "Anual"
+      ]
+    },
+    "pricing": {
+      "base_premium": null,
+      "copay_info": null,
+      "pricing_factors": [
+        "Edad del asegurado (afecta al coste de la cobertura de fallecimiento)",
+        "Estrategia de inversión seleccionada (afecta a los gastos de gestión patrimonial)",
+        "Importe de la aportación (afecta a los gastos de aportación anual)",
+        "Duración del contrato (afecta a la incidencia anual de los costes)",
+        "Rentabilidad de los fondos de inversión subyacentes"
+      ],
+      "discounts": [
+        "Reducción de gastos de aportación anual para aportaciones superiores a 2.000€ (1,55% para 2.000,01€-4.000€; 1,45% para 4.000,01€-6.000€; 1,30% para 6.000,01€-8.000€)",
+        "Sin comisión por cambios de estrategia de inversión"
+      ]
+    },
+    "geographic_coverage": {
+      "primary_territory": "España",
+      "worldwide_coverage": null,
+      "special_conditions_abroad": "No se realizan pagos en moneda distinta al euro. El producto está diseñado para inversores residentes en España y bajo la supervisión de la DGSFP."
+    },
+    "source_documents": [
+      {
+        "filename": "pias_rendimiento_ddf_prima_periodica.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "pias_rendimiento_ddf_prima_unica.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "pias_rendimiento_ddf_prima_periodica_estrategia_moderada.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "pias_rendimiento_ddf_prima_periodica_estrategia_creciente.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "pias_rendimiento_ddf_prima_periodica_estrategia_decidida.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "pias_rendimiento_nota.md",
+        "document_type": "general_conditions",
+        "extraction_confidence": 1.0
+      }
+    ]
+  }
+}

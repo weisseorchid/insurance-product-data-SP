@@ -1,0 +1,379 @@
+{
+  "product_id": "urn:C0723-13",
+  "company_key": "C0723",
+  "product_name": "mascotas_veterinario",
+  "branches": [
+    "02",
+    "13",
+    "17"
+  ],
+  "source_url": "https://www.axa.es/seguros-veterinario-perros-gatos",
+  "document_references": [],
+  "analysis_path": null,
+  "fetched_at": null,
+  "metadata": {
+    "analyzed_at": "2026-12-24T09:39:19.864855+00:00",
+    "analyzer_version": "1.0.0",
+    "quality_flags": {
+      "has_known_quality_issues": false,
+      "untrusted": false,
+      "incomplete_inputs": false
+    },
+    "analysis_provenance": {
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "schema_version": "1.0",
+      "prompt_hash": "101687f9bf23a517d087d63785a0641177d5d15e5adc5d52209cedccd8df78a5",
+      "input_hash": "6382e345255112af0b9eb988986aa5e35a14adc3c4ce7c78f9b8ccd3d8d1ef14",
+      "markdown_hashes": {
+        "mascotas_ipid.md": "70d56cd1ebf756098fac7b7bf4d33c71c95808d349a345cce1dccc619dbd05de",
+        "mascotas_nota.md": "35fd401914f69517900bed4df5e4f91c6ae3cd91c4b6f3c3ff74149f1ea50e4a"
+      },
+      "markdown_files": [
+        "mascotas_ipid.md",
+        "mascotas_nota.md"
+      ]
+    }
+  },
+  "analysis": {
+    "product_summary": {
+      "product_type": "Seguro de Mascotas (Asistencia Veterinaria y Responsabilidad Civil)",
+      "target_audience": "Propietarios de perros (2 meses - 7 años) y gatos (2 meses - 10 años) identificados con microchip o tatuaje",
+      "description_es": "Seguro combinado para perros y gatos que ofrece cobertura de Asistencia Veterinaria en caso de accidentes y enfermedades, así como Responsabilidad Civil por daños causados por el animal y Protección Jurídica para reclamaciones relacionadas con el animal. Incluye modalidades de reembolso de gastos veterinarios (Light, Confort, Premium) y opciones adicionales de Responsabilidad Civil y Protección Jurídica.",
+      "description_en": "Combined insurance for dogs and cats that provides coverage for veterinary assistance in case of accidents and illnesses, as well as Civil Liability for damages caused by the animal and Legal Protection for claims related to the animal. Includes reimbursement modalities for veterinary expenses (Light, Comfort, Premium) and additional options for Civil Liability and Legal Protection.",
+      "key_benefits": [
+        "Cobertura de gastos veterinarios por accidentes y enfermedades",
+        "Responsabilidad Civil por daños causados a terceros",
+        "Protección Jurídica para reclamaciones relacionadas con el animal",
+        "Modalidades de reembolso flexibles (50%, 70%, 90%)",
+        "Cobertura en España y desplazamientos al extranjero (hasta 3 meses)",
+        "Asesoramiento legal telefónico y revisión de contratos"
+      ],
+      "insurance_company": "AXA SEGUROS GENERALES, S.A. DE SEGUROS Y REASEGUROS",
+      "administrative_code": "C-0723"
+    },
+    "coverages": [
+      {
+        "name": "Asistencia Veterinaria (Reembolso de Gastos)",
+        "category": "basic",
+        "description": "Cobertura de reembolso de gastos veterinarios derivados de accidentes y enfermedades de la mascota, incluyendo gastos de intervención y prevención. El porcentaje de reembolso y el límite anual varían según la modalidad contratada (Light, Confort, Premium).",
+        "covered_events": [
+          "Accidentes sufridos por la mascota",
+          "Enfermedades diagnosticadas en la mascota",
+          "Intervenciones quirúrgicas derivadas de accidentes o enfermedades"
+        ],
+        "benefits": [
+          "Reembolso de gastos veterinarios (consultas, pruebas diagnósticas, medicamentos, cirugías, hospitalización)",
+          "Reembolso de gastos de prevención (vacunas, desparasitaciones, revisiones rutinarias si están especificadas en condiciones particulares)"
+        ],
+        "capital_or_limit": "Límite anual según modalidad: Light (2.000€), Confort (3.500€), Premium (5.000€)",
+        "waiting_period_days": 7,
+        "conditions": [
+          "La mascota debe estar identificada con microchip o tatuaje",
+          "Excluye enfermedades o accidentes preexistentes o constatados antes de la contratación",
+          "Excluye patologías congénitas o hereditarias no declaradas"
+        ]
+      },
+      {
+        "name": "Responsabilidad Civil",
+        "category": "optional",
+        "description": "Cobertura por daños causados por la mascota a terceros, incluyendo fianzas y defensa jurídica. El límite de cobertura es de 200.000€ por siniestro y por víctima.",
+        "covered_events": [
+          "Daños materiales o personales causados por la mascota a terceros",
+          "Reclamaciones por mordeduras o ataques"
+        ],
+        "benefits": [
+          "Indemnización por daños causados a terceros",
+          "Fianzas judiciales",
+          "Defensa jurídica en reclamaciones"
+        ],
+        "capital_or_limit": "200.000€ por siniestro y por víctima",
+        "waiting_period_days": null,
+        "conditions": [
+          "Solo aplicable en territorio de la Unión Europea",
+          "Excluye daños causados por animales adiestrados para el ataque",
+          "Excluye daños derivados de actividades no autorizadas (vigilancia, guarda, etc.)"
+        ]
+      },
+      {
+        "name": "Protección Jurídica",
+        "category": "optional",
+        "description": "Cobertura para reclamaciones relacionadas con la mascota, incluyendo asesoramiento legal, envío de formularios y revisión de contratos.",
+        "covered_events": [
+          "Reclamaciones por daños sufridos por la mascota",
+          "Asesoramiento legal en temas relacionados con la tenencia del animal"
+        ],
+        "benefits": [
+          "Asesoramiento legal telefónico",
+          "Envío de formularios y modelos de contratos",
+          "Análisis y revisión de escritos o contratos"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 60,
+        "conditions": [
+          "Excluye reclamaciones relacionadas con animales potencialmente peligrosos",
+          "Excluye pagos de multas y sanciones"
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "description": "Enfermedades o accidentes sobrevenidos o constatados antes de la celebración del contrato o cuyo origen sea anterior a la fecha de celebración del contrato.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Gastos incurridos por enfermedades que normalmente habrían podido evitarse si se hubieran aplicado las medidas preventivas (ej.: moquillo, hepatitis infecciosa, leptospirosis, rabia en perros; tifus, coriza, calicivirosis, leucemia felina, rabia en gatos).",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Gastos incluidos por anomalías constitucionales, patologías congénitas y/o hereditarias, incluidos los gastos de detección de las mismas (ej.: displasia coxofemoral, luxaciones mediales de la rótula, ectropiones, entropiones).",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Todo medicamento prescrito no relacionado con la patología declarada.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Gastos de partos y cesáreas no causados por un accidente, así como gastos incurridos durante la gestación (diagnóstico, seguimiento, aborto, inseminación artificial, amamantamiento).",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Toda intervención quirúrgica destinada a atenuar defectos (orejas, cola) o para fines estéticos.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Toda intervención no efectuada por un veterinario colegiado.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Gastos de prótesis oculares, dentales u ortopédicas, de alimentación (incluidos dietéticos), productos cosméticos o de higiene, de identificación (microchip o tatuaje), inscripción en el Registro de animales potencialmente peligrosos.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Enfermedades o accidentes derivadas de hechos cubiertos por el Consorcio de Compensación de Seguros.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Gastos por ovariectomía o castración (convencionales o no) antes de los 4 años de edad del animal, salvo en casos específicos (quistes, piometra, tumores, torsión testicular).",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Gastos de diagnóstico y tratamiento de la rabia y tests antirrábicos.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Gastos veterinarios rutinarios de prevención (vacunas preventivas o recordatorios, visitas rutinarias).",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Gastos de incineración, por malos tratos, por disparos en actividades de caza, o por heridas derivadas de peleas de perros organizadas.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Gastos de expedición del pasaporte o cualquier otro documento.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Gastos incurridos como consecuencia de un accidente o enfermedad derivados de actos de guerra, riesgos nucleares, contaminación no accidental, experimentación biomédica, malos tratos o falta de atención imputable al propietario.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Consecuencias de todo accidente o enfermedad causados intencionadamente por el asegurado.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Daños ocasionados por el animal cuando esté destinado exclusivamente a actividades de vigilancia, guarda, custodia o adiestramiento para ataque.",
+        "category": "Responsabilidad Civil",
+        "legal_reference": null
+      },
+      {
+        "description": "Transmisión de enfermedades infecciosas si no se ha cumplido la normativa vigente sobre sanidad y vacunación.",
+        "category": "Responsabilidad Civil",
+        "legal_reference": null
+      },
+      {
+        "description": "Participación en competiciones, apuestas, carreras, demostraciones de obediencia/ataque, salvo en certámenes de habilidad, exposiciones o concursos de pedigrí.",
+        "category": "Responsabilidad Civil",
+        "legal_reference": null
+      },
+      {
+        "description": "Daños sufridos por los propios animales.",
+        "category": "Responsabilidad Civil",
+        "legal_reference": null
+      },
+      {
+        "description": "Daños provocados por el animal si ha tenido un adiestramiento para el ataque.",
+        "category": "Responsabilidad Civil",
+        "legal_reference": null
+      },
+      {
+        "description": "Daños debidos a mala fe o cometidos intencionadamente por el asegurado o persona que custodie el animal.",
+        "category": "Responsabilidad Civil",
+        "legal_reference": null
+      },
+      {
+        "description": "Siniestros relacionados con la tenencia de animales clasificados como potencialmente peligrosos y su incumplimiento de disposiciones legales.",
+        "category": "Protección Jurídica",
+        "legal_reference": null
+      },
+      {
+        "description": "Pagos de multas y sanciones (administrativas o judiciales).",
+        "category": "Protección Jurídica",
+        "legal_reference": null
+      },
+      {
+        "description": "Gastos que procedan de una reconvención judicial no comprendida dentro de las coberturas garantizadas.",
+        "category": "Protección Jurídica",
+        "legal_reference": null
+      }
+    ],
+    "limits_and_restrictions": [
+      {
+        "coverage_name": "Asistencia Veterinaria (Reembolso de Gastos)",
+        "limit_type": "maximum_amount",
+        "limit_value": "2.000€ anuales (modalidad Light)",
+        "conditions": "Porcentaje de reembolso: 50%"
+      },
+      {
+        "coverage_name": "Asistencia Veterinaria (Reembolso de Gastos)",
+        "limit_type": "maximum_amount",
+        "limit_value": "3.500€ anuales (modalidad Confort)",
+        "conditions": "Porcentaje de reembolso: 70%"
+      },
+      {
+        "coverage_name": "Asistencia Veterinaria (Reembolso de Gastos)",
+        "limit_type": "maximum_amount",
+        "limit_value": "5.000€ anuales (modalidad Premium)",
+        "conditions": "Porcentaje de reembolso: 90%"
+      },
+      {
+        "coverage_name": "Asistencia Veterinaria (Reembolso de Gastos)",
+        "limit_type": "annual_deductible",
+        "limit_value": "20€ (modalidad Light)",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Asistencia Veterinaria (Reembolso de Gastos)",
+        "limit_type": "annual_deductible",
+        "limit_value": "50€ (modalidad Confort)",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Asistencia Veterinaria (Reembolso de Gastos)",
+        "limit_type": "annual_deductible",
+        "limit_value": "70€ (modalidad Premium)",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Asistencia Veterinaria (Reembolso de Gastos)",
+        "limit_type": "prevention_expenses",
+        "limit_value": "50€ (modalidad Light)",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Asistencia Veterinaria (Reembolso de Gastos)",
+        "limit_type": "prevention_expenses",
+        "limit_value": "70€ (modalidad Confort)",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Asistencia Veterinaria (Reembolso de Gastos)",
+        "limit_type": "prevention_expenses",
+        "limit_value": "90€ (modalidad Premium)",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Responsabilidad Civil",
+        "limit_type": "maximum_amount_per_claim",
+        "limit_value": "200.000€ por siniestro",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Responsabilidad Civil",
+        "limit_type": "maximum_amount_per_victim",
+        "limit_value": "200.000€ por víctima",
+        "conditions": null
+      }
+    ],
+    "obligations": {
+      "general_obligations": [
+        "Declarar con exactitud la información solicitada para evaluar el riesgo al contratar el seguro",
+        "Informar por escrito a la aseguradora de cualquier modificación de la información declarada durante la vigencia del contrato",
+        "Informar a la aseguradora de la existencia de otros seguros que garanticen alguna de las prestaciones de este contrato",
+        "Pagar el precio del seguro en el momento de la contratación",
+        "Pagar las sucesivas anualidades en los vencimientos correspondientes",
+        "Emplear todos los medios a su alcance para aminorar los resultados de un daño"
+      ],
+      "claim_notification_deadline_days": 7,
+      "claim_obligations": [
+        "Comunicar a la aseguradora cualquier daño a la mayor brevedad, dentro del plazo máximo de siete días",
+        "Facilitar toda la información sobre las circunstancias y consecuencias del daño"
+      ]
+    },
+    "contract_terms": {
+      "duration": "Anual con renovación automática",
+      "renewal_type": "automatic",
+      "cancellation_notice_days_policyholder": 30,
+      "cancellation_notice_days_insurer": 60,
+      "termination_causes": [
+        "Fuga, cesión o fallecimiento del animal",
+        "Cambio de dueño del animal si el nuevo propietario no acepta las condiciones del contrato",
+        "Rescisión por parte del tomador con preaviso de un mes",
+        "Rescisión por parte de la aseguradora con preaviso de dos meses",
+        "Muerte o desaparición del animal asegurado"
+      ],
+      "payment_method": "Domiciliación bancaria o pago con tarjeta",
+      "payment_frequency": [
+        "anual",
+        "fraccionado (según condiciones particulares)"
+      ]
+    },
+    "pricing": {
+      "base_premium": null,
+      "copay_info": "Franquicia anual según modalidad: Light (20€), Confort (50€), Premium (70€)",
+      "pricing_factors": [
+        "Raza de la mascota",
+        "Edad de la mascota",
+        "Modalidad de cobertura elegida (Light, Confort, Premium)",
+        "Comportamiento siniestral",
+        "Evolución del IPC"
+      ],
+      "discounts": null
+    },
+    "geographic_coverage": {
+      "primary_territory": "España",
+      "worldwide_coverage": [
+        "Asistencia Veterinaria (hasta 3 meses de desplazamiento)"
+      ],
+      "special_conditions_abroad": "La cobertura de Responsabilidad Civil solo es aplicable en la Unión Europea cuando las reclamaciones sean ante tribunales españoles."
+    },
+    "source_documents": [
+      {
+        "filename": "mascotas_ipid.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "mascotas_nota.md",
+        "document_type": "other",
+        "extraction_confidence": 1.0
+      }
+    ]
+  }
+}

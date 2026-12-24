@@ -1,0 +1,338 @@
+[
+  {
+    "fetched_at": "2026-12-24T09:30:27.593305+00:00",
+    "version": "1.0",
+    "company_key": "C0723",
+    "status": "Active",
+    "products": [
+      {
+        "product_id": "urn:C0723-01",
+        "company_key": "C0723",
+        "product_name": "motor_elige",
+        "branches": [
+          "03",
+          "10"
+        ],
+        "document_references": [
+          {
+            "filename": "motor_elige_ipid.pdf",
+            "pdf_sha256": "f5224c7237a3ed2d8209f909eb121e26d3a06e10368b705647ca3c156a5001e4",
+            "doc_type": "ipid",
+            "markdown_sha256": "adfcc6a306039f3f29fb82e4bc39d3d6f4652d442419c78869bbeeb41713e985"
+          },
+          {
+            "filename": "motor_elige_nota.pdf",
+            "pdf_sha256": "6cf696963c5e935eef0b7a4d553ffff70470ae4292436c5f5583c9b0628ee628",
+            "doc_type": "nota_informativa",
+            "markdown_sha256": "12db4c2f911dec6219048c3da611e80560d0cd931c0b1f56a63bdc8affab4105"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:29:47.618054+00:00",
+        "source_url": "https://www.axa.es/seguros-coche/terceros",
+        "analysis_path": "analysis/motor_elige.json"
+      },
+      {
+        "product_id": "urn:C0723-02",
+        "company_key": "C0723",
+        "product_name": "siempre_seguro_moto",
+        "branches": [
+          "03",
+          "10"
+        ],
+        "document_references": [
+          {
+            "filename": "siempre_seguro_moto_ipid.pdf",
+            "pdf_sha256": "1b36e3df35b2a7119dc01cd8929792707b363bb147bcb0ac4c1a924d3fe99fe5",
+            "doc_type": "ipid",
+            "markdown_sha256": "bdb08d3c652a335fba888767283bd9979d7b6abc56c8104d9632ef2a7fbb3d14"
+          },
+          {
+            "filename": "siempre_seguro_moto_nota.pdf",
+            "pdf_sha256": "ecce9f48badc2ca058416cbca381c681bb0cc809d71a28946b01793df237b22c",
+            "doc_type": "nota_informativa",
+            "markdown_sha256": "cd010e55a67f344089799de00832816b0c2cd2f00c261b3290207fb65a780de0"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:30:27.593305+00:00",
+        "source_url": "https://www.axa.es/seguros-moto/terceros",
+        "analysis_path": "analysis/siempre_seguro_moto.json"
+      },
+      {
+        "product_id": "urn:C0723-03",
+        "company_key": "C0723",
+        "product_name": "hogar_360",
+        "branches": [
+          "08",
+          "09"
+        ],
+        "document_references": [
+          {
+            "filename": "hogar360_ipid.pdf",
+            "pdf_sha256": "08e319e0b07ae573496e7f9a1d0b92eb6ac43a5b356d62f93ec202ad0b97a1aa",
+            "doc_type": "ipid",
+            "markdown_sha256": "87ee285cc77db749614283346ccc4af6bd6e49ba78e8acdc980021a7db952957"
+          },
+          {
+            "filename": "hogar360_nota.pdf",
+            "pdf_sha256": "4d0005ea858b72c3e7013ad9005428e2af77564364479017f1fff4f802bf78d9",
+            "doc_type": "nota_informativa",
+            "markdown_sha256": "28c28cf81e82e32fcc22b94d9f3813ef50973f2a9188e12dca41ca0bc44172f7"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:29:23.806572+00:00",
+        "source_url": "https://www.axa.es/seguros-hogar/confort",
+        "analysis_path": "analysis/hogar_360.json"
+      },
+      {
+        "product_id": "urn:C0723-04",
+        "company_key": "C0723",
+        "product_name": "hogar_unico",
+        "branches": [
+          "08",
+          "09"
+        ],
+        "document_references": [
+          {
+            "filename": "hogar_unico_ipid.pdf",
+            "pdf_sha256": "4c03891f23da976c3821d7ec4fa99f546c1485197815a8cba050e6641ea7e51f",
+            "doc_type": "ipid"
+          },
+          {
+            "filename": "hogar_unico_nota.pdf",
+            "pdf_sha256": "e6c8ea54440d8338e71e684dddb48a83409d1ea8912f420dee34b86426a35e37",
+            "doc_type": "nota_informativa",
+            "markdown_sha256": "d28d5ef7a41b4799bb899679135ab93bb7b6e353768b3985897d5e3ed70c103e"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:29:32.491708+00:00",
+        "source_url": "https://www.axa.es/hogar-unico",
+        "analysis_path": "analysis/hogar_unico.json"
+      },
+      {
+        "product_id": "urn:C0723-05",
+        "company_key": "C0723",
+        "product_name": "salud_optima_smart",
+        "branches": [
+          "02"
+        ],
+        "document_references": [
+          {
+            "filename": "optima_smart_ipid.pdf",
+            "pdf_sha256": "cb91804f7edd99e3de3a185cfb1ca9f00ad1392346427b935db505077e36d8be",
+            "doc_type": "ipid",
+            "markdown_sha256": "9d1c294aa4b2d665241c54a1fd799bd5d224f2b3da6660c9b45ed5d569cba801"
+          },
+          {
+            "filename": "optima_smart_nota.pdf",
+            "pdf_sha256": "563c827131abbe3a1b9a8ca2dfcf820974ad41f3e7c38daddc5c663d9c007479",
+            "doc_type": "nota_informativa",
+            "markdown_sha256": "862d8cd1f91512a1455836468902fe9777731e46e99387f58145d51cad7ebd0b"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:30:19.774395+00:00",
+        "source_url": "https://www.axa.es/seguros-de-salud/optima-smart",
+        "analysis_path": "analysis/salud_optima_smart.json"
+      },
+      {
+        "product_id": "urn:C0723-06",
+        "company_key": "C0723",
+        "product_name": "salud_optima",
+        "branches": [
+          "02"
+        ],
+        "document_references": [
+          {
+            "filename": "optima_ipid.pdf",
+            "pdf_sha256": "1eca554b6d34b0251339a2b4b39aaa3430b22009bb4820e0a25df8af580aa2f9",
+            "doc_type": "ipid",
+            "markdown_sha256": "4d3eae970ec3b21c4d3e9095d5b8cbdebcbdae2024648823240dff22a0f7ce8e"
+          },
+          {
+            "filename": "optima_nota.pdf",
+            "pdf_sha256": "ef8c7c8cfbbdbb028590b7d5bad9bde65429a03306d05756fd2bdf391d37f314",
+            "doc_type": "nota_informativa",
+            "markdown_sha256": "99f2eee478e80983cd02057a77be924d1c4b2ae19d2b74a9edd29ed0e18eb5cb"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:30:03.868900+00:00",
+        "source_url": "https://www.axa.es/seguros-de-salud/optima-familiar",
+        "analysis_path": "analysis/salud_optima.json"
+      },
+      {
+        "product_id": "urn:C0723-07",
+        "company_key": "C0723",
+        "product_name": "salud_optima_familiar",
+        "branches": [
+          "02"
+        ],
+        "document_references": [
+          {
+            "filename": "optima_familiar_ipid.pdf",
+            "pdf_sha256": "49d28d5aef0c68e1dec1474eff0583ff2bd9b147902c7bc721eb9690f0d25f59",
+            "doc_type": "ipid",
+            "markdown_sha256": "3f729e5e750bc280c8992d23ecd8eb2780acf6367bdeb786ee1ae41e53e0e863"
+          },
+          {
+            "filename": "optima_familiar_nota.pdf",
+            "pdf_sha256": "1a2a4422e1323979bc50b39ade1ab469e5a2f6dc5851961b6ff398c3cc8e15a5",
+            "doc_type": "nota_informativa",
+            "markdown_sha256": "17bb25fe9fd577e8a1ed29eb090ecb884ef22d5df2b17559cb8133878f3e7f6b"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:29:55.916437+00:00",
+        "source_url": "https://www.axa.es/seguros-de-salud/optima-familiar",
+        "analysis_path": "analysis/salud_optima_familiar.json"
+      },
+      {
+        "product_id": "urn:C0723-08",
+        "company_key": "C0723",
+        "product_name": "seguro_dental",
+        "branches": [
+          "02"
+        ],
+        "document_references": [
+          {
+            "filename": "dental_ipid.pdf",
+            "pdf_sha256": "2cede216d6d4c9211947c913c11aba91aa16698ab3c96d756deccb516cbfe3c5",
+            "doc_type": "ipid"
+          },
+          {
+            "filename": "dental_nota.pdf",
+            "pdf_sha256": "f530d0fbb3a293cdb077a0843aafbda340cdb8e105f4be6cdae802f1ca7fbd69",
+            "doc_type": "nota_informativa",
+            "markdown_sha256": "53af330dd7580406bc3b0bea1949c8e47460d5b4d418cc2d197e6dcdc32698fe"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:29:15.641451+00:00",
+        "source_url": "https://www.axa.es/seguros-salud-dental",
+        "analysis_path": "analysis/seguro_dental.json"
+      },
+      {
+        "product_id": "urn:C0723-09",
+        "company_key": "C0723",
+        "product_name": "decesos",
+        "branches": [
+          "19"
+        ],
+        "document_references": [
+          {
+            "filename": "decesos_ipid.pdf",
+            "pdf_sha256": "8c6adfa2df4c6754e20c25e7160c2fd31fe9b033f3d602253f424d1c736a56df",
+            "doc_type": "ipid"
+          },
+          {
+            "filename": "decesos_nota.pdf",
+            "pdf_sha256": "f1f64e5fe97e0906f929a3da77ba685e3cb30eb61f65fa3e3e210f1ed5ef37f2",
+            "doc_type": "nota_informativa",
+            "markdown_sha256": "3c6b8f225670cf04ccf21ed95098e6ec3838a4098fe4dd3491715302a8a9596d"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:29:07.567820+00:00",
+        "source_url": "https://www.axa.es/seguros-decesos",
+        "analysis_path": "analysis/decesos.json"
+      },
+      {
+        "product_id": "urn:C0723-10",
+        "company_key": "C0723",
+        "product_name": "accidentes_individual",
+        "branches": [
+          "01"
+        ],
+        "document_references": [
+          {
+            "filename": "accidentes_individual_ipid.pdf",
+            "pdf_sha256": "24b38980a413bdce8e547687b9590219e122fd741756516d42e85cdffd355f1f",
+            "doc_type": "ipid",
+            "markdown_sha256": "9fc0aeb63a075eb403961952ee6ec6e633eaea37a9f8242ac945f7c84dd342f9"
+          },
+          {
+            "filename": "accidentes_individual_nota.pdf",
+            "pdf_sha256": "128065dc810bd1d77db68dded712089b1d4dce18f586b28baa2fbb32fd535292",
+            "doc_type": "nota_informativa",
+            "markdown_sha256": "6e672cd1bc1cc50afebe3b29b8c6a0def819a37dba65c250a50be0a510735ddf"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:28:59.809389+00:00",
+        "source_url": "https://www.axa.es/seguros-accidentes/individual",
+        "analysis_path": "analysis/accidentes_individual.json"
+      },
+      {
+        "product_id": "urn:C0723-11",
+        "company_key": "C0723",
+        "product_name": "accidentes_flexible",
+        "branches": [
+          "01"
+        ],
+        "document_references": [
+          {
+            "filename": "accidentes_flexible_ipid.pdf",
+            "pdf_sha256": "349c6ab045bdd6ef906c74b963325f271abdd646a607be0d6226ea000ae10019",
+            "doc_type": "ipid",
+            "markdown_sha256": "5cd7bd088891f7e1bcb4fe7481acae2e158fdb504919b5a7f227d18d1730c190"
+          },
+          {
+            "filename": "accidentes_flexible_nota.pdf",
+            "pdf_sha256": "ab8843b351b5016b795bb73d82467de177259c55336067926fcfda6324566e61",
+            "doc_type": "nota_informativa",
+            "markdown_sha256": "f6a866818115cc608dcbefac17756796858df14fc2b584cbb98af1e2808fbcf8"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:28:51.754623+00:00",
+        "source_url": "https://www.axa.es/seguros-accidentes-flexible",
+        "analysis_path": "analysis/accidentes_flexible.json"
+      },
+      {
+        "product_id": "urn:C0723-12",
+        "company_key": "C0723",
+        "product_name": "salud_optima_plus",
+        "branches": [
+          "02"
+        ],
+        "document_references": [
+          {
+            "filename": "optima_plus_ipid.pdf",
+            "pdf_sha256": "531b48e637d348b92d2a0c76206a5e65f51b11d94f44f03b040371347b1bbf7b",
+            "doc_type": "ipid",
+            "markdown_sha256": "fd638805352e0151c48d22636f398ac5c8635ad61b6dd41c285185bf5b2c16c0"
+          },
+          {
+            "filename": "optima_plus_nota.pdf",
+            "pdf_sha256": "6d800dde8a6e81060014330c71ef9ec8842a9b3832d0e24e508c7bbdadfb0413",
+            "doc_type": "nota_informativa",
+            "markdown_sha256": "e6906684aa276f9884dc5625e288cd01ecf66323d21b7137fa37efa11f20397f"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:30:11.939259+00:00",
+        "source_url": "https://www.axa.es/seguros-de-salud/optima-plus",
+        "analysis_path": "analysis/salud_optima_plus.json"
+      },
+      {
+        "product_id": "urn:C0723-13",
+        "company_key": "C0723",
+        "product_name": "mascotas_veterinario",
+        "branches": [
+          "02",
+          "13",
+          "17"
+        ],
+        "document_references": [
+          {
+            "filename": "mascotas_ipid.pdf",
+            "pdf_sha256": "33c8f499a6fd681cd7941dd340d58e7ca4496fd4e7ebff28bfa342ec2caf8b3e",
+            "doc_type": "ipid",
+            "markdown_sha256": "70d56cd1ebf756098fac7b7bf4d33c71c95808d349a345cce1dccc619dbd05de"
+          },
+          {
+            "filename": "mascotas_nota.pdf",
+            "pdf_sha256": "03fc1fd7efb4f602d48fe542631b7a6d814911bcde81b3e4e8e9e54bcda82489",
+            "doc_type": "nota_informativa",
+            "markdown_sha256": "35fd401914f69517900bed4df5e4f91c6ae3cd91c4b6f3c3ff74149f1ea50e4a"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:29:39.705640+00:00",
+        "source_url": "https://www.axa.es/seguros-veterinario-perros-gatos",
+        "analysis_path": "analysis/mascotas_veterinario.json"
+      }
+    ]
+  }
+]

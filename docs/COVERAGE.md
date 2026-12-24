@@ -1,6 +1,6 @@
 # Coverage
 
-Snapshot of first-batch insurers currently in this repository: Nationale-Nederlanden (C0737), Mutua Madrileña (M0083), Mapfre España (C0058), Mapfre Vida (C0511), VidaCaixa (C0611) and Occident GCO (C0468).
+Snapshot of first-batch insurers currently in this repository: Nationale-Nederlanden (C0737), Mutua Madrileña (M0083), Mapfre España (C0058), Mapfre Vida (C0511), VidaCaixa (C0611), Occident GCO (C0468), AXA Seguros Generales (C0723) and AXA Aurora Vida (C0711).
 
 This document records what is in `data/` today, including known gaps and data-quality issues. It is not a completeness claim for the Spanish market.
 
@@ -143,5 +143,47 @@ Three analyses were reviewed against their source markdown:
 - **`automovil_terceros_basico`.** The model correctly treated the shared Automóviles IPID as a modular product and marked own-vehicle guarantees (windscreen, fire, theft, own damage) as `optional`, with compulsory and voluntary motor third-party liability as `basic`. `administrative_code` is `C0468`. The `key_benefits` list still advertises vehicle protection as if it were part of the basic offer. The other three car analyses, which share this IPID, are not a reliable modality comparison: `automovil_terceros_completo` marks own damage and related covers as `basic`, while both todo-riesgo analyses mark “Daños propios” as `optional`.
 - **`salud_asistencia_sanitaria`.** Matches the IPID and prior note: comprehensive health-care product with access to a large medical network, copayment options, reimbursement of non-network gynaecology and paediatrics at 80% up to €50 per visit (max. three visits per speciality), pharmaceutical reimbursement at 50% up to €100 a year, hospitalisation limited to 60 days a year (30 for psychiatric), newborn hospitalisation up to €6,000, and a six-month waiting period for diagnostics, hospitalisation and surgery. `administrative_code` is `C0468`.
 - **`decesos_familiar`.** Matches the two IPIDs on the product page: funeral-service benefit, national transfer, international repatriation, additional capitals for accidental death and accidental total permanent disability, a daily hospitalisation indemnity, telephone legal and medical advice, and death paperwork. `administrative_code` is `C0468`.
+
+These quality observations are not recorded as `has_known_quality_issues` in the analysis files (the analyser left that flag `false`).
+
+## AXA Seguros Generales (C0723) and AXA Aurora Vida (C0711)
+
+First batch, fetched on 24 December 2026 from the official `www.axa.es` product pages. All 31 document URLs were re-checked against the live product pages on the same day and were unchanged since the 8 December inventory.
+
+| Company | Products | Source docs | Fetched | Usable markdown | Analyses |
+|---------|----------|-------------|---------|-----------------|----------|
+| AXA Seguros Generales (C0723) | 13 | 26 | 26 | 23 | 13 of 13 |
+| AXA Aurora Vida (C0711) | 3 | 5 | 5 | 4 | 2 of 3 |
+| **Total** | **16** | **31** | **31** | **27** | **15 of 16** |
+
+- Company folders: `axa_seguros_generales_s_a_de_seguros_y_reaseguros` and `axa_aurora_vida_sa_de_seguros_y_reaseguros`.
+- Analyses were produced with Mistral `mistral-small-latest`; all 15 succeeded on the first attempt (15 LLM calls, no retries).
+- **Robots.** Every AXA document is served under `www.axa.es/documents/`, which the site's `robots.txt` disallows. The documents were fetched with `--ignore-robots`, following the 20 December 2026 decision to allow this for insurer product documents. Requests were spaced by at least 4 seconds and used the project's honest user agent. There was no technical block: every response was HTTP 200 and every cached file starts with `%PDF-`.
+- **Issuer check.** Each usable markdown names AXA Seguros Generales (C0723) or AXA Aurora Vida (C0711), matching its company key. The Rentabiliza note states "AXA Aurora Vida, S.A. de Seguros y Reaseguros" and "Clave de la entidad: C0711". Every analysis records the matching `administrative_code`.
+- **Branches.** Branch codes match `data/insurance_branches.jsonl` and the products. Mascotas is coded `02`, `13`, `17`: its note describes a combined policy with veterinary assistance for accident and illness, plus optional civil liability and legal protection.
+- `index.json` for both companies was generated from the source manifest and `documents.jsonl`, because no pipeline script creates it.
+
+### Fetch and processing gaps
+
+Four real PDFs have no usable text layer (image-only or fonts that text extractors cannot decode). `pdftotext` returns the same near-empty output as the pipeline converter:
+
+- `hogar_unico_ipid` (image-only), `dental_ipid` and `decesos_ipid` (C0723): recorded as `validation_failed` in the fetch gaps. The three products were analysed from their notes only.
+- `vida_protect_nota` (C0711): the only document for Vida Protect. Its markdown is 454 characters of headers and bullets, so the product was not analysed and has no `analysis_path`. It is a candidate for OCR or manual transcription.
+
+### Known gaps (not in this batch)
+
+- No public general conditions (condiciones generales) were found on the AXA product pages; the batch uses IPIDs, standardised prior notes and the PIAS key information documents.
+- Ciclomotor insurance and the renta vitalicia product were not included in this batch.
+- Catalan and English variants, brochures, CCS leaflets and the optional extension products (for example RC perros, accidentes repatriación, subsidio hospitalización) were skipped.
+
+### Spot-check notes (Mistral Small)
+
+Three analyses were reviewed against their source markdown:
+
+- **`motor_elige`.** Coverages, limits and exclusions match the IPID and note: compulsory and voluntary third-party liability (EUR 70 million personal injury / EUR 15 million property damage), roadside assistance, legal protection, driver accident cover (up to EUR 50,000), and the optional guarantees. The model marked windscreen, theft, fire and own damage as `basic`, although the IPID says basic guarantees depend on the modality (they are included only from "Terceros con lunas", "Terceros Ampliado" or "Todo riesgo"). The exclusions list repeats several items once per coverage section.
+- **`hogar_unico`.** Analysed from the note only, because the IPID has no text layer. The note is generic and does not list the guarantees, and the analysis filled in typical home covers. Checked against the rendered IPID, several are wrong: civil liability is limited to property-owner/tenant liability, and family civil liability and legal defence are optional guarantees, not `basic`; the EUR 300,000 and EUR 600 limits are not in either document. Treat this analysis as unreliable until the IPID text is recovered (OCR).
+- **`rentabiliza`.** Matches the note: single-premium lifelong savings, issuer C0711, no surrender in the first year, 100% of premium plus 40% of interest outside the guarantee date in the second year, partial surrender up to 80% (minimum EUR 300, remaining balance at least EUR 1,000), EUR 600 additional death capital, first-year suicide exclusion, contribution limits EUR 1,000 to EUR 300,000 (EUR 3,000,000 total), and rates 2.90% / 2.95% / 3.00%.
+
+Dental and decesos, also analysed from their notes only, were checked briefly: their coverages follow the notes.
 
 These quality observations are not recorded as `has_known_quality_issues` in the analysis files (the analyser left that flag `false`).

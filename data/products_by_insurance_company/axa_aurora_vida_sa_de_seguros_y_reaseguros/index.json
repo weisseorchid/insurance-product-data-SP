@@ -1,0 +1,78 @@
+[
+  {
+    "fetched_at": "2026-12-24T09:30:52.354313+00:00",
+    "version": "1.0",
+    "company_key": "C0711",
+    "status": "Active",
+    "products": [
+      {
+        "product_id": "urn:C0711-01",
+        "company_key": "C0711",
+        "product_name": "vida_protect",
+        "branches": [
+          "00"
+        ],
+        "document_references": [
+          {
+            "filename": "vida_protect_nota.pdf",
+            "pdf_sha256": "b36edaa180d528dade2b788084389a742f31dc0d5e0c5d1887adf2e5e1024ac9",
+            "doc_type": "nota_informativa",
+            "markdown_sha256": "14a81e9831e7ec1cbfd802af411d0cf7b0ad8a36eb79e5df0197fc470fdb72bc"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:30:52.354313+00:00",
+        "source_url": "https://www.axa.es/seguros-vida-protect"
+      },
+      {
+        "product_id": "urn:C0711-02",
+        "company_key": "C0711",
+        "product_name": "pias_rendimiento",
+        "branches": [
+          "00"
+        ],
+        "document_references": [
+          {
+            "filename": "pias_rendimiento_ddf_prima_periodica.pdf",
+            "pdf_sha256": "998fd745b7bc8f4e789c6a31c04e7658a782650d54b18f496246ebb00bce2c13",
+            "doc_type": "kid",
+            "markdown_sha256": "a8631b7ef79a9cfe45745d7d19c06ace404b758a7375755e238f92148a18f482"
+          },
+          {
+            "filename": "pias_rendimiento_ddf_prima_unica.pdf",
+            "pdf_sha256": "8f710ee2daa8610cfbddde663fcb2b9b22c13fd11cfec7dbf9b94409277125ff",
+            "doc_type": "kid",
+            "markdown_sha256": "d616d1b5f0a5ee17549564863b3cf694952b63a2547c117997c2dfe2845ebf42"
+          },
+          {
+            "filename": "pias_rendimiento_nota.pdf",
+            "pdf_sha256": "45b4b5d921b7d32e66bf0dfd2819227895b3e941491e3173a97311dd1cacd1f8",
+            "doc_type": "nota_informativa",
+            "markdown_sha256": "e9ccf41d524c5c9f752737b542ae103479ceb5119ad4b902701a6503afd0d8da"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:30:44.407738+00:00",
+        "source_url": "https://www.axa.es/plan-ahorro-pias-rendimiento",
+        "analysis_path": "analysis/pias_rendimiento.json"
+      },
+      {
+        "product_id": "urn:C0711-03",
+        "company_key": "C0711",
+        "product_name": "rentabiliza",
+        "branches": [
+          "00"
+        ],
+        "document_references": [
+          {
+            "filename": "rentabiliza_nota.pdf",
+            "pdf_sha256": "e8443f46d5d4a3238538d49fc96944f5081f23f90735b92d1e7d9d42a9c43550",
+            "doc_type": "nota_informativa",
+            "markdown_sha256": "c5e65cd80ecdda12c77b6b85ed8a0bc1fd058b9d699c95b78170210bec56d7d1"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:30:49.183254+00:00",
+        "source_url": "https://www.axa.es/rentabiliza",
+        "analysis_path": "analysis/rentabiliza.json"
+      }
+    ]
+  }
+]

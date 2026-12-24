@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "analyzed_at": "2026-12-24T09:40:10.488872+00:00",
+  "analyzer": {
+    "name": "analyze_products",
+    "version": "1.0.0",
+    "model": "mistral-small-latest",
+    "schema_version": "1.0"
+  },
+  "company_key": "C0711",
+  "summary": {
+    "total_products": 2,
+    "successful": 2,
+    "skipped": 0,
+    "failed": 0,
+    "quality_issues": 0,
+    "total_markdown_files": 4,
+    "by_provider_mistral": 2,
+    "fallbacks": 0
+  },
+  "products": [
+    {
+      "product_name": "pias_rendimiento",
+      "product_id": "urn:C0711-02",
+      "success": true,
+      "skipped": false,
+      "skip_reason": null,
+      "has_quality_issues": false,
+      "markdown_files_processed": 3,
+      "error": null,
+      "provider": "mistral",
+      "model": "mistral-small-latest"
+    },
+    {
+      "product_name": "rentabiliza",
+      "product_id": "urn:C0711-03",
+      "success": true,
+      "skipped": false,
+      "skip_reason": null,
+      "has_quality_issues": false,
+      "markdown_files_processed": 1,
+      "error": null,
+      "provider": "mistral",
+      "model": "mistral-small-latest"
+    }
+  ]
+}
