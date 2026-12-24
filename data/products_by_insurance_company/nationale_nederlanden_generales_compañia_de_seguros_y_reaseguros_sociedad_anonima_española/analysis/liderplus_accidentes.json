@@ -1,0 +1,337 @@
+{
+  "product_id": "urn:C0737-10",
+  "company_key": "C0737",
+  "product_name": "liderplus_accidentes",
+  "branches": [
+    "01"
+  ],
+  "source_url": "https://www.nnespana.es/seguros/seguro-accidentes",
+  "document_references": [],
+  "analysis_path": null,
+  "fetched_at": null,
+  "metadata": {
+    "analyzed_at": "2026-12-24T10:23:35.685344+00:00",
+    "analyzer_version": "1.0.0",
+    "quality_flags": {
+      "has_known_quality_issues": false,
+      "untrusted": false,
+      "incomplete_inputs": false
+    },
+    "analysis_provenance": {
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "schema_version": "1.0",
+      "prompt_hash": "101687f9bf23a517d087d63785a0641177d5d15e5adc5d52209cedccd8df78a5",
+      "input_hash": "53487141c2d27ea4858aa155eb140f4b133fd763ebf7b5cfc66eb21d600dd4a5",
+      "markdown_hashes": {
+        "liderplus_accidentes_cg.md": "a9077cdfa7c30d92fa94f977209f4c741886513b318531480b1b75f31f8952e0",
+        "liderplus_accidentes_folleto.md": "458ac50b8dcdaa0e10eb2f9d726e77266d71db5c71c387acc4bc0575f0c12d9c",
+        "liderplus_accidentes_ipid.md": "464cebdb9989fe753f694fa6e018f9233fe460c2f6cff126481188ee82c5be02"
+      },
+      "markdown_files": [
+        "liderplus_accidentes_cg.md",
+        "liderplus_accidentes_folleto.md",
+        "liderplus_accidentes_ipid.md"
+      ]
+    }
+  },
+  "analysis": {
+    "product_summary": {
+      "product_type": "Seguro de Accidentes",
+      "target_audience": "Particulares",
+      "description_es": "Seguro de accidentes que ofrece protección económica a ti y a tu familia ante imprevistos derivados de accidentes, cubriendo fallecimiento e invalidez permanente (total o parcial) con capitales asegurados elevados a cambio de una prima competitiva. Incluye protección adicional para actividades diarias y complementa coberturas de otros seguros como el de vida.",
+      "description_en": "Accident insurance that provides financial protection for you and your family against unforeseen events resulting from accidents, covering death and permanent disability (total or partial) with high insured capital in exchange for a competitive premium. Includes additional protection for daily activities and complements other insurance coverages such as life insurance.",
+      "key_benefits": [
+        "Protección económica para ti y tu familia ante accidentes",
+        "Cobertura de fallecimiento e invalidez permanente (total o parcial)",
+        "Capitales asegurados elevados a bajo coste",
+        "Renovación anual automática con posibilidad de cancelación sin coste",
+        "Complemento ideal para seguros de vida existentes",
+        "Cobertura mundial",
+        "Amplia protección con prima competitiva"
+      ],
+      "insurance_company": "Nationale-Nederlanden Generales, Compañía de Seguros y Reaseguros, S.A.E.",
+      "administrative_code": "C0737"
+    },
+    "coverages": [
+      {
+        "name": "Fallecimiento por accidente",
+        "category": "basic",
+        "description": "La Compañía garantiza el pago de la prestación indicada en las Condiciones Particulares si a consecuencia de un accidente amparado por la póliza, el asegurado fallece dentro del plazo de un año a contar desde la fecha de ocurrencia del mismo. De la prestación por fallecimiento se deduce cualquier prestación por invalidez permanente pagada por la Compañía con motivo del mismo accidente y póliza.",
+        "covered_events": [
+          "Fallecimiento del asegurado como consecuencia directa de un accidente cubierto"
+        ],
+        "benefits": [
+          "Pago del capital asegurado por fallecimiento (según opción contratada: 90.000€ o 50.000€)"
+        ],
+        "capital_or_limit": "Hasta 90.000€ (según opción contratada)",
+        "waiting_period_days": null,
+        "conditions": [
+          "El fallecimiento debe ocurrir dentro de los 365 días siguientes al accidente",
+          "Se deduce cualquier indemnización por invalidez permanente pagada previamente por el mismo accidente"
+        ]
+      },
+      {
+        "name": "Invalidez permanente total por accidente",
+        "category": "basic",
+        "description": "Se entiende por invalidez permanente total la irreversible situación física o mental del asegurado, que determine una merma o disminución de sus capacidades físicas o mentales siempre y cuando dicha situación sea consecuencia directa de un accidente amparado por la póliza, y que dicha invalidez sea comprobada y fijada dentro del plazo de un año a contar desde la fecha de ocurrencia del mismo. El baremo aplicable se detalla en las Condiciones Generales.",
+        "covered_events": [
+          "Invalidez permanente total derivada de un accidente cubierto"
+        ],
+        "benefits": [
+          "Pago del 100% del capital asegurado por invalidez permanente total (según opción contratada: hasta 90.000€ o 50.000€)"
+        ],
+        "capital_or_limit": "Hasta 90.000€ (según opción contratada)",
+        "waiting_period_days": null,
+        "conditions": [
+          "La invalidez debe ser irreversible y comprobada dentro de los 365 días siguientes al accidente",
+          "El baremo de valoración es independiente de la profesión o actividad del asegurado",
+          "Si el asegurado ya presentaba pérdida anatómica o funcional previa, la indemnización se reduce proporcionalmente"
+        ]
+      },
+      {
+        "name": "Invalidez permanente parcial por accidente",
+        "category": "basic",
+        "description": "Para los casos de invalidez permanente parcial, la prestación consiste en un porcentaje del capital asegurado según el baremo detallado en las Condiciones Generales, que fija las situaciones de invalidez cubiertas y el porcentaje correspondiente sobre el capital asegurado.",
+        "covered_events": [
+          "Invalidez permanente parcial derivada de un accidente cubierto"
+        ],
+        "benefits": [
+          "Pago de un porcentaje del capital asegurado según baremo (ejemplo: pérdida de un brazo = 60%, pérdida de visión de un ojo = 30%)"
+        ],
+        "capital_or_limit": "Hasta 90.000€ (según opción contratada)",
+        "waiting_period_days": null,
+        "conditions": [
+          "La invalidez debe ser irreversible y comprobada dentro de los 365 días siguientes al accidente",
+          "El baremo de valoración es independiente de la profesión o actividad del asegurado",
+          "La indemnización por pérdidas parciales no puede superar la correspondiente a la pérdida total del mismo miembro"
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "description": "Accidentes ocurridos durante actividades criminales del asegurado o con motivo de riñas o desafíos provocados intencionadamente por el mismo.",
+        "category": "General",
+        "legal_reference": "Artículo 6.1 de Condiciones Generales"
+      },
+      {
+        "description": "Accidentes por imprudencia temeraria del asegurado, excepto si es por razón de ejecutar un deber profesional declarado, legítima defensa o salvamento de personas, animales o cosas.",
+        "category": "General",
+        "legal_reference": "Artículo 6.2 de Condiciones Generales"
+      },
+      {
+        "description": "Accidentes en competiciones o entrenamientos, práctica profesional de cualquier deporte, o actividades profesionales/deportivas de alto riesgo (caza mayor, lucha corporal, toreo, espeleología, equitación, submarinismo, boxeo, artes marciales, actividades aéreas, paracaidismo, alpinismo, escalada, esquí, yachting, hockey, rugby, puenting, rafting, manipulación de electricidad de alta tensión, carreras de velocidad/resistencia, uso de motocicletas/ciclomotores >50cc, etc.).",
+        "category": "General",
+        "legal_reference": "Artículo 6.3, 6.4, 6.5 de Condiciones Generales"
+      },
+      {
+        "description": "Accidentes bajo el influjo de alcohol, drogas, estupefacientes o estimulantes.",
+        "category": "General",
+        "legal_reference": "Artículo 6.6 de Condiciones Generales"
+      },
+      {
+        "description": "Accidentes a consecuencia directa de enfermedad previa, trastorno mental, o ausencia/falta de funcionalidad de miembros, audición o visión del asegurado.",
+        "category": "General",
+        "legal_reference": "Artículo 6.7 de Condiciones Generales"
+      },
+      {
+        "description": "Accidentes con ocasión de utilizar aeronaves en calidad distinta a la de usuario de transporte público.",
+        "category": "General",
+        "legal_reference": "Artículo 6.8 de Condiciones Generales"
+      },
+      {
+        "description": "Accidentes a consecuencia de reacciones nucleares o radiactividad.",
+        "category": "General",
+        "legal_reference": "Artículo 6.10 de Condiciones Generales"
+      },
+      {
+        "description": "Accidentes a consecuencia de actividades políticas o sociales extraordinarias (guerra, motín, revolución, tumulto).",
+        "category": "General",
+        "legal_reference": "Artículo 6.11 de Condiciones Generales"
+      },
+      {
+        "description": "Accidentes a consecuencia de fenómenos sísmicos o meteorológicos de carácter extraordinario (terremotos, erupciones volcánicas, inundaciones extraordinarias).",
+        "category": "General",
+        "legal_reference": "Artículo 6.12 de Condiciones Generales"
+      },
+      {
+        "description": "Accidentes fuera del periodo de vigencia de la póliza.",
+        "category": "General",
+        "legal_reference": "Artículo 6.13 de Condiciones Generales"
+      },
+      {
+        "description": "Consecuencias de accidentes originados antes de la fecha de entrada en vigor del contrato, aunque las consecuencias persistan durante la vigencia.",
+        "category": "General",
+        "legal_reference": "Artículo 6.14 de Condiciones Generales"
+      },
+      {
+        "description": "Accidentes sobre asegurados no residentes en España.",
+        "category": "General",
+        "legal_reference": "Artículo 6.15 de Condiciones Generales"
+      },
+      {
+        "description": "Todas las enfermedades de cualquier naturaleza (infarto, procesos vasculares, SIDA, etc.).",
+        "category": "General",
+        "legal_reference": "Artículo 7.a de Condiciones Generales"
+      },
+      {
+        "description": "Agravaciones de enfermedades por causa de un accidente, lesiones estéticas sin trastorno anatómico-funcional, lesiones no objetivables/medibles, suicidio o automutilación.",
+        "category": "General",
+        "legal_reference": "Artículo 7.b de Condiciones Generales"
+      },
+      {
+        "description": "Hernias de todo tipo, lumbalgias, dolores musculares/lumbares, lesiones no causadas por acción mecánica de agente externo, lesiones derivadas de esfuerzos.",
+        "category": "General",
+        "legal_reference": "Artículo 7.c de Condiciones Generales"
+      },
+      {
+        "description": "Agravación directa o indirecta de consecuencias de un accidente por enfermedad o estado morboso preexistente o sobrevenido.",
+        "category": "General",
+        "legal_reference": "Artículo 7.d de Condiciones Generales"
+      },
+      {
+        "description": "Personas afectadas de ceguera, sordera, miopía severa (>12 dioptrías), enajenación mental, parálisis, apoplejía, epilepsia, diabetes, alcoholismo, toxicomanía, enfermedades de médula espinal, sífilis, encefalitis letárgica, o cualquier lesión/enfermedad crónica que disminuya su capacidad.",
+        "category": "Específica (Personas no asegurables)",
+        "legal_reference": "Artículo 8.a de Condiciones Generales"
+      },
+      {
+        "description": "Personas mayores de 70 años, salvo pacto en contrario en Condiciones Particulares.",
+        "category": "Específica (Personas no asegurables)",
+        "legal_reference": "Artículo 8.b de Condiciones Generales"
+      },
+      {
+        "description": "Personas menores de 14 años o incapacitados legalmente, en cuanto al riesgo de fallecimiento.",
+        "category": "Específica (Personas no asegurables)",
+        "legal_reference": "Artículo 8.c de Condiciones Generales"
+      },
+      {
+        "description": "Para personas con miopía entre 8-12 dioptrías o sometidas a cirugía ocular, quedan fuera de cobertura coágulos/hemorragias del globo ocular, córnea, cristalino, retina y desprendimientos de retina, aunque se hayan provocado por accidente asegurado.",
+        "category": "Específica (Personas no asegurables)",
+        "legal_reference": "Artículo 8 (párrafo final) de Condiciones Generales"
+      }
+    ],
+    "limits_and_restrictions": [
+      {
+        "coverage_name": "Fallecimiento por accidente",
+        "limit_type": "maximum_amount",
+        "limit_value": "90.000€ o 50.000€ (según opción contratada)",
+        "conditions": "El capital asegurado se establece en Condiciones Particulares y depende de la opción elegida (A o B)"
+      },
+      {
+        "coverage_name": "Invalidez permanente total",
+        "limit_type": "maximum_amount",
+        "limit_value": "90.000€ o 50.000€ (según opción contratada)",
+        "conditions": "El capital asegurado se establece en Condiciones Particulares y depende de la opción elegida (A o B)"
+      },
+      {
+        "coverage_name": "Invalidez permanente parcial",
+        "limit_type": "maximum_amount",
+        "limit_value": "90.000€ o 50.000€ (según opción contratada)",
+        "conditions": "El capital asegurado se establece en Condiciones Particulares y depende de la opción elegida (A o B). La indemnización se calcula según baremo detallado en Condiciones Generales"
+      },
+      {
+        "coverage_name": "Invalidez permanente",
+        "limit_type": "waiting_period",
+        "limit_value": "365 días",
+        "conditions": "La invalidez debe ser comprobada y fijada dentro de los 365 días siguientes al accidente"
+      },
+      {
+        "coverage_name": "Fallecimiento por accidente",
+        "limit_type": "deduction",
+        "limit_value": "Indemnización por invalidez permanente pagada previamente",
+        "conditions": "De la prestación por fallecimiento se deduce cualquier prestación por invalidez permanente pagada por la Compañía con motivo del mismo accidente y póliza"
+      },
+      {
+        "coverage_name": "Invalidez permanente parcial",
+        "limit_type": "proportional_reduction",
+        "limit_value": "Pérdida anatómica o funcional previa",
+        "conditions": "Si el asegurado ya presentaba pérdida anatómica o funcional previa, la indemnización se reduce proporcionalmente"
+      },
+      {
+        "coverage_name": "Invalidez permanente parcial",
+        "limit_type": "maximum_indemnity",
+        "limit_value": "Pérdida total del mismo miembro",
+        "conditions": "En ningún caso la indemnización por pérdidas parciales de un miembro puede ser superior a la que correspondería por la pérdida total, anatómica o funcional, del mismo"
+      }
+    ],
+    "obligations": {
+      "general_obligations": [
+        "Pagar la prima en las fechas de vencimiento establecidas",
+        "Comunicar a la Compañía cualquier alteración de factores o circunstancias que agraven el riesgo (excepto estado de salud del asegurado)",
+        "Subsanar cualquier divergencia entre el contenido del contrato y la solicitud de seguro en el plazo de un mes desde la entrega de la póliza",
+        "No realizar declaraciones falsas o incompletas (de buena fe: derecho a rescisión o ajuste; de mala fe: liberación de pago por la Compañía)",
+        "Comunicar por escrito cualquier cambio de domicilio de pago a la Compañía",
+        "No realizar pagos en efectivo"
+      ],
+      "claim_notification_deadline_days": 7,
+      "claim_obligations": [
+        "Comunicar el siniestro a la Compañía dentro de los 7 días siguientes a su conocimiento",
+        "Proporcionar toda la información necesaria sobre las consecuencias y circunstancias del siniestro",
+        "Emplear todos los medios para evitar, interrumpir o aminorar las consecuencias del siniestro",
+        "Aportar certificados médicos detallando circunstancias y causas del accidente, así como documentos relativos a la evolución y estabilización de las secuelas",
+        "Aportar carta de pago o exención del Impuesto sobre Sucesiones en caso de fallecimiento",
+        "Permitir a la Compañía realizar las investigaciones y peritaciones necesarias"
+      ]
+    },
+    "contract_terms": {
+      "duration": "Anual con renovación automática",
+      "renewal_type": "automatic",
+      "cancellation_notice_days_policyholder": 30,
+      "cancellation_notice_days_insurer": 60,
+      "termination_causes": [
+        "Decisión por escrito del tomador con 1 mes de antelación a la fecha de renovación",
+        "Decisión por escrito de la Compañía con 2 meses de antelación a la fecha de renovación",
+        "En el aniversario más próximo al 70 cumpleaños del asegurado",
+        "Por impago de la prima",
+        "Por resolución judicial de concurso o liquidación de la Compañía (en su caso)"
+      ],
+      "payment_method": "Domiciliación bancaria",
+      "payment_frequency": [
+        "mensual",
+        "bimensual",
+        "trimestral",
+        "semestral",
+        "anual"
+      ]
+    },
+    "pricing": {
+      "base_premium": "134,59€/año (Opción A) o 74,77€/año (Opción B) para profesiones habituales. Para profesiones de alto riesgo (ej. torero, manipulador de explosivos) puede variar.",
+      "copay_info": null,
+      "pricing_factors": [
+        "Riesgo asociado a la profesión declarada",
+        "Capital asegurado seleccionado",
+        "Edad del asegurado",
+        "Coberturas adicionales (si aplica)"
+      ],
+      "discounts": [
+        "No se mencionan descuentos específicos en los documentos analizados"
+      ]
+    },
+    "geographic_coverage": {
+      "primary_territory": "Mundial",
+      "worldwide_coverage": [
+        "Fallecimiento por accidente",
+        "Invalidez permanente total",
+        "Invalidez permanente parcial"
+      ],
+      "special_conditions_abroad": null
+    },
+    "source_documents": [
+      {
+        "filename": "liderplus_accidentes_cg.md",
+        "document_type": "general_conditions",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "liderplus_accidentes_folleto.md",
+        "document_type": "brochure",
+        "extraction_confidence": 0.9
+      },
+      {
+        "filename": "liderplus_accidentes_ipid.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      }
+    ]
+  }
+}

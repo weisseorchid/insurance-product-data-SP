@@ -1,291 +1,367 @@
 [
-    {
-        "fetched_at": "2026-01-27T00:00:00Z",
-        "version": "1.0",
+  {
+    "fetched_at": "2026-12-24T10:00:11.833060+00:00",
+    "version": "1.0",
+    "company_key": "C0737",
+    "status": "Active",
+    "products": [
+      {
+        "product_id": "urn:C0737-01",
         "company_key": "C0737",
-        "status": "Active",
-        "products": [
-            {
-                "product_name": "seguro_vida_familia",
-                "product_id": "urn:C0737-00",
-                "source_url": "https://www.nnespana.es/seguros/seguro-vida-familia",
-                "branches": [
-                    "00"
-                ],
-                "company_key": "C0737",
-                "fetched_at": "2026-01-27T00:00:00Z",
-                "document_references": [
-                    {
-                        "filename": "CL-contigo-familia.pdf",
-                        "pdf_sha256": "f1292da223a824b1dc1d913ccb94122e636d8a61ae2efa26ec45d452594a74a3",
-                        "markdown_sha256": "0ba4e1f5312e16d97532b1d93e59f0d360be7099d3ff609c21bda4f8e4afdb11",
-                        "doc_type": "other"
-                    },
-                    {
-                        "filename": "NN-Contigo-Familia-CG.pdf",
-                        "pdf_sha256": "6bff21c004f0f3f58ed463a9caf162e00c21aa6adf5e1a59be91e120e67a04ef",
-                        "markdown_sha256": "edc0a77b5c56a3ad8b890f64301a4c53b597c150bcafb50855592ae245168dce",
-                        "doc_type": "other"
-                    },
-                    {
-                        "filename": "NN-Contigo-Familia-Folleto.pdf",
-                        "pdf_sha256": "87c93d18afcab6c9721de4676250e12537e4efe29815df27ed574c487a25ea7d",
-                        "markdown_sha256": "76b56339debd51f13c9bfbc36b2036a51f5bd9a379b8903511c2b3590fde606b",
-                        "doc_type": "folleto"
-                    }
-                ],
-                "analysis_path": "analysis/seguro_vida_familia.json"
-            },
-            {
-                "product_name": "seguro_hogar",
-                "product_id": "urn:C0737-01",
-                "source_url": "https://www.nnespana.es/seguro-hogar",
-                "branches": [
-                    "09"
-                ],
-                "company_key": "C0737",
-                "fetched_at": "2026-01-27T00:00:00Z",
-                "document_references": [
-                    {
-                        "filename": "NN_CG_Mihogar_seguro.pdf",
-                        "pdf_sha256": "2472561d7b280c14b9c343ed8edeb1bf77930d74a71c2d921ef277b10e37426e",
-                        "markdown_sha256": "58c44471b3c21b8d72d2c0fe24ea6fa2c82e0e5f6ededfdc1664c0f14bb224c7",
-                        "doc_type": "condiciones_generales"
-                    },
-                    {
-                        "filename": "NN_Folleto_Mihogar_Seguro.pdf",
-                        "pdf_sha256": "a1e9904a2ba4459662d4269b52343a60d2d3e9fc0c4f86f45c017b2b2ac76c44",
-                        "markdown_sha256": "ca94e3d4de14237623d9fbe11a137af91c489e8942b04dff72a7b91f8896f0d8",
-                        "doc_type": "folleto"
-                    },
-                    {
-                        "filename": "PID_MIHOGAR_SEGURO.pdf",
-                        "pdf_sha256": "6e73ba60fb789072d70d6d178dbed79c038bb687679dfc0829e9f7e881ef583a",
-                        "markdown_sha256": "e89aaab72f9411684a6d0dec85cb982a3daf2cdc935a3d2f91547b4f26bdf8c6",
-                        "doc_type": "ipid"
-                    }
-                ],
-                "analysis_path": "analysis/seguro_hogar.json"
-            },
-            {
-                "product_name": "contigo_autonomo",
-                "product_id": "urn:C0737-02",
-                "source_url": "https://www.nnespana.es/seguros/seguro-baja-laboral-autonomos",
-                "branches": [
-                    "01"
-                ],
-                "company_key": "C0737",
-                "fetched_at": "2026-01-27T00:00:00Z",
-                "document_references": [
-                    {
-                        "filename": "CG-contigo-autonomo.pdf",
-                        "pdf_sha256": "5fa8cfb02e7682c32c9568e08cb7902eddc1f88419d2e126535db8add75cb738",
-                        "markdown_sha256": "63e548182a32a2c43a9b7a689d6f2f186fbd00be946b823870feb9d7c554e981",
-                        "doc_type": "other"
-                    },
-                    {
-                        "filename": "CL-contigo-autonomo.pdf",
-                        "pdf_sha256": "7ea0d4501c00d477cfb1f7fae99755405321a0ac464212f7ca180bc2cf00e35a",
-                        "markdown_sha256": "5adb11a2550483775d1473bfcd83e2f3a75f3b4b40a951773b00c77f8d9ee0a7",
-                        "doc_type": "other"
-                    },
-                    {
-                        "filename": "condiciones-uso-servicios-onlygal.pdf",
-                        "pdf_sha256": "25693e564a28ea17652de0e0661f57ad27a18c9b52d3ca7727ac0eb5d5c92541",
-                        "markdown_sha256": "b6e53f35cfab169d6c464d9ce831d324ac0ed922b00ff15f292e334cf80bdf58",
-                        "doc_type": "condiciones_particulares"
-                    },
-                    {
-                        "filename": "folleto-contigo-autonomo.pdf",
-                        "pdf_sha256": "60b0fe033ff8fd3a58ec6ea9a0f1bcde5d1f75c8d9a1681ee530f7ab6f9bc858",
-                        "markdown_sha256": "48c55dbb6980da706c8f9f6a6e41cc9436004f85f02f5ea09469fcf8d7e362c3",
-                        "doc_type": "folleto"
-                    }
-                ],
-                "analysis_path": "analysis/contigo_autonomo.json"
-            },
-            {
-                "product_name": "contigo_pyme",
-                "product_id": "urn:C0737-03",
-                "source_url": "https://www.nnespana.es/eb/contigo-pyme",
-                "branches": [
-                    "00",
-                    "01",
-                    "02"
-                ],
-                "company_key": "C0737",
-                "fetched_at": "2026-01-27T00:00:00Z",
-                "document_references": [
-                    {
-                        "filename": "Folleto_Contigo_Pyme.pdf",
-                        "pdf_sha256": "b7c42836b288ab32ed92c69be94ae9079c7c91ccba75d7136aeda5e7b2765135",
-                        "markdown_sha256": "39929c05aa54b9f1de10263523960e47228162b0f8078a502954bbfb69ccc7d3",
-                        "doc_type": "folleto"
-                    },
-                    {
-                        "filename": "NN_Contigo-Pymes_CG_Accidentes-Amp.pdf",
-                        "pdf_sha256": "e3cd1e7905cf39fef6be0690070e89730c5443725bd555710ceb89a265b0c367",
-                        "markdown_sha256": "58b33bdbbadc04b7f03bf1513e330984f9117324539c51048706d4d2fec7e57c",
-                        "doc_type": "condiciones_generales"
-                    },
-                    {
-                        "filename": "NN_Contigo-Pymes_CG_Accidentes.pdf",
-                        "pdf_sha256": "1c0fa885d6d2b3930f4a4e62fe55f95dd57e8b98c82cf5d2da382a210757e544",
-                        "markdown_sha256": "6083c46ded9c9222613e24fa53181a67ee332dab8dfdb15e1915781d3a7bf055",
-                        "doc_type": "condiciones_generales"
-                    },
-                    {
-                        "filename": "NN_Contigo-Pymes_CG_Vida-Amp.pdf",
-                        "pdf_sha256": "37522c53490e02112030787cb65295bd7d401e36e93b81a46350a1325efedfbe",
-                        "markdown_sha256": "8439280ae906dacb856a4564aaa8b609ed63a47893ed6b9a71e7bc78e9746790",
-                        "doc_type": "condiciones_generales"
-                    },
-                    {
-                        "filename": "NN_Contigo-Pymes_CG_Vida.pdf",
-                        "pdf_sha256": "4f525a951f1a344e03de65b8f5e80ca32d5a169300cc1579344e974dbcfb8c7a",
-                        "markdown_sha256": "310106ba49b631301c641dd0cd0b28cfaa186519071b68e57b1282ee19efa74a",
-                        "doc_type": "condiciones_generales"
-                    },
-                    {
-                        "filename": "PID_CONTIGO_PYME_CONVENIO.pdf",
-                        "pdf_sha256": "78fb13cc7296bdb8513170a6808d3c96621b36c743bc51aa272ea29d6d4b9c76",
-                        "markdown_sha256": "6a000d67cd0198b53be68c6153ddd82384ac4b75c6db204d830c2c1f10a8038c",
-                        "doc_type": "ipid"
-                    },
-                    {
-                        "filename": "PID_CONTIGO_PYME_OPCIONAL.pdf",
-                        "pdf_sha256": "2ae2bf5894b806bd725cfe2a0cd6d1881283a229d1d6d0f3618c9f37ca889234",
-                        "markdown_sha256": "54ede4bd64041dd08a55aa847b15b4148ef35c959b06591c8443f5970a4d2270",
-                        "doc_type": "ipid"
-                    }
-                ],
-                "analysis_path": "analysis/contigo_pyme.json"
-            },
-            {
-                "product_name": "salud_completo_autonomos",
-                "product_id": "urn:C0737-04",
-                "source_url": "https://www.nnespana.es/seguros/seguro-vida-familia",
-                "branches": [
-                    "00"
-                ],
-                "company_key": "C0737",
-                "fetched_at": "2026-01-27T00:00:00Z",
-                "document_references": [
-                    {
-                        "filename": "ccggsalud-completo-co-aut.pdf",
-                        "pdf_sha256": "9bd65551e9181763b3ce3ef5e20278ce39c78f86d11bf2db976016b02021f979",
-                        "markdown_sha256": "280beaa81c3e1457f98c8681bf02098548ad53dd685df5df9deda8302711aa22",
-                        "doc_type": "condiciones_generales"
-                    },
-                    {
-                        "filename": "ccllsalud-completo-co-aut.pdf",
-                        "pdf_sha256": "316d1443b9eeffc6a1f8a4f541f66c501039540a0382b7854552799b18cd1b9a",
-                        "markdown_sha256": "ef1fec893a86890d1e322d1449d83fab14c5d9199aa0c7e3305c2f366388cecc",
-                        "doc_type": "condiciones_particulares"
-                    },
-                    {
-                        "filename": "folleto-salud-completo-co-aut.pdf",
-                        "pdf_sha256": "01befc7173d1d2890c010d7a2f1ed42a614a5b0fa04341f4b4311c5b82eba63e",
-                        "markdown_sha256": "2cbdf40aef61b3ef95cbe54f1f4f7ea1d5fc5e7ced7f8ce2603f2a2e9e421141",
-                        "doc_type": "folleto"
-                    },
-                    {
-                        "filename": "guia-salud-co-aut.pdf",
-                        "pdf_sha256": "1223668b48f604f200811010716838f031d597837f0a143b3cf8abcc8e0e2c1f",
-                        "markdown_sha256": "e8ea4371dbf783ea388d78de8f365b6cc2036f3675896974b3f168f08c7df8b5",
-                        "doc_type": "nota_informativa"
-                    },
-                    {
-                        "filename": "ipidsalud-completo-co-aut.pdf",
-                        "pdf_sha256": "c320a57adac67178b0b0073b98c76ebe6e64618373841752dcbcbc989f713543",
-                        "markdown_sha256": "c7152ca372b741262fd22665575e6c4b330db551052cd2206296eade142b4555",
-                        "doc_type": "ipid"
-                    }
-                ],
-                "analysis_path": "analysis/salud_completo_autonomos.json"
-            },
-            {
-                "product_name": "seguro_auto",
-                "product_id": "urn:C0737-05",
-                "source_url": "https://www.nnespana.es/seguros/seguro-automovil",
-                "branches": [
-                    "03"
-                ],
-                "company_key": "C0737",
-                "fetched_at": "2026-01-27T00:00:00Z",
-                "document_references": [
-                    {
-                        "filename": "NN_Seguro-Auto_Folleto.pdf",
-                        "pdf_sha256": "e15f407054d27c26f96628e9b2241974ffb562f16ed57129e48a2e926363e3b7",
-                        "markdown_sha256": "917eb33467db14f3d52a1ba10486357fef31e4e51f71145f1847b1a1ff8b55d8",
-                        "doc_type": "folleto"
-                    }
-                ],
-                "analysis_path": "analysis/seguro_auto.json"
-            },
-            {
-                "product_name": "seguro_para_negocios",
-                "product_id": "urn:C0737-06",
-                "source_url": "https://www.nnespana.es/seguros/seguro-para-negocios",
-                "branches": [
-                    "04"
-                ],
-                "company_key": "C0737",
-                "fetched_at": "2026-01-27T00:00:00Z",
-                "document_references": [
-                    {
-                        "filename": "NN_Seguros Caser_folleto_A5_web.pdf",
-                        "pdf_sha256": "2e35b19e9f6ed12ce59e90ae688a33dc224d74bf0abdd877c1ed7320a4ffffb1",
-                        "markdown_sha256": "6fd6b9a404de6873cc2a14f3e241235af0ddb96c2d92bd58009bdd6af8db4f82",
-                        "doc_type": "folleto"
-                    }
-                ],
-                "analysis_path": "analysis/seguro_para_negocios.json"
-            },
-            {
-                "product_name": "seguro_salud_completo",
-                "product_id": "urn:C0737-07",
-                "source_url": "https://www.nnespana.es/seguros/seguro-salud-completo",
-                "branches": [
-                    "05",
-                    "06"
-                ],
-                "company_key": "C0737",
-                "fetched_at": "2026-01-27T00:00:00Z",
-                "document_references": [
-                    {
-                        "filename": "ccgg-salud-completo1023sinnopoliza.pdf",
-                        "pdf_sha256": "288f4ba59c621651741b11bcc881ce0934da96000896832f4b1ec7e340f17f1b",
-                        "markdown_sha256": "e562290f0273c3f58e0ab216d943f37e7a31a673a1adada1ec5a1849a35910ac",
-                        "doc_type": "condiciones_generales"
-                    },
-                    {
-                        "filename": "ccll-salud-completo1023sinnopoliza.pdf",
-                        "pdf_sha256": "6da4d96cde35529c026bc2b52b57162f2b41e2d359c7baab7384f981b31270bd",
-                        "markdown_sha256": "8cbf125226810cf6b37bb31da9a864c0cf878423ee653ace74964809d8bb393a",
-                        "doc_type": "condiciones_particulares"
-                    },
-                    {
-                        "filename": "folleto-salud-completo01.pdf",
-                        "pdf_sha256": "c6e5ddf80309bc92dbc2175774c9e30282ea331045148aa4d09e6a94b55a2a9c",
-                        "markdown_sha256": "c93a9123f580191ebcd9f01e1546e0cb103304ec848b4e9eb1352a9e31f66903",
-                        "doc_type": "folleto"
-                    },
-                    {
-                        "filename": "guia-de-uso-salud-completo-0124.pdf",
-                        "pdf_sha256": "5473209e9934637dd922ab2cde37e737fd0b284fe5b47a1ad50137fe44b083cb",
-                        "markdown_sha256": "28d5707b4868e4ff0402dd9ed0c926cc2b3439e0f206735fd1e8faf4fa11fe3f",
-                        "doc_type": "nota_informativa"
-                    },
-                    {
-                        "filename": "ipid-salud-Completo_1023.pdf",
-                        "pdf_sha256": "e1537fab6cb47ce73292ad1efd3f442318a13c0f07c82b943a5984eef5bffe94",
-                        "markdown_sha256": "2ba98480488ef3c69cfc82709a6f5b8f99acd7807c6576363190109d375a49fe",
-                        "doc_type": "ipid"
-                    }
-                ],
-                "analysis_path": "analysis/seguro_salud_completo.json"
-            }
-        ]
-    }
+        "product_name": "mi_hogar_seguro",
+        "branches": [
+          "08",
+          "09"
+        ],
+        "document_references": [
+          {
+            "filename": "mi_hogar_seguro_cg.pdf",
+            "pdf_sha256": "548e2e4a7eee7ea6b81672fd0542b75cb9c50b24feec041425eb77519e6f648b",
+            "doc_type": "condiciones_generales",
+            "markdown_sha256": "c1c862cbce9d502ed8c89322c4d69633200ab34ebbcb72403a4ec4285567c00f"
+          },
+          {
+            "filename": "mi_hogar_seguro_folleto.pdf",
+            "pdf_sha256": "a1e9904a2ba4459662d4269b52343a60d2d3e9fc0c4f86f45c017b2b2ac76c44",
+            "doc_type": "folleto",
+            "markdown_sha256": "ca94e3d4de14237623d9fbe11a137af91c489e8942b04dff72a7b91f8896f0d8"
+          },
+          {
+            "filename": "mi_hogar_seguro_ipid.pdf",
+            "pdf_sha256": "6e73ba60fb789072d70d6d178dbed79c038bb687679dfc0829e9f7e881ef583a",
+            "doc_type": "ipid",
+            "markdown_sha256": "e89aaab72f9411684a6d0dec85cb982a3daf2cdc935a3d2f91547b4f26bdf8c6"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:59:01.927831+00:00",
+        "source_url": "https://www.nnespana.es/seguro-hogar/mi-hogar-seguro",
+        "analysis_path": "analysis/mi_hogar_seguro.json"
+      },
+      {
+        "product_name": "contigo_pyme",
+        "product_id": "urn:C0737-03",
+        "source_url": "https://www.nnespana.es/eb/contigo-pyme",
+        "branches": [
+          "00",
+          "01",
+          "02"
+        ],
+        "company_key": "C0737",
+        "fetched_at": "2026-01-27T00:00:00Z",
+        "document_references": [
+          {
+            "filename": "Folleto_Contigo_Pyme.pdf",
+            "pdf_sha256": "b7c42836b288ab32ed92c69be94ae9079c7c91ccba75d7136aeda5e7b2765135",
+            "markdown_sha256": "39929c05aa54b9f1de10263523960e47228162b0f8078a502954bbfb69ccc7d3",
+            "doc_type": "folleto"
+          },
+          {
+            "filename": "NN_Contigo-Pymes_CG_Accidentes-Amp.pdf",
+            "pdf_sha256": "e3cd1e7905cf39fef6be0690070e89730c5443725bd555710ceb89a265b0c367",
+            "markdown_sha256": "58b33bdbbadc04b7f03bf1513e330984f9117324539c51048706d4d2fec7e57c",
+            "doc_type": "condiciones_generales"
+          },
+          {
+            "filename": "NN_Contigo-Pymes_CG_Accidentes.pdf",
+            "pdf_sha256": "1c0fa885d6d2b3930f4a4e62fe55f95dd57e8b98c82cf5d2da382a210757e544",
+            "markdown_sha256": "6083c46ded9c9222613e24fa53181a67ee332dab8dfdb15e1915781d3a7bf055",
+            "doc_type": "condiciones_generales"
+          },
+          {
+            "filename": "NN_Contigo-Pymes_CG_Vida-Amp.pdf",
+            "pdf_sha256": "37522c53490e02112030787cb65295bd7d401e36e93b81a46350a1325efedfbe",
+            "markdown_sha256": "8439280ae906dacb856a4564aaa8b609ed63a47893ed6b9a71e7bc78e9746790",
+            "doc_type": "condiciones_generales"
+          },
+          {
+            "filename": "NN_Contigo-Pymes_CG_Vida.pdf",
+            "pdf_sha256": "4f525a951f1a344e03de65b8f5e80ca32d5a169300cc1579344e974dbcfb8c7a",
+            "markdown_sha256": "310106ba49b631301c641dd0cd0b28cfaa186519071b68e57b1282ee19efa74a",
+            "doc_type": "condiciones_generales"
+          },
+          {
+            "filename": "PID_CONTIGO_PYME_CONVENIO.pdf",
+            "pdf_sha256": "78fb13cc7296bdb8513170a6808d3c96621b36c743bc51aa272ea29d6d4b9c76",
+            "markdown_sha256": "6a000d67cd0198b53be68c6153ddd82384ac4b75c6db204d830c2c1f10a8038c",
+            "doc_type": "ipid"
+          },
+          {
+            "filename": "PID_CONTIGO_PYME_OPCIONAL.pdf",
+            "pdf_sha256": "2ae2bf5894b806bd725cfe2a0cd6d1881283a229d1d6d0f3618c9f37ca889234",
+            "markdown_sha256": "54ede4bd64041dd08a55aa847b15b4148ef35c959b06591c8443f5970a4d2270",
+            "doc_type": "ipid"
+          }
+        ],
+        "analysis_path": "analysis/contigo_pyme.json"
+      },
+      {
+        "product_id": "urn:C0737-04",
+        "company_key": "C0737",
+        "product_name": "salud_completo_autonomos",
+        "branches": [
+          "02"
+        ],
+        "document_references": [
+          {
+            "filename": "salud_completo_autonomos_cg.pdf",
+            "pdf_sha256": "9bd65551e9181763b3ce3ef5e20278ce39c78f86d11bf2db976016b02021f979",
+            "doc_type": "condiciones_generales",
+            "markdown_sha256": "280beaa81c3e1457f98c8681bf02098548ad53dd685df5df9deda8302711aa22"
+          },
+          {
+            "filename": "salud_completo_autonomos_cl.pdf",
+            "pdf_sha256": "316d1443b9eeffc6a1f8a4f541f66c501039540a0382b7854552799b18cd1b9a",
+            "doc_type": "condiciones_especiales",
+            "markdown_sha256": "ef1fec893a86890d1e322d1449d83fab14c5d9199aa0c7e3305c2f366388cecc"
+          },
+          {
+            "filename": "salud_completo_autonomos_folleto.pdf",
+            "pdf_sha256": "01befc7173d1d2890c010d7a2f1ed42a614a5b0fa04341f4b4311c5b82eba63e",
+            "doc_type": "folleto",
+            "markdown_sha256": "2cbdf40aef61b3ef95cbe54f1f4f7ea1d5fc5e7ced7f8ce2603f2a2e9e421141"
+          },
+          {
+            "filename": "salud_completo_autonomos_guia.pdf",
+            "pdf_sha256": "383d40ed66d5a5a851d79fde00e67334e03d09b5a37bd866353bc1f59623b1b3",
+            "doc_type": "other",
+            "markdown_sha256": "50188174449b3a4401c3047cdf0b31117f4102c0ce4383e6b2f81e1ba5d8b9b7"
+          },
+          {
+            "filename": "salud_completo_autonomos_ipid.pdf",
+            "pdf_sha256": "c320a57adac67178b0b0073b98c76ebe6e64618373841752dcbcbc989f713543",
+            "doc_type": "ipid",
+            "markdown_sha256": "c7152ca372b741262fd22665575e6c4b330db551052cd2206296eade142b4555"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:59:24.348009+00:00",
+        "source_url": "https://www.nnespana.es/seguros/salud-completo-autonomos-con-copago",
+        "analysis_path": "analysis/salud_completo_autonomos.json"
+      },
+      {
+        "product_name": "seguro_auto",
+        "product_id": "urn:C0737-05",
+        "source_url": "https://www.nnespana.es/seguros/seguro-automovil",
+        "branches": [
+          "03"
+        ],
+        "company_key": "C0737",
+        "fetched_at": "2026-01-27T00:00:00Z",
+        "document_references": [
+          {
+            "filename": "NN_Seguro-Auto_Folleto.pdf",
+            "pdf_sha256": "e15f407054d27c26f96628e9b2241974ffb562f16ed57129e48a2e926363e3b7",
+            "markdown_sha256": "917eb33467db14f3d52a1ba10486357fef31e4e51f71145f1847b1a1ff8b55d8",
+            "doc_type": "folleto"
+          }
+        ],
+        "analysis_path": "analysis/seguro_auto.json"
+      },
+      {
+        "product_name": "seguro_para_negocios",
+        "product_id": "urn:C0737-06",
+        "source_url": "https://www.nnespana.es/seguros/seguro-para-negocios",
+        "branches": [
+          "04"
+        ],
+        "company_key": "C0737",
+        "fetched_at": "2026-01-27T00:00:00Z",
+        "document_references": [
+          {
+            "filename": "NN_Seguros Caser_folleto_A5_web.pdf",
+            "pdf_sha256": "2e35b19e9f6ed12ce59e90ae688a33dc224d74bf0abdd877c1ed7320a4ffffb1",
+            "markdown_sha256": "6fd6b9a404de6873cc2a14f3e241235af0ddb96c2d92bd58009bdd6af8db4f82",
+            "doc_type": "folleto"
+          }
+        ],
+        "analysis_path": "analysis/seguro_para_negocios.json"
+      },
+      {
+        "product_id": "urn:C0737-07",
+        "company_key": "C0737",
+        "product_name": "salud_completo",
+        "branches": [
+          "02"
+        ],
+        "document_references": [
+          {
+            "filename": "salud_completo_cl.pdf",
+            "pdf_sha256": "6da4d96cde35529c026bc2b52b57162f2b41e2d359c7baab7384f981b31270bd",
+            "doc_type": "condiciones_especiales",
+            "markdown_sha256": "8cbf125226810cf6b37bb31da9a864c0cf878423ee653ace74964809d8bb393a"
+          },
+          {
+            "filename": "salud_completo_folleto.pdf",
+            "pdf_sha256": "c6e5ddf80309bc92dbc2175774c9e30282ea331045148aa4d09e6a94b55a2a9c",
+            "doc_type": "folleto",
+            "markdown_sha256": "c93a9123f580191ebcd9f01e1546e0cb103304ec848b4e9eb1352a9e31f66903"
+          },
+          {
+            "filename": "salud_completo_guia.pdf",
+            "pdf_sha256": "94c08953d2ab2ab399f5cd435a3f7baa3f8941948ffecb56c0927a34142c336c",
+            "doc_type": "other",
+            "markdown_sha256": "65cb555f48af529195ea8504e343738d390380de6806350026da60b43c863bb4"
+          },
+          {
+            "filename": "salud_completo_ipid.pdf",
+            "pdf_sha256": "e1537fab6cb47ce73292ad1efd3f442318a13c0f07c82b943a5984eef5bffe94",
+            "doc_type": "ipid",
+            "markdown_sha256": "2ba98480488ef3c69cfc82709a6f5b8f99acd7807c6576363190109d375a49fe"
+          }
+        ],
+        "fetched_at": "2026-12-24T10:00:11.833060+00:00",
+        "source_url": "https://www.nnespana.es/seguros/salud-completo",
+        "analysis_path": "analysis/salud_completo.json"
+      },
+      {
+        "product_id": "urn:C0737-08",
+        "company_key": "C0737",
+        "product_name": "hogar_esencial",
+        "branches": [
+          "08",
+          "09"
+        ],
+        "document_references": [
+          {
+            "filename": "hogar_esencial_cg.pdf",
+            "pdf_sha256": "f3012f2184c8ccff0ee088063b0753b13ed380abfe19a081162c2d6aa5b71724",
+            "doc_type": "condiciones_generales",
+            "markdown_sha256": "7464856dc2362258295e127a9d4be3ffa5a7909b0794b3c8986b1d90873a0c47"
+          },
+          {
+            "filename": "hogar_esencial_cl.pdf",
+            "pdf_sha256": "16c1fdc99a165a875367d7f1f951282e8ad37453b149480c0ce492623fb7d5e4",
+            "doc_type": "condiciones_especiales",
+            "markdown_sha256": "9933f2ee4b8338036977e0330e46e64e6d9c0b242595ae94f56621885694ec94"
+          },
+          {
+            "filename": "hogar_esencial_folleto.pdf",
+            "pdf_sha256": "e846107fd834b81e903d102a91b6c663d4211b2c4785ea37823491c545ea8336",
+            "doc_type": "folleto",
+            "markdown_sha256": "01c6de4e6c36cf1f367e78bd72eedd7edd5487235c34438c971279e5e06ac624"
+          },
+          {
+            "filename": "hogar_esencial_ipid.pdf",
+            "pdf_sha256": "6341ad06aafa9579ee296ef1e6fdfc3647a2d07327b0a577dbcbf4289b2e938c",
+            "doc_type": "ipid",
+            "markdown_sha256": "a7cadc9b36e62c7f075e2638f5d2632ff7df31b381acaba15b92d5bfa9c1cbd1"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:58:35.215886+00:00",
+        "source_url": "https://www.nnespana.es/seguro-hogar",
+        "analysis_path": "analysis/hogar_esencial.json"
+      },
+      {
+        "product_id": "urn:C0737-09",
+        "company_key": "C0737",
+        "product_name": "salud_completo_con_copago",
+        "branches": [
+          "02"
+        ],
+        "document_references": [
+          {
+            "filename": "salud_completo_copago_cg.pdf",
+            "pdf_sha256": "79e8196ad113eeeb11bc086bc5e131b1256b5fd69d40f92edbc0d2931a47b64b",
+            "doc_type": "condiciones_generales",
+            "markdown_sha256": "07b4406c1d54c31fb282d9d889714cc1634628bf72a901e3c785a7d0feea4472"
+          },
+          {
+            "filename": "salud_completo_copago_cl.pdf",
+            "pdf_sha256": "1ef0c684c776450eb6a96e0a801ecce29583f7452cb11604db6c23b9898a718b",
+            "doc_type": "condiciones_especiales",
+            "markdown_sha256": "1000c8f3b0bd7c6d7827d01613bc7542a68d9bde6b701bc158b089e19e2ac20c"
+          },
+          {
+            "filename": "salud_completo_copago_folleto.pdf",
+            "pdf_sha256": "f2ee307cd6cd6ae39aaeefc70ac52b2d4e0bbc63672795e2c1ddcefa9c2ade37",
+            "doc_type": "folleto",
+            "markdown_sha256": "0ba7228ab74e8e7e56468933a097e3a5737808b4d4bf5c4cf49bbdf8119aafd3"
+          },
+          {
+            "filename": "salud_completo_copago_guia.pdf",
+            "pdf_sha256": "ad4ab38ae34d02a8544dd5b2ea0f5b3a8fa6e82a9c16ee43fa8151f8126826b6",
+            "doc_type": "other",
+            "markdown_sha256": "1d8490a0c7bf862ed73f73dd98c2e76c46c0d41c6b7771873acbc3de3aba096e"
+          },
+          {
+            "filename": "salud_completo_copago_ipid.pdf",
+            "pdf_sha256": "20ca6ef45a7e2fb5b59cca2ffa9a8c4002b36ce36eb063982991a1d4858cf434",
+            "doc_type": "ipid",
+            "markdown_sha256": "c5bed543869b490abf0783c77e8f4615da5e34fc296f97b8fdaf8711e07dab0c"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:59:58.323630+00:00",
+        "source_url": "https://www.nnespana.es/seguros/salud-completo-con-copago",
+        "analysis_path": "analysis/salud_completo_con_copago.json"
+      },
+      {
+        "product_id": "urn:C0737-10",
+        "company_key": "C0737",
+        "product_name": "liderplus_accidentes",
+        "branches": [
+          "01"
+        ],
+        "document_references": [
+          {
+            "filename": "liderplus_accidentes_cg.pdf",
+            "pdf_sha256": "1d603437e382bd42147981078c6c88993d4b2f069ce30ef85ba2bc28778a3a01",
+            "doc_type": "condiciones_generales",
+            "markdown_sha256": "a9077cdfa7c30d92fa94f977209f4c741886513b318531480b1b75f31f8952e0"
+          },
+          {
+            "filename": "liderplus_accidentes_folleto.pdf",
+            "pdf_sha256": "9a19340eab6d7f10f07bb08a8c8a3e6ec256411c933dd9c9737ae2c4126b4aef",
+            "doc_type": "folleto",
+            "markdown_sha256": "458ac50b8dcdaa0e10eb2f9d726e77266d71db5c71c387acc4bc0575f0c12d9c"
+          },
+          {
+            "filename": "liderplus_accidentes_ipid.pdf",
+            "pdf_sha256": "39a0eee378bf8ca27ab9888d319d17c4683a4a641e0e67e818de5936794d1b94",
+            "doc_type": "ipid",
+            "markdown_sha256": "464cebdb9989fe753f694fa6e018f9233fe460c2f6cff126481188ee82c5be02"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:58:48.265123+00:00",
+        "source_url": "https://www.nnespana.es/seguros/seguro-accidentes",
+        "analysis_path": "analysis/liderplus_accidentes.json"
+      },
+      {
+        "product_id": "urn:C0737-11",
+        "company_key": "C0737",
+        "product_name": "contigo_senior",
+        "branches": [
+          "01",
+          "02"
+        ],
+        "document_references": [
+          {
+            "filename": "contigo_senior_cg.pdf",
+            "pdf_sha256": "0ef24a034b0b92d31badf705dc838877f54da3618f4f83a191fcf79804ecc249",
+            "doc_type": "condiciones_generales",
+            "markdown_sha256": "fec3255d06a49734defbd1af4b558d30284cd15e6b017b2f332114141bf875f3"
+          },
+          {
+            "filename": "contigo_senior_folleto.pdf",
+            "pdf_sha256": "4ef0d4c49b709b01a099939da2dee853cf2bfea613e95963b3215e43ed1b943a",
+            "doc_type": "folleto",
+            "markdown_sha256": "e93b6adfcbd462c25970f4a572a341ae5c75d717c8bdfbe64ced1b8b3152d401"
+          },
+          {
+            "filename": "contigo_senior_guia.pdf",
+            "pdf_sha256": "75fbe01bfa11331885310fc748b669f1ea7f5f59e0ea9ae0a8169efb90bb6206",
+            "doc_type": "other",
+            "markdown_sha256": "7ceeb3a1c88a1c6699f1bb5dedb737aec7dd3856caa6207d803916f278d237e7"
+          },
+          {
+            "filename": "contigo_senior_guia_app.pdf",
+            "pdf_sha256": "d38ce722e84f842adf7e488c70114db48abd9ac8f19ee30a356aa4f1ecf1ebef",
+            "doc_type": "other",
+            "markdown_sha256": "bcbe7a10eab800d4d9a9e4404c3b6314d7e90d1be0445e55087e0ceaadb5618d"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:58:18.423357+00:00",
+        "source_url": "https://www.nnespana.es/seguros/seguro-accidentes-salud",
+        "analysis_path": "analysis/contigo_senior.json"
+      }
+    ]
+  }
 ]

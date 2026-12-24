@@ -1,0 +1,491 @@
+{
+  "product_id": "urn:C0737-11",
+  "company_key": "C0737",
+  "product_name": "contigo_senior",
+  "branches": [
+    "01",
+    "02"
+  ],
+  "source_url": "https://www.nnespana.es/seguros/seguro-accidentes-salud",
+  "document_references": [],
+  "analysis_path": null,
+  "fetched_at": null,
+  "metadata": {
+    "analyzed_at": "2026-12-24T10:24:58.960473+00:00",
+    "analyzer_version": "1.0.0",
+    "quality_flags": {
+      "has_known_quality_issues": false,
+      "untrusted": false,
+      "incomplete_inputs": false
+    },
+    "analysis_provenance": {
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "schema_version": "1.0",
+      "prompt_hash": "101687f9bf23a517d087d63785a0641177d5d15e5adc5d52209cedccd8df78a5",
+      "input_hash": "02fb09b761954d0517f59a6cf722b4f911a3a1d69355adc46ec5f89dbb7c9564",
+      "markdown_hashes": {
+        "contigo_senior_cg.md": "fec3255d06a49734defbd1af4b558d30284cd15e6b017b2f332114141bf875f3",
+        "contigo_senior_folleto.md": "e93b6adfcbd462c25970f4a572a341ae5c75d717c8bdfbe64ced1b8b3152d401",
+        "contigo_senior_guia.md": "7ceeb3a1c88a1c6699f1bb5dedb737aec7dd3856caa6207d803916f278d237e7",
+        "contigo_senior_guia_app.md": "c65871b8b012ef4e615803c1b28d6851047c5d60913991323c6650790640c24b"
+      },
+      "markdown_files": [
+        "contigo_senior_cg.md",
+        "contigo_senior_folleto.md",
+        "contigo_senior_guia.md",
+        "contigo_senior_guia_app.md"
+      ]
+    }
+  },
+  "analysis": {
+    "product_summary": {
+      "product_type": "Seguro de Salud y Accidentes para Mayores (Contigo Senior)",
+      "target_audience": "Personas entre 55 y 80 años (renovable hasta 85 años)",
+      "description_es": "Contigo Senior es un seguro diseñado para acompañar a personas mayores en la etapa de la vida en la que más necesitan protección y tranquilidad. Ofrece cobertura integral en salud y accidentes, incluyendo servicios de asistencia médica, prevención, rehabilitación, y apoyo en el hogar. El producto incluye capitales de indemnización por accidente, servicios de auxiliar a domicilio, acompañamiento en citas médicas, teleasistencia, y cobertura dental, entre otros. La póliza se gestiona a través de la app o web de Nationale-Nederlanden y cuenta con el respaldo de Sanitas para la asistencia sanitaria. Incluye descuentos por fidelización y revalorización anual de capitales.",
+      "description_en": "Contigo Senior is a comprehensive insurance product designed to support seniors in the stage of life where they need the most protection and peace of mind. It offers full coverage in health and accidents, including medical assistance services, prevention, rehabilitation, and home support. The policy includes accident indemnity capital, home assistance services, medical appointment accompaniment, teleassistance, and dental coverage, among others. The policy is managed through the Nationale-Nederlanden app or website and is backed by Sanitas for healthcare assistance. It includes loyalty discounts and annual capital revaluation.",
+      "key_benefits": [
+        "Cobertura integral en salud y accidentes",
+        "Capital de indemnización por accidente según baremo",
+        "Servicios de auxiliar a domicilio (tareas domésticas y asistencia personal)",
+        "Acceso a profesionales sanitarios a domicilio (fisioterapia, enfermería, podología, logopedia, atención psicológica)",
+        "Acompañamiento a citas médicas y noches de hospitalización",
+        "Teleasistencia (botón de emergencia) por hasta 3 meses tras accidente",
+        "Cobertura dental básica (consultas, higiene, extracciones simples, escáner intraoral)",
+        "Consultas presenciales ilimitadas en medicina familiar/geriátrica",
+        "5 consultas anuales en especialidades médicas",
+        "12 sesiones anuales de podología",
+        "1 mamografía o ecografía de próstata anual",
+        "Otras pruebas diagnósticas (análisis clínicos, ecografías simples, radiología básica, citología ginecológica, densitometría)",
+        "Consultas telefónicas 24h para urgencias y prevención de salud",
+        "Servicio de asesoramiento asistencial y sociabilidad para mayores",
+        "Envío de medicamentos a domicilio (hasta 10 envíos anuales)",
+        "Descuento por fidelización del 5% a partir de la 6ª anualidad (si no hay siniestros de accidente en las 5 primeras)",
+        "Revalorización anual de capitales asegurados",
+        "Gestión integral a través de app/web de Nationale-Nederlanden",
+        "Acceso a cuadro médico de Sanitas",
+        "Renovación automática hasta los 85 años"
+      ],
+      "insurance_company": "Nationale-Nederlanden Generales, Compañía de Seguros y Reaseguros, S.A.E.",
+      "administrative_code": "C0737"
+    },
+    "coverages": [
+      {
+        "name": "Cobertura de Accidente",
+        "category": "basic",
+        "description": "Cobertura que indemniza al asegurado por lesiones derivadas de accidentes según el baremo incluido en las Condiciones Particulares. Incluye un capital fijo por lesión y horas de auxiliar a domicilio. También proporciona acceso a servicios adicionales como acompañamiento a citas médicas, profesionales sanitarios a domicilio, teleasistencia, cuidado de animales domésticos en residencia, peluquería a domicilio, acompañamiento en hospitalización, y apoyo a personas dependientes del asegurado. La indemnización está sujeta a un periodo de carencia de 15 días desde la fecha de efecto de la póliza.",
+        "covered_events": [
+          "Accidentes según definición de la póliza (lesiones corporales por acción externa, súbita, violenta e imprevisible)",
+          "Intoxicaciones accidentales por gases, vapores o sustancias",
+          "Infecciones derivadas de heridas por accidente",
+          "Asfixia accidental",
+          "Congelación, insolación o quemaduras por sol en situaciones de aislamiento",
+          "Agravaciones de lesiones por accidente durante primeros auxilios o tratamientos prescritos",
+          "Agresiones, atentados, asaltos o maltrato"
+        ],
+        "benefits": [
+          "Indemnización en capital fijo según baremo por lesión",
+          "Horas de auxiliar a domicilio (hasta 200 horas anuales por siniestro, con límite de 200 horas anuales en total)",
+          "Servicios de acompañamiento a citas médicas (hasta 5 servicios anuales)",
+          "Servicios de profesionales sanitarios a domicilio (fisioterapia, enfermería, podología, logopedia, atención psicológica telefónica; hasta 20 sesiones anuales en total)",
+          "Teleasistencia (botón de emergencia) por hasta 3 meses por siniestro aceptado",
+          "Cuidado de animales domésticos en residencia (hasta 2.000€ anuales, con 300€ adicionales en urgencias veterinarias)",
+          "Peluquería a domicilio (hasta 5 sesiones por siniestro en 3 meses)",
+          "Acompañamiento en noches de hospitalización (hasta 8 horas por noche, para hospitalizaciones >48h)",
+          "Auxiliar a domicilio para cuidado de personas dependientes del asegurado (hasta 30 horas anuales)",
+          "Desplazamiento de familiar para cuidado de personas dependientes (billete de ida y vuelta en España)"
+        ],
+        "capital_or_limit": "Límite máximo de indemnización por anualidad: 80.000€. Límite máximo de indemnización total durante la vigencia: 300.000€. Las horas de auxiliar a domicilio tienen un límite de 200 horas anuales por siniestro y 200 horas anuales en total.",
+        "waiting_period_days": 15,
+        "conditions": [
+          "La indemnización y servicios están condicionados a la aceptación del siniestro por la compañía",
+          "Los servicios deben ser solicitados en los plazos establecidos (48h o 72h según servicio)",
+          "Los servicios 7 y 8 (auxiliar para dependientes y desplazamiento de familiar) son incompatibles entre sí",
+          "El baremo de indemnización se actualiza anualmente y puede ser modificado por la compañía con 2 meses de antelación a la renovación"
+        ]
+      },
+      {
+        "name": "Cobertura de Salud",
+        "category": "basic",
+        "description": "Cobertura que proporciona acceso a servicios médicos y de prevención a través del cuadro médico de Sanitas. Incluye consultas presenciales, pruebas diagnósticas, servicios de prevención, y cobertura dental básica. Los servicios deben ser prescritos por profesionales del cuadro médico de Sanitas cuando corresponda.",
+        "covered_events": [
+          "Consultas médicas presenciales y telefónicas",
+          "Pruebas diagnósticas",
+          "Servicios de prevención de salud",
+          "Cobertura dental básica"
+        ],
+        "benefits": [
+          "Consultas presenciales ilimitadas en medicina familiar y/o geriátrica",
+          "5 consultas anuales en especialidades médicas (alergología, digestivo, cardiología, dermatología, endocrinología, ginecología, medicina interna, nefrología, neumología, neurología, oftalmología, oncología, otorrinolaringología, radiodiagnóstico, rehabilitación, reumatología, traumatología, urología, psiquiatría)",
+          "12 sesiones anuales de podología",
+          "1 mamografía o 1 ecografía de próstata anual",
+          "Otras pruebas diagnósticas: análisis clínicos (excluyendo genética), ecografías simples (excluyendo eco Doppler), radiología básica, citología ginecológica en consulta, densitometría (bajo prescripción médica)",
+          "Consultas telefónicas 24h para urgencias médicas",
+          "Consultas telefónicas para programas de prevención de salud (ilimitadas)",
+          "Servicio de asesoramiento, asistencial y sociabilidad de mayores (valoración geriátrica, acompañamiento en tramitación de ayudas públicas, acceso a centros de día/residencias, talleres, fiestas, excursiones, y servicios de rehabilitación/fisioterapia/gimnasia en grupo)",
+          "Cobertura dental: consulta de odontología general (exploración y diagnóstico), higiene bucodental, extracción de pieza simple, extracción de restos radiculares, consulta en caso de urgencia, escáner intraoral (excluida extracción de muela del juicio)"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Los servicios deben ser prescritos por profesionales del cuadro médico de Sanitas cuando corresponda",
+          "La asistencia sanitaria se presta por Sanitas S.A. de Seguros",
+          "Para acceder a los servicios, el asegurado debe presentar su tarjeta digital/física y DNI si es requerido",
+          "Los servicios de rehabilitación están limitados a 10 sesiones anuales y excluyen tratamientos crónicos, de mantenimiento, o de origen neurológico",
+          "Los servicios de fisioterapia están limitados a afecciones del aparato locomotor y excluyen tratamientos a domicilio"
+        ]
+      },
+      {
+        "name": "Servicios Adicionales (Auxiliar a domicilio por hecho generador de salud)",
+        "category": "basic",
+        "description": "Servicio de auxiliar a domicilio para tareas básicas y asistencia personal en caso de inmovilización en domicilio por más de 5 días o hospitalización por más de 48 horas, no asociado a accidente. Requiere acreditación mediante baja médica o documento equivalente.",
+        "covered_events": [
+          "Inmovilización en domicilio por más de 5 días con baja médica",
+          "Hospitalización por más de 48 horas"
+        ],
+        "benefits": [
+          "Auxiliar a domicilio para tareas básicas del hogar (limpieza, compras, lavandería, elaboración de comidas, cuidado de mascotas y plantas)",
+          "Auxiliar a domicilio para asistencia personal (aseo, alimentación, medicación, acompañamiento)"
+        ],
+        "capital_or_limit": "Límite máximo de 20 horas anuales (mínimo 2 horas por día desde el primer día del suceso)",
+        "waiting_period_days": null,
+        "conditions": [
+          "Incompatible con todas las coberturas de la cobertura de Accidente",
+          "Los servicios deben ser solicitados en los plazos establecidos (48h)"
+        ]
+      },
+      {
+        "name": "Servicios Adicionales (Envío de medicamentos a domicilio)",
+        "category": "basic",
+        "description": "Servicio que cubre la búsqueda y envío de medicamentos a domicilio desde la farmacia, excluyendo medicamentos termolábiles. Requiere prescripción médica si el medicamento está sujeto a ella.",
+        "covered_events": [
+          "Necesidad de medicamentos no termolábiles"
+        ],
+        "benefits": [
+          "Búsqueda y envío de medicamentos a domicilio"
+        ],
+        "capital_or_limit": "Límite máximo de 10 servicios anuales. El servicio se presta en un plazo máximo de 3 horas desde la notificación",
+        "waiting_period_days": null,
+        "conditions": [
+          "Excluidos medicamentos termolábiles",
+          "En caso de medicamentos con prescripción, se recoge la receta en el domicilio del asegurado o se solicita su envío",
+          "La compañía no se responsabiliza de medicamentos fuera de stock o retirados del mercado"
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "description": "Siniestros producidos como consecuencia directa o indirecta de reacción o radiación nuclear o contaminación radiactiva o química",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Siniestros causados por temblor de tierra, erupción volcánica, inundación, huracán y todos aquellos derivados de situaciones calificadas por el Gobierno como catástrofe o calamidad nacional",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Riesgos de carácter extraordinario sobre las personas, cubiertos o excluidos por el Consorcio de Compensación de Seguros",
+        "category": "General",
+        "legal_reference": "Real Decreto Legislativo 7/2004"
+      },
+      {
+        "description": "Diagnósticos médicos no incluidos en el baremo de accidente, aunque sean causados por un accidente",
+        "category": "Accidente",
+        "legal_reference": null
+      },
+      {
+        "description": "Diagnósticos realizados una vez transcurridos más de 18 meses desde la fecha de ocurrencia del accidente",
+        "category": "Accidente",
+        "legal_reference": null
+      },
+      {
+        "description": "Consecuencias de accidentes producidos antes de la fecha de entrada en vigor del contrato",
+        "category": "Accidente",
+        "legal_reference": null
+      },
+      {
+        "description": "Imprudencia temeraria o negligencia grave del asegurado, actos delictivos y criminales, apuestas, desafíos o riñas (salvo legítima defensa o salvamento de personas o bienes)",
+        "category": "Accidente",
+        "legal_reference": null
+      },
+      {
+        "description": "Accidentes causados voluntariamente por el propio asegurado",
+        "category": "Accidente",
+        "legal_reference": null
+      },
+      {
+        "description": "Tentativa de suicidio, efectuada bien en perfectas facultades mentales o bien por enajenación mental",
+        "category": "Accidente",
+        "legal_reference": null
+      },
+      {
+        "description": "Dolo o culpa grave del asegurado",
+        "category": "Accidente",
+        "legal_reference": null
+      },
+      {
+        "description": "Participación en cualquier tipo de vuelo (excepto como pasajero en vuelos con licencia comercial o con tripulación de vuelo), navegación submarina, viajes de exploración, o viajes a países en conflicto o desaconsejados por el Ministerio de Asuntos Exteriores",
+        "category": "Accidente",
+        "legal_reference": null
+      },
+      {
+        "description": "Situaciones políticas o sociales extraordinarias (guerra declarada o no, motín, revolución, tumulto)",
+        "category": "Accidente",
+        "legal_reference": null
+      },
+      {
+        "description": "Siniestros provocados por circunstancias omitidas por el asegurado en la solicitud de seguro o cuestionario de salud, o por agravación del riesgo no comunicada",
+        "category": "Accidente",
+        "legal_reference": null
+      },
+      {
+        "description": "Accidentes durante la práctica de actividades deportivas o de ocio notoriamente peligrosas (alpinismo, escalada, espeleología, submarinismo, navegación de altura, motociclismo en circuitos, motonáutica, caza, boxeo, paracaidismo, aerostación, vuelo libre, vuelo sin motor, tauromaquia, encierro de reses bravas, esquí fuera de pista)",
+        "category": "Accidente",
+        "legal_reference": null
+      },
+      {
+        "description": "Accidentes provocados en el ejercicio o práctica de cualquier deporte como profesional, o participación en competiciones o torneos organizados por federaciones deportivas",
+        "category": "Accidente",
+        "legal_reference": null
+      },
+      {
+        "description": "Accidentes bajo la influencia de drogas, estupefacientes, psicotrópicos o medicamentos sin prescripción médica, o alcohol (grado de alcohol en sangre ≥0.5 g/l o equivalente)",
+        "category": "Accidente",
+        "legal_reference": null
+      },
+      {
+        "description": "Accidentes derivados de enfermedades de cualquier naturaleza (infarto, procesos vasculares, osteoporosis, fractura patológica, etc.)",
+        "category": "Accidente",
+        "legal_reference": null
+      },
+      {
+        "description": "Asistencia sanitaria en régimen de hospitalización o intervenciones quirúrgicas",
+        "category": "Salud",
+        "legal_reference": null
+      },
+      {
+        "description": "Pruebas diagnósticas, métodos terapéuticos, tratamientos o asistencia médica distintos a los incluidos en la cobertura",
+        "category": "Salud",
+        "legal_reference": null
+      },
+      {
+        "description": "Medicamentos o productos farmacéuticos",
+        "category": "Salud",
+        "legal_reference": null
+      },
+      {
+        "description": "Psicoanálisis, terapia psicoanalítica, hipnosis, narcolepsia y servicios de rehabilitación psicosocial o neuropsiquiatría",
+        "category": "Salud",
+        "legal_reference": null
+      },
+      {
+        "description": "Rehabilitación de origen neurológico, atención temprana, terapia ocupacional, rehabilitación del suelo pélvico, rehabilitación cardíaca en régimen ambulatorio, rehabilitación respiratoria, rehabilitación de la articulación temporomandibular, rehabilitación vestibular, rehabilitación en medios acuáticos, rehabilitación oftalmológica o con equipamiento robótico",
+        "category": "Salud",
+        "legal_reference": null
+      },
+      {
+        "description": "Tratamientos de fisioterapia y rehabilitación cuando se haya alcanzado la recuperación funcional máxima o se convierta en terapia de mantenimiento",
+        "category": "Salud",
+        "legal_reference": null
+      },
+      {
+        "description": "Extracción de pieza cordal (muela del juicio)",
+        "category": "Salud",
+        "legal_reference": null
+      }
+    ],
+    "limits_and_restrictions": [
+      {
+        "coverage_name": "Cobertura de Accidente",
+        "limit_type": "maximum_amount",
+        "limit_value": "80.000€ por anualidad del seguro",
+        "conditions": "Límite máximo de indemnización por siniestros aceptados en una misma anualidad. Si se alcanza este límite, el importe del último siniestro se reducirá para no superarlo."
+      },
+      {
+        "coverage_name": "Cobertura de Accidente",
+        "limit_type": "maximum_amount",
+        "limit_value": "300.000€ durante toda la vigencia del seguro",
+        "conditions": "Cuando se alcance este límite, la póliza se cancelará. El importe del último siniestro se reducirá para no superarlo."
+      },
+      {
+        "coverage_name": "Cobertura de Accidente",
+        "limit_type": "hours_per_accident",
+        "limit_value": "200 horas por siniestro",
+        "conditions": "Límite máximo de horas de auxiliar a domicilio por siniestro aceptado. Las horas se distribuyen en un máximo de un mes."
+      },
+      {
+        "coverage_name": "Cobertura de Accidente",
+        "limit_type": "hours_per_year",
+        "limit_value": "200 horas anuales",
+        "conditions": "Límite máximo de horas de auxiliar a domicilio por anualidad del seguro."
+      },
+      {
+        "coverage_name": "Cobertura de Accidente",
+        "limit_type": "services_per_year",
+        "limit_value": "5 servicios de acompañamiento a citas médicas",
+        "conditions": "Límite anual para el servicio de acompañamiento a citas médicas."
+      },
+      {
+        "coverage_name": "Cobertura de Accidente",
+        "limit_type": "sessions_per_year",
+        "limit_value": "20 sesiones (entre todas las terapias)",
+        "conditions": "Límite anual conjunto para fisioterapia, enfermería, podología, logopedia y atención psicológica telefónica."
+      },
+      {
+        "coverage_name": "Cobertura de Accidente",
+        "limit_type": "services_per_year",
+        "limit_value": "5 servicios para profesionales a domicilio (fisioterapia, enfermería, podología, logopedia, atención psicológica)",
+        "conditions": "Límite anual para cada uno de estos servicios."
+      },
+      {
+        "coverage_name": "Cobertura de Accidente",
+        "limit_type": "hours_per_year",
+        "limit_value": "30 horas",
+        "conditions": "Límite anual para auxiliar a domicilio para cuidado de personas dependientes del asegurado."
+      },
+      {
+        "coverage_name": "Cobertura de Accidente",
+        "limit_type": "amount_per_year",
+        "limit_value": "2.000€ de estancia en residencia y cuidados y hasta 300€ en gastos veterinarios por urgencias",
+        "conditions": "Límite anual para cuidado de animales domésticos en residencia."
+      },
+      {
+        "coverage_name": "Cobertura de Accidente",
+        "limit_type": "sessions_per_accident",
+        "limit_value": "5 sesiones",
+        "conditions": "Límite por siniestro para peluquería a domicilio, a realizar en los 3 meses posteriores a la aceptación del siniestro."
+      },
+      {
+        "coverage_name": "Cobertura de Accidente",
+        "limit_type": "hours_per_night",
+        "limit_value": "8 horas por noche",
+        "conditions": "Límite por noche para acompañamiento durante hospitalización (para hospitalizaciones >48h)."
+      },
+      {
+        "coverage_name": "Cobertura de Salud",
+        "limit_type": "consultations_per_year",
+        "limit_value": "Ilimitadas",
+        "conditions": "Consultas presenciales ilimitadas en medicina familiar y/o geriátrica."
+      },
+      {
+        "coverage_name": "Cobertura de Salud",
+        "limit_type": "consultations_per_year",
+        "limit_value": "5 consultas",
+        "conditions": "Límite anual para consultas presenciales en especialidades médicas."
+      },
+      {
+        "coverage_name": "Cobertura de Salud",
+        "limit_type": "sessions_per_year",
+        "limit_value": "12 sesiones",
+        "conditions": "Límite anual para sesiones de podología."
+      },
+      {
+        "coverage_name": "Cobertura de Salud",
+        "limit_type": "tests_per_year",
+        "limit_value": "1 prueba",
+        "conditions": "Límite anual para mamografía o ecografía de próstata."
+      },
+      {
+        "coverage_name": "Cobertura de Salud",
+        "limit_type": "sessions_per_year",
+        "limit_value": "10 sesiones",
+        "conditions": "Límite anual para sesiones de fisioterapia."
+      },
+      {
+        "coverage_name": "Servicios Adicionales (Auxiliar a domicilio por hecho generador de salud)",
+        "limit_type": "hours_per_year",
+        "limit_value": "20 horas",
+        "conditions": "Límite anual para servicios de auxiliar a domicilio (mínimo 2 horas por día desde el primer día del suceso)."
+      },
+      {
+        "coverage_name": "Servicios Adicionales (Envío de medicamentos a domicilio)",
+        "limit_type": "services_per_year",
+        "limit_value": "10 servicios",
+        "conditions": "Límite anual para envío de medicamentos a domicilio."
+      }
+    ],
+    "obligations": {
+      "general_obligations": [
+        "Declarar todas las circunstancias conocidas que puedan influir en la valoración del riesgo antes de la emisión del contrato (a través del cuestionario de salud y solicitud)",
+        "Comunicar cualquier cambio en la residencia fiscal o en la actividad profesional desarrollada (especialmente si implica agravación del riesgo)",
+        "Pagar las primas en las fechas, lugar y forma indicados en las Condiciones Particulares",
+        "Presentar la tarjeta digital/física y DNI si es requerido para acceder a los servicios de salud",
+        "Seguir las prescripciones médicas y emplear todos los medios para minorar las consecuencias de un siniestro de accidente",
+        "Comunicar a la compañía cualquier siniestro en el plazo de 7 días desde que se conozca",
+        "Proporcionar toda la información necesaria sobre las circunstancias y consecuencias del siniestro",
+        "No realizar declaraciones falsas o manipuladas en la tramitación de siniestros"
+      ],
+      "claim_notification_deadline_days": 7,
+      "claim_obligations": [
+        "En caso de siniestro de accidente: enviar documentación requerida (DNI/NIF, informe de urgencias, historial médico, informes de seguimiento, informes de ingresos hospitalarios, diligencias judiciales/atestados si aplica, datos de cuenta bancaria)",
+        "En caso de siniestro de salud: dirigirse a los canales habilitados (APP/web de Nationale-Nederlanden o teléfono) con la tarjeta física/digital",
+        "Para servicios adicionales: solicitar los servicios en los plazos establecidos (48h o 72h según servicio)",
+        "En caso de desacuerdo sobre la indemnización: designar peritos si es necesario y aceptar el dictamen pericial"
+      ]
+    },
+    "contract_terms": {
+      "duration": "Anual con renovación automática",
+      "renewal_type": "automatic",
+      "cancellation_notice_days_policyholder": 30,
+      "cancellation_notice_days_insurer": 60,
+      "termination_causes": [
+        "Fallecimiento del asegurado",
+        "El asegurado cumple 85 años",
+        "Decisión unilateral del tomador (con 1 mes de antelación a la fecha de renovación)",
+        "Decisión unilateral de la compañía (con 2 meses de antelación a la fecha de renovación)",
+        "Impago de la prima",
+        "El asegurado pierde la condición de residente fiscal en España",
+        "Pago del capital máximo acordado en la cobertura de accidente (300.000€)",
+        "Cambio de profesión del asegurado a una no asegurable",
+        "Fraude del asegurado en la tramitación del siniestro"
+      ],
+      "payment_method": "Domiciliación bancaria",
+      "payment_frequency": [
+        "mensual",
+        "trimestral",
+        "anual"
+      ]
+    },
+    "pricing": {
+      "base_premium": null,
+      "copay_info": null,
+      "pricing_factors": [
+        "Edad del asegurado",
+        "Capitales asegurados",
+        "Coberturas contratadas",
+        "Historial de siniestros (especialmente en cobertura de accidente)"
+      ],
+      "discounts": [
+        "Descuento por fidelización del 5% de la prima neta futura a partir de la sexta anualidad (si no hay siniestros de accidente en las cinco primeras anualidades)"
+      ]
+    },
+    "geographic_coverage": {
+      "primary_territory": "España",
+      "worldwide_coverage": null,
+      "special_conditions_abroad": "Los servicios de auxiliar a domicilio para cuidado de personas dependientes y desplazamiento de familiar están limitados a desplazamientos en España. El cuidado de animales domésticos en residencia incluye desplazamientos en España."
+    },
+    "source_documents": [
+      {
+        "filename": "contigo_senior_cg.md",
+        "document_type": "general_conditions",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "contigo_senior_folleto.md",
+        "document_type": "brochure",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "contigo_senior_guia.md",
+        "document_type": "usage_guide",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "contigo_senior_guia_app.md",
+        "document_type": "usage_guide",
+        "extraction_confidence": 0.9
+      }
+    ]
+  }
+}

@@ -1,0 +1,1772 @@
+{
+  "product_id": "urn:C0737-08",
+  "company_key": "C0737",
+  "product_name": "hogar_esencial",
+  "branches": [
+    "08",
+    "09"
+  ],
+  "source_url": "https://www.nnespana.es/seguro-hogar",
+  "document_references": [],
+  "analysis_path": null,
+  "fetched_at": null,
+  "metadata": {
+    "analyzed_at": "2026-12-24T10:28:59.816925+00:00",
+    "analyzer_version": "1.0.0",
+    "quality_flags": {
+      "has_known_quality_issues": false,
+      "untrusted": false,
+      "incomplete_inputs": false
+    },
+    "analysis_provenance": {
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "schema_version": "1.0",
+      "prompt_hash": "101687f9bf23a517d087d63785a0641177d5d15e5adc5d52209cedccd8df78a5",
+      "input_hash": "023fe5b621892ce85a3d51549f77e08d163aa7cc5fa70040bf44f02a97187c93",
+      "markdown_hashes": {
+        "hogar_esencial_cl.md": "9933f2ee4b8338036977e0330e46e64e6d9c0b242595ae94f56621885694ec94",
+        "hogar_esencial_cg.md": "7464856dc2362258295e127a9d4be3ffa5a7909b0794b3c8986b1d90873a0c47",
+        "hogar_esencial_folleto.md": "01c6de4e6c36cf1f367e78bd72eedd7edd5487235c34438c971279e5e06ac624",
+        "hogar_esencial_ipid.md": "a7cadc9b36e62c7f075e2638f5d2632ff7df31b381acaba15b92d5bfa9c1cbd1"
+      },
+      "markdown_files": [
+        "hogar_esencial_cl.md",
+        "hogar_esencial_cg.md",
+        "hogar_esencial_folleto.md",
+        "hogar_esencial_ipid.md"
+      ]
+    }
+  },
+  "analysis": {
+    "product_summary": {
+      "product_type": "Seguro de Hogar",
+      "target_audience": "Particulares (propietarios e inquilinos), incluyendo viviendas habituales y segundas residencias",
+      "description_es": "Seguro de hogar flexible con dos modalidades (Básico y Completo) que protege la vivienda (continente) y/o los bienes contenidos (contenido) frente a daños materiales, robos, responsabilidad civil y otros imprevistos. Incluye servicios de asistencia en el hogar, defensa jurídica y cobertura para fenómenos atmosféricos, incendios, daños por agua, roturas y más. Destaca por su contratación 100% digital, compromisos de servicio rápidos (asistencia en menos de 3 horas para urgencias) y adaptabilidad a diferentes tipos de viviendas y necesidades.",
+      "description_en": "Home insurance with two flexible modalities (Basic and Complete) that protects the property (building) and/or contents against material damage, theft, civil liability and other unforeseen events. Includes home assistance services, legal defense and coverage for atmospheric phenomena, fires, water damage, breakages and more. Stands out for its 100% digital contracting, fast service commitments (assistance within 3 hours for emergencies) and adaptability to different types of homes and needs.",
+      "key_benefits": [
+        "Cobertura flexible con dos modalidades (Básico y Completo)",
+        "Compromisos de servicio rápidos (asistencia en menos de 3 horas para urgencias)",
+        "Protección para continente y/o contenido según necesidades",
+        "Servicios de asistencia en el hogar (envío de profesionales, reparaciones urgentes, etc.)",
+        "Defensa jurídica y reclamación de daños",
+        "Cobertura para fenómenos atmosféricos, incendios, daños por agua, roturas y más",
+        "Contratación 100% digital con gestión online a través de Área de Clientes",
+        "Adaptabilidad a viviendas habituales, segundas residencias e inquilinos",
+        "Revalorización anual automática de capitales asegurados",
+        "Devolución de primas en caso de incumplimiento de compromisos de servicio"
+      ],
+      "insurance_company": "Nationale-Nederlanden Generales, Compañía de Seguros y Reaseguros, S.A.E.",
+      "administrative_code": "C0737"
+    },
+    "coverages": [
+      {
+        "name": "Incendio, humo y hollín y explosión",
+        "category": "basic",
+        "description": "Cubre los daños materiales directos causados por incendio (combustión con llama que se propaga de forma no controlada), humo y hollín (procedente de incendios o fugas repentinas y anormales) y explosión (acción súbita y violenta de presión o depresión de gases o vapores). La cobertura incluye la suma asegurada para continente y/o contenido hasta el 100% del capital asegurado.",
+        "covered_events": [
+          "Incendio en la vivienda asegurada",
+          "Humo y hollín procedente de incendios o fugas repentinas",
+          "Explosión de gases o vapores"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales directos en continente y/o contenido",
+          "Cobertura hasta el 100% del capital asegurado"
+        ],
+        "capital_or_limit": "Hasta el 100% del capital asegurado del continente y/o contenido",
+        "waiting_period_days": null,
+        "conditions": [
+          "No se cubren daños por sola acción del calor, vapor, radiación o fuentes de calor sin incendio",
+          "No se cubren daños por acción continuada del humo",
+          "No se cubren daños a bombillas, lámparas o similares por su propia explosión"
+        ]
+      },
+      {
+        "name": "Fenómenos atmosféricos: rayo, lluvia, inundación, viento, granizo y nieve",
+        "category": "basic",
+        "description": "Cubre los daños materiales directos causados por fenómenos atmosféricos como impacto directo del rayo, lluvia, inundación, viento, granizo y nieve. Para daños al contenido se requiere que haya existido filtración y/o daños previamente en la edificación.",
+        "covered_events": [
+          "Impacto directo del rayo",
+          "Lluvia (con precipitación superior a 40 litros/m²/hora)",
+          "Inundación (desbordamiento de lagos sin salida natural, canales, acequias o cursos artificiales)",
+          "Viento (velocidad superior a 80 km/h)",
+          "Granizo y nieve"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales directos en continente y/o contenido",
+          "Cobertura hasta el 100% del capital asegurado"
+        ],
+        "capital_or_limit": "Hasta el 100% del capital asegurado del continente y/o contenido",
+        "waiting_period_days": null,
+        "conditions": [
+          "Para lluvia: precipitación superior a 40 litros/m²/hora",
+          "Para viento: velocidad superior a 80 km/h",
+          "Para inundación: desbordamiento de lagos sin salida natural o cursos artificiales",
+          "No se cubren daños por aguas subterráneas, residuales, filtraciones, inundaciones en sótanos o plantas bajas, daños por heladas, defectos de mantenimiento, condensación u oxidación",
+          "No se cubren daños a plantas, árboles, césped o bienes depositados al aire libre",
+          "No se cubren daños por puertas o ventanas sin cerrar o cierre defectuoso"
+        ]
+      },
+      {
+        "name": "Daños por agua de instalaciones",
+        "category": "basic",
+        "description": "Cubre los daños materiales directos causados por rotura o escape de conducciones fijas de agua, aparatos de calefacción/refrigeración y electrodomésticos conectados a dichas conducciones, así como daños por desajuste o omisión involuntaria del cierre de grifos o llaves de paso. Incluye gastos de localización y reparación de averías (hasta 300€ por siniestro en casos específicos).",
+        "covered_events": [
+          "Rotura o escape de conducciones fijas de agua",
+          "Fugas accidentales de agua en instalaciones no vistas",
+          "Desajuste o omisión involuntaria del cierre de grifos o llaves de paso"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales directos en continente y/o contenido",
+          "Gastos de localización y reparación de averías (hasta 300€ por siniestro en casos específicos)",
+          "Cobertura hasta el 100% del capital asegurado"
+        ],
+        "capital_or_limit": "Hasta el 100% del capital asegurado del continente y/o contenido",
+        "waiting_period_days": null,
+        "conditions": [
+          "Solo se cubren daños por conducciones fijas y privativas de la vivienda asegurada",
+          "Gastos de localización y reparación limitados a 300€ por siniestro en casos de mal estado de conservación de conducciones o fugas no visibles",
+          "No se cubren daños por humedades, condensaciones, aguas subterráneas, reflujos de desagües, desbordamiento de presas o diques, escapes de arquetas, fosas sépticas, alcantarillas, sumideros, redes de riego, recipientes portátiles, acuarios, piscinas, estanques, mantenimiento de instalaciones, reparaciones de grifos, llaves de paso, electrodomésticos, aparatos sanitarios, calderas, calentadores, acumuladores, radiadores, equipos de aire acondicionado, conducciones subterráneas en jardines, corrosión generalizada, consumo excesivo de agua, reparación de tuberías dañadas por congelación"
+        ]
+      },
+      {
+        "name": "Gastos de demolición y desescombro",
+        "category": "basic",
+        "description": "Cubre los gastos de demolición y desescombro de los bienes asegurados cuando dichos gastos tengan su origen en un siniestro cubierto por la póliza.",
+        "covered_events": [
+          "Siniestros cubiertos por la póliza que requieran demolición y desescombro"
+        ],
+        "benefits": [
+          "Indemnización por gastos de demolición y desescombro"
+        ],
+        "capital_or_limit": "Hasta el 10% de los capitales asegurados para el continente y/o contenido",
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Gastos de desembarre y extracción de lodos",
+        "category": "basic",
+        "description": "Cubre los gastos de desembarre y extracción de lodos cuando dichos gastos tengan su origen en un siniestro cubierto por la póliza.",
+        "covered_events": [
+          "Siniestros cubiertos por la póliza que requieran desembarre y extracción de lodos"
+        ],
+        "benefits": [
+          "Indemnización por gastos de desembarre y extracción de lodos"
+        ],
+        "capital_or_limit": "Hasta el 10% de los capitales asegurados para el continente y/o contenido",
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Gastos de salvamento",
+        "category": "basic",
+        "description": "Cubre los gastos ocasionados para el salvamento de los bienes asegurados o para evitar que sufran más daños, siempre que los daños estén originados por un siniestro cubierto por la póliza.",
+        "covered_events": [
+          "Siniestros cubiertos por la póliza que requieran acciones de salvamento"
+        ],
+        "benefits": [
+          "Indemnización por gastos de salvamento"
+        ],
+        "capital_or_limit": "Hasta el 10% de los capitales asegurados para el continente y/o contenido",
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Tasa municipal de bomberos",
+        "category": "basic",
+        "description": "Cubre los gastos correspondientes a la tasa municipal por intervención de bomberos cuando su intervención haya sido necesaria por un siniestro cubierto por la póliza.",
+        "covered_events": [
+          "Siniestros cubiertos por la póliza que requieran intervención de bomberos"
+        ],
+        "benefits": [
+          "Indemnización por tasa municipal de bomberos"
+        ],
+        "capital_or_limit": "Hasta el 10% de los capitales asegurados para el continente y/o contenido",
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Roturas (Cristales, lunas, espejos y vidrieras - Continente)",
+        "category": "basic",
+        "description": "Cubre los daños por rotura accidental de cristales, lunas, espejos y vidrieras que estén adecuadamente instalados en el interior de la vivienda asegurada y que formen parte fija de ventanas, tragaluces, claraboyas, puertas, mamparas de baño o cerramientos, así como aquellos instalados de forma fija sobre paredes del interior.",
+        "covered_events": [
+          "Rotura accidental de cristales, lunas, espejos y vidrieras en continente"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales directos",
+          "Incluye gastos de transporte y colocación de los objetos dañados"
+        ],
+        "capital_or_limit": "Hasta el 10% del capital asegurado del continente",
+        "waiting_period_days": null,
+        "conditions": [
+          "No se cubren bienes con valor artístico",
+          "No se cubren bienes que no formen parte fija de la vivienda o estén situados en el exterior",
+          "No se cubren roturas por vicio de colocación, reformas, reparaciones, pintura, mudanzas, rayaduras, raspaduras, desconchados o pérdida de armonía estética preexistente"
+        ]
+      },
+      {
+        "name": "Roturas (Encimeras de mármol, granito, piedra o minerales análogos - Continente)",
+        "category": "basic",
+        "description": "Cubre la rotura accidental de encimeras adecuadamente instaladas de forma fija en el interior de la vivienda principal.",
+        "covered_events": [
+          "Rotura accidental de encimeras en continente"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales directos",
+          "Incluye gastos de transporte y colocación"
+        ],
+        "capital_or_limit": "Hasta el 10% del capital asegurado del continente",
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Roturas (Elementos sanitarios de loza o fibra de vidrio y cristal - Continente)",
+        "category": "basic",
+        "description": "Cubre la rotura accidental de elementos sanitarios de loza, fibra de vidrio y cristal instalados de forma fija en el interior de la vivienda asegurada.",
+        "covered_events": [
+          "Rotura accidental de elementos sanitarios en continente"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales directos"
+        ],
+        "capital_or_limit": "Hasta el 10% del capital asegurado del continente",
+        "waiting_period_days": null,
+        "conditions": [
+          "No se cubren elementos sanitarios de material distinto a loza, fibra de vidrio o cristal",
+          "No se cubren roturas por vicio de colocación, rayaduras, raspaduras, desconchados, griferías o pérdida de armonía estética preexistente"
+        ]
+      },
+      {
+        "name": "Roturas (Cristales, lunas, espejos y vidrieras - Contenido)",
+        "category": "basic",
+        "description": "Cubre los daños por rotura accidental de cristales, lunas, espejos y vidrieras que sean planos y que formen parte fija de mesas, vitrinas, estanterías, armarios, aparadores o cuadros, así como espejos independientes o colgados en paredes.",
+        "covered_events": [
+          "Rotura accidental de cristales, lunas, espejos y vidrieras en contenido"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales directos",
+          "Incluye gastos de transporte y colocación de los objetos dañados"
+        ],
+        "capital_or_limit": "Hasta el 10% del capital asegurado del contenido",
+        "waiting_period_days": null,
+        "conditions": [
+          "No se cubren aparatos de imagen y/o sonido, efectos de rayaduras, desconchados, objetos de valor artístico, acuarios, peceras, muebles fabricados enteramente de metacrilato, pérdida de armonía estética preexistente, cristales de electrodomésticos y chimeneas, rotura de marcos, molduras, objetos decorativos, lámparas, cristalerías, vajillas, menaje en general o lentes y sus monturas"
+        ]
+      },
+      {
+        "name": "Roturas (Encimeras de mármol, granito, piedra o minerales análogos - Contenido)",
+        "category": "basic",
+        "description": "Cubre la rotura accidental de encimeras adecuadamente instaladas de forma fija de muebles que se encuentren situados en el interior de la vivienda asegurada o de la vivienda que contiene el mobiliario asegurado.",
+        "covered_events": [
+          "Rotura accidental de encimeras en contenido"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales directos",
+          "Incluye gastos de transporte y colocación"
+        ],
+        "capital_or_limit": "Hasta el 10% del capital asegurado del contenido",
+        "waiting_period_days": null,
+        "conditions": []
+      },
+      {
+        "name": "Responsabilidad Civil",
+        "category": "basic",
+        "description": "Cubre el pago de las indemnizaciones, costas y gastos judiciales que legalmente deba satisfacer el tomador/asegurado por daños directos, corporales y materiales causados involuntariamente a terceros, imputables a su responsabilidad civil extracontractual y no profesional. Incluye defensa jurídica en procedimientos civiles frente a reclamaciones del perjudicado.",
+        "covered_events": [
+          "Daños involuntarios a terceros por responsabilidad civil extracontractual y no profesional"
+        ],
+        "benefits": [
+          "Indemnización por daños a terceros",
+          "Gastos de defensa jurídica (hasta 1.500€ con profesionales de libre elección en modalidad Básico)",
+          "Constitución de fianzas judiciales",
+          "Costas judiciales"
+        ],
+        "capital_or_limit": "Hasta 100.000€ por siniestro (modalidad Básico)",
+        "waiting_period_days": null,
+        "conditions": [
+          "No se cubren daños causados intencionadamente, responsabilidades derivadas de incumplimientos contractuales, actividades profesionales, conducción de vehículos, deportes profesionales, animales no domésticos, sanciones o multas, daños a familiares hasta tercer grado, actividades con seguro obligatorio, daños por actividades ilícitas, perjuicios no directos, daños a objetos de terceros en poder del tomador, polución o contaminación, reclamaciones por acciones en Internet, daños por obras sin licencia"
+        ]
+      },
+      {
+        "name": "Defensa Jurídica",
+        "category": "basic",
+        "description": "Cubre los gastos en que pueda incurrir el tomador/asegurado como consecuencia de su intervención en procedimientos judiciales, administrativos o arbitrales, así como los servicios de asistencia jurídica judicial y extrajudicial derivados de la cobertura de seguro. Solo aplica a hechos derivados de la vida privada o particular del tomador/asegurado.",
+        "covered_events": [
+          "Procedimientos judiciales, administrativos o arbitrales derivados de la vida privada o particular"
+        ],
+        "benefits": [
+          "Gastos de defensa jurídica (hasta 1.500€ con profesionales de la red en modalidad Básico)",
+          "Honorarios de abogados y procuradores",
+          "Gastos y costas judiciales",
+          "Constitución de fianzas"
+        ],
+        "capital_or_limit": "Hasta 1.500€ por póliza y anualidad (modalidad Básico)",
+        "waiting_period_days": 3,
+        "conditions": [
+          "No se cubren hechos derivados de actividad profesional, defensa penal, defensa fiscal, defensa en infracciones administrativas municipales, conflictos de servidumbre, defensa como inquilino (excepto conflictos no relacionados con impago de renta), defensa de responsabilidad penal por residir en la vivienda",
+          "Mínimo litigioso: 300€"
+        ]
+      },
+      {
+        "name": "Asistencia en el hogar (Envío de profesionales en caso de siniestro)",
+        "category": "included_service",
+        "description": "Servicio que facilita el envío de profesionales cualificados para la reparación de daños cubiertos por la póliza o su contención hasta la intervención pericial. Incluye compromisos de plazos para servicios urgentes y no urgentes.",
+        "covered_events": [
+          "Siniestros cubiertos por la póliza que requieran reparación o contención de daños"
+        ],
+        "benefits": [
+          "Asistencia en menos de 3 horas para servicios urgentes",
+          "Visita de profesional o perito en 24 horas",
+          "Visita de perito en 48 horas",
+          "Inicio de reparaciones en 48 horas",
+          "Personal de seguridad (hasta 48 horas)",
+          "Reposición de TV/Internet (hasta 15 días)",
+          "Hotel (hasta 500€ por siniestro)",
+          "Restaurante (hasta 300€ por siniestro)",
+          "Lavandería (hasta 200€ por siniestro)"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "No aplicable en siniestros no cubiertos, garantías específicas excluidas o demoras justificadas",
+          "Reparaciones garantizadas por 6 meses"
+        ]
+      },
+      {
+        "name": "Robo y daños por robo",
+        "category": "basic",
+        "description": "Cubre el robo o intento de robo, así como los daños derivados del mismo. Se entiende por robo el apoderamiento de bienes asegurados por terceros empleando fuerza en las cosas o mediante violencia o intimidación en las personas. Requiere denuncia ante autoridad competente.",
+        "covered_events": [
+          "Robo o intento de robo con fuerza en las cosas o violencia/intimidación en las personas"
+        ],
+        "benefits": [
+          "Indemnización por desaparición, sustracción o desperfectos de bienes asegurados en continente y/o contenido",
+          "Cobertura hasta el 100% del capital asegurado para continente y hasta 100% del capital asegurado para contenido (con límites específicos para joyas, objetos de oro y plata, etc.)"
+        ],
+        "capital_or_limit": "Hasta el 100% del capital asegurado para continente y contenido (con límites específicos)",
+        "waiting_period_days": null,
+        "conditions": [
+          "Requiere denuncia ante autoridad competente con apreciación de violencia o intimidación",
+          "No se cubren robos fuera de la vivienda, hurtos, apropiación indebida, robos con negligencia del tomador, robos por personas dependientes del tomador, joyas y objetos de oro y plata en edificaciones secundarias, contenido en exteriores (jardín, terrazas, etc.)"
+        ]
+      },
+      {
+        "name": "Daños eléctricos",
+        "category": "optional",
+        "description": "Cubre los daños producidos a consecuencia de corrientes eléctricas anormales o cortocircuitos en la red, cuando no se origine incendio. Solo incluido en la modalidad Completo. Requiere que la instalación eléctrica o el aparato cumpla con las normas legales vigentes.",
+        "covered_events": [
+          "Daños por corrientes eléctricas anormales o cortocircuitos en instalaciones o aparatos eléctricos"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales directos en continente y/o contenido"
+        ],
+        "capital_or_limit": "Hasta el 100% del capital asegurado del continente y/o contenido",
+        "waiting_period_days": null,
+        "conditions": [
+          "Solo aplicable en modalidad Completo",
+          "Solo cubiertos daños en instalaciones eléctricas de la vivienda (si se asegura continente) o aparatos eléctricos con antigüedad inferior a 5 años (si se asegura contenido)",
+          "No se cubren daños por fallos de manejo, garantía del fabricante, bombillas, lámparas, operaciones de mantenimiento, desgaste por uso, pérdida de información o parámetros de configuración"
+        ]
+      },
+      {
+        "name": "Gastos por inhabitabilidad de la vivienda (Gastos de alquiler)",
+        "category": "optional",
+        "description": "Cubre el coste de alquiler de una vivienda de características similares a la asegurada cuando, por un siniestro cubierto, la vivienda resulte inhabitable. Solo incluido en la modalidad Completo. Para inquilinos, cubre la diferencia de coste de alquiler entre la vivienda provisional y la asegurada.",
+        "covered_events": [
+          "Siniestros cubiertos que dejen la vivienda inhabitable"
+        ],
+        "benefits": [
+          "Indemnización por gastos de alquiler de vivienda provisional (hasta 12 meses)"
+        ],
+        "capital_or_limit": "Hasta el 10% del capital asegurado del continente",
+        "waiting_period_days": null,
+        "conditions": [
+          "Solo aplicable en modalidad Completo",
+          "No se cubren gastos de alquiler si no es vivienda habitual del tomador/asegurado"
+        ]
+      },
+      {
+        "name": "Gastos por inhabitabilidad de la vivienda (Pérdida de alquileres)",
+        "category": "optional",
+        "description": "Cubre el perjuicio económico por pérdida de alquileres que sufra el tomador/asegurado cuando el inquilino deba desalojar la vivienda temporalmente por resultar inhabitable a consecuencia de un siniestro cubierto. Solo incluido en la modalidad Completo.",
+        "covered_events": [
+          "Siniestros cubiertos que dejen la vivienda inhabitable y obliguen al desalojo del inquilino"
+        ],
+        "benefits": [
+          "Indemnización por pérdida de alquileres (hasta 12 meses)"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Solo aplicable en modalidad Completo",
+          "No se cubren viviendas sin arrendamiento documentado"
+        ]
+      },
+      {
+        "name": "Gastos por mudanza y guardamuebles",
+        "category": "optional",
+        "description": "Cubre los gastos necesarios para trasladar el contenido asegurado a una vivienda provisional o a un guardamuebles, así como su custodia y reinstalación, cuando sea necesario por un siniestro cubierto. Solo incluido en la modalidad Completo.",
+        "covered_events": [
+          "Siniestros cubiertos que requieran mudanza y guardamuebles"
+        ],
+        "benefits": [
+          "Indemnización por gastos de mudanza, custodia y reinstalación (hasta 6 meses de guardamuebles)"
+        ],
+        "capital_or_limit": "Hasta el 10% del capital asegurado del contenido",
+        "waiting_period_days": null,
+        "conditions": [
+          "Solo aplicable en modalidad Completo"
+        ]
+      },
+      {
+        "name": "Gastos por reposición de documentos",
+        "category": "optional",
+        "description": "Cubre los gastos ocasionados para la obtención de duplicados de documentos personales públicos o privados del tomador/asegurado que desaparezcan o se deterioren como consecuencia de un siniestro cubierto. Solo incluido en la modalidad Completo.",
+        "covered_events": [
+          "Siniestros cubiertos que afecten a documentos personales"
+        ],
+        "benefits": [
+          "Indemnización por gastos de reposición de documentos"
+        ],
+        "capital_or_limit": "Hasta el 5% del capital asegurado del contenido",
+        "waiting_period_days": null,
+        "conditions": [
+          "Solo aplicable en modalidad Completo",
+          "No se cubren documentos relacionados con actividad profesional o comercial, ni documentos con valor dinerario"
+        ]
+      },
+      {
+        "name": "Manitas hogar",
+        "category": "optional",
+        "description": "Servicio que proporciona ayuda profesional a domicilio para realizar trabajos de instalación, mantenimiento y adecuación del hogar. Incluye 1 servicio por anualidad. Solo incluido en la modalidad Completo.",
+        "covered_events": [
+          "Solicitud de servicios de bricolaje no urgentes en el hogar"
+        ],
+        "benefits": [
+          "Desplazamiento del profesional",
+          "3 primeras horas de mano de obra (hasta 6€ de pequeño material)",
+          "Garantía de 6 meses en trabajos realizados"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Solo aplicable en modalidad Completo",
+          "Solo 1 servicio por anualidad",
+          "Plazo máximo de 48 horas (excepto en núcleos <50.000 habitantes)",
+          "No se cubren trabajos no descritos, materiales a instalar, trabajos en exteriores, daños por siniestros, instalaciones que requieran modificación de cableado, persianas con mecanismos específicos, trabajos de albañilería puros, reparaciones de cerraduras de puertas interiores, daños por rozamientos, soldaduras metálicas, trabajos con medios especiales o relacionados con puertas de acceso al domicilio"
+        ]
+      },
+      {
+        "name": "Asistencia digital remota",
+        "category": "optional",
+        "description": "Servicio que permite al tomador/asegurado contactar con un experto informático para soporte técnico en hardware o software. Incluye copia de seguridad online, recuperación de datos, control parental y localización remota de dispositivos. Solo incluido en la modalidad Completo.",
+        "covered_events": [
+          "Solicitud de asistencia técnica en dispositivos informáticos"
+        ],
+        "benefits": [
+          "Asistencia técnica en hardware y software",
+          "Copia de seguridad online (1 intervención/año)",
+          "Recuperación de datos (hasta 4 dispositivos)",
+          "Control parental (bloqueo de contenidos inapropiados)",
+          "Localización remota de dispositivos móviles (1 terminal por servicio)"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Solo aplicable en modalidad Completo",
+          "Máximo 4 dispositivos por póliza",
+          "No se cubren reparaciones de hardware no relacionadas con siniestros cubiertos"
+        ]
+      },
+      {
+        "name": "Hurto en el interior de la edificación principal",
+        "category": "optional",
+        "description": "Cubre la sustracción o apoderamiento de bienes asegurados por terceros contra la voluntad del tomador/asegurado, sin empleo de fuerza en las cosas ni mediante actos de violencia o intimidación en las personas. Solo incluido en la modalidad Completo.",
+        "covered_events": [
+          "Hurto en el interior de la edificación principal"
+        ],
+        "benefits": [
+          "Indemnización por sustracción de bienes asegurados (hasta 1.500€ por siniestro)"
+        ],
+        "capital_or_limit": "Hasta 1.500€ por siniestro (con límite de 300€ para joyas, objetos de oro y plata, dinero, tarjetas, cheques y títulos valores)",
+        "waiting_period_days": null,
+        "conditions": [
+          "Solo aplicable en modalidad Completo",
+          "No se cubren bienes en exteriores, hurtos por negligencia del tomador, hurtos por personas dependientes del tomador, hurtos en edificaciones secundarias, hurtos por inquilinos o personas que convivan con él"
+        ]
+      },
+      {
+        "name": "Atraco fuera de la vivienda asegurada",
+        "category": "optional",
+        "description": "Cubre la sustracción o apoderamiento ilegítimo de bienes asegurados que se hallen en posesión del tomador/asegurado fuera de la vivienda, empleando violencia o intimidación directa sobre las personas. Requiere denuncia ante autoridad competente. Solo incluido en la modalidad Completo.",
+        "covered_events": [
+          "Atraco fuera de la vivienda asegurada con violencia o intimidación"
+        ],
+        "benefits": [
+          "Indemnización por sustracción de bienes (hasta 1.000€ por siniestro)"
+        ],
+        "capital_or_limit": "Hasta 1.000€ por siniestro (con límites específicos: contenido 600€, joyas 300€, dinero 300€, pérdidas patrimoniales por uso fraudulento de tarjetas 300€, gastos de reobtención de documentos 100€)",
+        "waiting_period_days": null,
+        "conditions": [
+          "Solo aplicable en modalidad Completo",
+          "Requiere denuncia ante autoridad competente con apreciación de violencia o intimidación",
+          "No se cubren hurtos, robos con fuerza en las cosas, móviles cubiertos por seguro específico, extravíos, siniestros por complicidad o negligencia del tomador"
+        ]
+      },
+      {
+        "name": "Actos vandálicos",
+        "category": "optional",
+        "description": "Cubre los daños materiales causados a los bienes asegurados por actos vandálicos o malintencionados cometidos por personas distintas al tomador/asegurado. Requiere denuncia ante autoridad competente. Solo incluido en la modalidad Completo.",
+        "covered_events": [
+          "Daños por actos vandálicos"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales directos en continente y contenido"
+        ],
+        "capital_or_limit": "Hasta el 100% del capital asegurado para continente y contenido",
+        "waiting_period_days": null,
+        "conditions": [
+          "Solo aplicable en modalidad Completo",
+          "Requiere denuncia ante autoridad competente con apreciación de violencia o intimidación",
+          "No se cubren daños por inquilinos, personas vinculadas contractualmente, hurto/robo/apropiación indebida, siniestros por complicidad o negligencia del tomador"
+        ]
+      },
+      {
+        "name": "Impactos de vehículos, árboles y postes",
+        "category": "optional",
+        "description": "Cubre los daños producidos por el impacto de vehículos, árboles o postes. Para la cobertura del contenido se requiere que el continente también resulte dañado por el mismo impacto. Solo incluido en la modalidad Completo.",
+        "covered_events": [
+          "Daños por impacto de vehículos, árboles o postes"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales directos en continente y contenido"
+        ],
+        "capital_or_limit": "Hasta el 100% del capital asegurado para continente y contenido",
+        "waiting_period_days": null,
+        "conditions": [
+          "Solo aplicable en modalidad Completo",
+          "No se cubren daños por vehículos u objetos propiedad o bajo control del tomador/asegurado o personas vinculadas"
+        ]
+      },
+      {
+        "name": "Reposición de llaves y cerraduras",
+        "category": "optional",
+        "description": "Cubre la reposición de llaves y cerraduras de urgencia cuando el tomador/asegurado no pueda acceder a la vivienda por robo, hurto, atraco o extravío. Solo incluido en la modalidad Completo.",
+        "covered_events": [
+          "Robo, hurto, atraco o extravío que impidan el acceso a la vivienda"
+        ],
+        "benefits": [
+          "Indemnización por gastos de reposición de llaves y cerraduras"
+        ],
+        "capital_or_limit": "Hasta 300€",
+        "waiting_period_days": null,
+        "conditions": [
+          "Solo aplicable en modalidad Completo"
+        ]
+      },
+      {
+        "name": "Deterioro de alimentos refrigerados",
+        "category": "optional",
+        "description": "Cubre el deterioro o pérdida de alimentos de consumo familiar depositados en frigoríficos o equipos de refrigeración como consecuencia de una avería o fallo en la red eléctrica o suministro público de energía eléctrica superior a 6 horas consecutivas. Solo incluido en la modalidad Completo.",
+        "covered_events": [
+          "Avería o fallo en red eléctrica/suministro público >6 horas consecutivas"
+        ],
+        "benefits": [
+          "Indemnización por deterioro de alimentos (hasta 150€ por siniestro y anualidad)"
+        ],
+        "capital_or_limit": "Hasta 150€ por siniestro y anualidad",
+        "waiting_period_days": null,
+        "conditions": [
+          "Solo aplicable en modalidad Completo",
+          "Requiere acreditación mediante factura de reparación o justificación documental de la empresa suministradora",
+          "Cobertura mediante seguro a primer riesgo"
+        ]
+      },
+      {
+        "name": "Daños a placas solares y paneles fotovoltaicos o colectores solares",
+        "category": "optional",
+        "description": "Extiende la cobertura del continente a los daños causados a placas y paneles fotovoltaicos o colectores solares instalados en la vivienda asegurada para uso privado. Solo incluido en la modalidad Completo.",
+        "covered_events": [
+          "Daños a placas solares, paneles fotovoltaicos o colectores solares"
+        ],
+        "benefits": [
+          "Indemnización por daños materiales directos"
+        ],
+        "capital_or_limit": "Hasta 6.000€ por siniestro y anualidad",
+        "waiting_period_days": null,
+        "conditions": [
+          "Solo aplicable en modalidad Completo",
+          "Solo para instalaciones de uso privado y particular"
+        ]
+      },
+      {
+        "name": "Daños estéticos",
+        "category": "optional",
+        "description": "Cubre los gastos necesarios para la recomposición estética de la estancia afectada por un siniestro cubierto, cuando no sea posible reparar con materiales de idénticas o similares características sin menoscabar la armonía inicial. Solo incluido en la modalidad Completo.",
+        "covered_events": [
+          "Siniestros cubiertos que afecten a la estética de la vivienda"
+        ],
+        "benefits": [
+          "Indemnización por gastos de recomposición estética (hasta 1.500€ por siniestro)"
+        ],
+        "capital_or_limit": "Hasta 1.500€ por siniestro",
+        "waiting_period_days": null,
+        "conditions": [
+          "Solo aplicable en modalidad Completo",
+          "Requiere factura justificativa de la reparación",
+          "No se cubren daños estéticos en contenido, elementos sanitarios, cristales, elementos con valor artístico, partes no interiores de la vivienda, daños preexistentes o defectos superficiales no derivados de siniestro"
+        ]
+      },
+      {
+        "name": "Instalación o reparación de electrodomésticos",
+        "category": "optional",
+        "description": "Cubre el desplazamiento de un profesional y hasta 3 horas de mano de obra para trabajos de instalación o reparación de electrodomésticos incluidos en la cobertura, siempre que impidan la utilización normal del aparato. Solo incluido en la modalidad Completo.",
+        "covered_events": [
+          "Averías en electrodomésticos que impidan su uso normal"
+        ],
+        "benefits": [
+          "Desplazamiento del profesional y hasta 3 horas de mano de obra"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Solo aplicable en modalidad Completo",
+          "Solo para electrodomésticos de gama blanca específicos (frigorífico, lavadora, lavavajillas, arcón congelador, campana extractora, placa vitrocerámica, placa de inducción, microondas, horno, secadora)",
+          "No se cubren piezas de electrodomésticos, reparaciones en aparatos <6 meses o >10 años, daños estéticos, tareas de conservación, transporte del electrodoméstico, defectos de fabricante o fallos de serie"
+        ]
+      },
+      {
+        "name": "Defensa Jurídica (Modalidad Completo)",
+        "category": "optional",
+        "description": "Amplía la cobertura de defensa jurídica con mayores límites y más servicios. Solo incluido en la modalidad Completo.",
+        "covered_events": [
+          "Procedimientos judiciales, administrativos o arbitrales derivados de la vida privada o particular"
+        ],
+        "benefits": [
+          "Gastos de defensa jurídica (hasta 3.000€ con profesionales de la red en modalidad Completo)",
+          "Honorarios de abogados y procuradores",
+          "Gastos y costas judiciales",
+          "Constitución de fianzas",
+          "Asesoramiento jurídico telefónico (24h para urgencias)",
+          "Reclamación de daños a terceros",
+          "Defensa penal (como peatón o aficionado)",
+          "Defensa en infracciones administrativas municipales",
+          "Contratos de servicios (médicos, viajes, enseñanza, limpieza, mudanzas, profesionales titulados)",
+          "Revisión y redacción de documentos escritos",
+          "Acceso a red de despachos con precios preferenciales",
+          "Impugnación del valor catastral",
+          "Contratos sobre cosas muebles",
+          "Defensa fiscal",
+          "Reclamaciones relacionadas con servicio doméstico"
+        ],
+        "capital_or_limit": "Hasta 3.000€ por póliza y anualidad (modalidad Completo)",
+        "waiting_period_days": 3,
+        "conditions": [
+          "Mínimo litigioso: 300€",
+          "No se cubren hechos derivados de actividad profesional, defensa penal por hechos deliberados, defensa fiscal en vía contencioso-administrativa"
+        ]
+      },
+      {
+        "name": "Responsabilidad Civil (Modalidad Completo)",
+        "category": "optional",
+        "description": "Amplía la cobertura de responsabilidad civil con mayores límites. Solo incluido en la modalidad Completo.",
+        "covered_events": [
+          "Daños involuntarios a terceros por responsabilidad civil extracontractual y no profesional"
+        ],
+        "benefits": [
+          "Indemnización por daños a terceros (hasta 200.000€ por siniestro)",
+          "Gastos de defensa jurídica (hasta 1.500€ con profesionales de libre elección)",
+          "Constitución de fianzas judiciales",
+          "Costas judiciales"
+        ],
+        "capital_or_limit": "Hasta 200.000€ por siniestro (modalidad Completo)",
+        "waiting_period_days": null,
+        "conditions": [
+          "No se cubren daños causados intencionadamente, responsabilidades derivadas de incumplimientos contractuales, actividades profesionales, conducción de vehículos, deportes profesionales, animales no domésticos, sanciones o multas, daños a familiares hasta tercer grado, actividades con seguro obligatorio, daños por actividades ilícitas, perjuicios no directos, daños a objetos de terceros en poder del tomador, polución o contaminación, reclamaciones por acciones en Internet, daños por obras sin licencia"
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "description": "Dolo o culpa grave del tomador/asegurado.",
+        "category": "General",
+        "legal_reference": "Artículo 5.a de Condiciones Limitativas y Artículo 5 de Condiciones Generales"
+      },
+      {
+        "description": "Vicio propio, defecto de construcción o montaje y/o mala conservación, deterioro gradual por uso o desgaste y falta de mantenimiento o mala reparación de la vivienda y los bienes asegurados.",
+        "category": "General",
+        "legal_reference": "Artículo 5.b de Condiciones Limitativas y Artículo 5 de Condiciones Generales"
+      },
+      {
+        "description": "Perjuicios y pérdidas indirectas de cualquier causa que se produzcan con ocasión del siniestro, salvo los expresamente amparados.",
+        "category": "General",
+        "legal_reference": "Artículo 5.c de Condiciones Limitativas y Artículo 5 de Condiciones Generales"
+      },
+      {
+        "description": "Existir otra póliza de seguro garantizando específicamente el acontecimiento ocurrido, salvo agotadas las citadas garantías específicas y con carácter complementario.",
+        "category": "General",
+        "legal_reference": "Artículo 5.d de Condiciones Limitativas y Artículo 5 de Condiciones Generales"
+      },
+      {
+        "description": "Siniestro producido durante el período de construcción o reforma integral de la vivienda y para viviendas deshabitadas (entendiendo como tal aquellas en las que se reside un período inferior a 15 días al año), salvo para las garantías de incendio, explosión y caída de rayo.",
+        "category": "General",
+        "legal_reference": "Artículo 5.e de Condiciones Limitativas y Artículo 5 de Condiciones Generales"
+      },
+      {
+        "description": "El contenido del inquilino de la vivienda, salvo que sea tomador/asegurado de la póliza.",
+        "category": "General",
+        "legal_reference": "Artículo 5.f de Condiciones Limitativas y Artículo 5 de Condiciones Generales"
+      },
+      {
+        "description": "Daños cuyo origen sea anterior a la fecha de efecto de la póliza, con independencia de la fecha de manifestación de los mismos.",
+        "category": "General",
+        "legal_reference": "Artículo 5.g de Condiciones Limitativas y Artículo 5 de Condiciones Generales"
+      },
+      {
+        "description": "Siniestros producidos por el uso, tenencia, transporte o almacenamiento de armas y/o explosivos de cualquier clase.",
+        "category": "General",
+        "legal_reference": "Artículo 5.h de Condiciones Limitativas y Artículo 5 de Condiciones Generales"
+      },
+      {
+        "description": "Reacción o radiación nuclear o contaminación radiactiva.",
+        "category": "General",
+        "legal_reference": "Artículo 5.i de Condiciones Limitativas y Artículo 5 de Condiciones Generales"
+      },
+      {
+        "description": "Guerra, conflictos armados, actuaciones de las Fuerzas Armadas o de las Fuerzas y Cuerpos de Seguridad incluso en tiempo de paz, terrorismo, motín o tumulto popular, reuniones, manifestaciones o huelgas.",
+        "category": "General",
+        "legal_reference": "Artículo 5.j de Condiciones Limitativas y Artículo 5 de Condiciones Generales"
+      },
+      {
+        "description": "Erupciones volcánicas, huracanes, trombas, terremotos, temblores de tierra, maremotos, embates del mar en las costas, inundaciones extraordinarias, hundimientos, desprendimientos, corrimientos o movimientos de tierra, asentamientos de la construcción o del terreno, así como cualquier fenómeno meteorológico de carácter extraordinario.",
+        "category": "General",
+        "legal_reference": "Artículo 5.k de Condiciones Limitativas y Artículo 5 de Condiciones Generales"
+      },
+      {
+        "description": "Cualquier acontecimiento que sea declarado Catastrófico o Calamidad Nacional, así como cualquiera de los riesgos cuya cobertura corresponda al Consorcio de Compensación de Seguros según las disposiciones vigentes en el momento del siniestro, aun cuando éste no admita la efectividad del derecho del tomador/asegurado por incumplimiento de alguna de las disposiciones legales que regulan su cobertura, o por haber sobrevenido el siniestro dentro del período de carencia que rige para este Organismo.",
+        "category": "General",
+        "legal_reference": "Artículo 5.l de Condiciones Limitativas y Artículo 5 de Condiciones Generales"
+      },
+      {
+        "description": "La Compañía no estará obligada a satisfacer prestación ni indemnización alguna cuando el pago de las mismas deba realizarse, directa o indirectamente, a favor de personas o entidades sujetas a sanciones, prohibiciones o restricciones conforme a la normativa aplicable.",
+        "category": "General",
+        "legal_reference": "Artículo 5.m de Condiciones Limitativas y Artículo 5 de Condiciones Generales"
+      },
+      {
+        "description": "Los daños producidos por la sola acción del calor, vapor, radiación o fuentes de calor, cuando no se produzca incendio.",
+        "category": "Específica a cobertura Incendio",
+        "legal_reference": "Artículo 3.1 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños producidos por la acción continuada del humo.",
+        "category": "Específica a cobertura Incendio",
+        "legal_reference": "Artículo 3.1 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños ocasionados a bombillas, lámparas o similares, a consecuencia de su propia explosión.",
+        "category": "Específica a cobertura Incendio",
+        "legal_reference": "Artículo 3.1 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Aquellos causados por aguas subterráneas o residuales y por filtraciones, inundaciones o reflujos en sótanos y plantas o pisos bajos.",
+        "category": "Específica a cobertura Fenómenos atmosféricos",
+        "legal_reference": "Artículo 3.2 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños producidos de forma paulatina.",
+        "category": "Específica a cobertura Fenómenos atmosféricos",
+        "legal_reference": "Artículo 3.2 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los que se produzcan cuando cualquier puerta, ventana o abertura haya quedado sin cerrar o cuyo cierre fuera defectuoso, ni cuando los bienes asegurados queden desprotegidos contra el elemento atmosférico causante del daño.",
+        "category": "Específica a cobertura Fenómenos atmosféricos",
+        "legal_reference": "Artículo 3.2 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "No es objeto de cobertura por la garantía de lluvia la reparación de la causa que ha permitido la filtración.",
+        "category": "Específica a cobertura Fenómenos atmosféricos",
+        "legal_reference": "Artículo 3.2 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños que sufran las plantas, árboles, césped (natural o artificial), otros elementos del jardín y en general, cualquier bien asegurado depositado al aire libre, aun cuando estén protegidos por materiales flexibles, lonas o plásticos, o se encuentren en el interior de construcciones abiertas.",
+        "category": "Específica a cobertura Fenómenos atmosféricos",
+        "legal_reference": "Artículo 3.2 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños causados por heladas.",
+        "category": "Específica a cobertura Fenómenos atmosféricos",
+        "legal_reference": "Artículo 3.2 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños que se deriven de defectos o falta de mantenimiento y conservación de los bienes asegurados, así como los debidos a condensación u oxidación.",
+        "category": "Específica a cobertura Fenómenos atmosféricos",
+        "legal_reference": "Artículo 3.2 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los que correspondan a riesgos cubiertos y amparados por el Consorcio de Compensación de Seguro.",
+        "category": "Específica a cobertura Fenómenos atmosféricos",
+        "legal_reference": "Artículo 3.2 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los gastos de retirada de árboles caídos a consecuencia del viento, salvo que en su caída hayan ocasionado daños a elementos de la vivienda y, para su reparación, sea obligada la retirada del árbol.",
+        "category": "Específica a cobertura Fenómenos atmosféricos",
+        "legal_reference": "Artículo 3.2 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "En caso de verificarse el mal estado de conservación de las conducciones y/o deterioro o corrosión generalizada de las mismas, de producirse siniestros posteriores y no haberse efectuado las reparaciones necesarias, la Compañía no se hará cargo de las obligaciones que para ella se derivan de esta garantía.",
+        "category": "Específica a cobertura Daños por agua de instalaciones",
+        "legal_reference": "Artículo 3.3 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños causados por humedades, condensaciones, aguas subterráneas y reflujos de desagües.",
+        "category": "Específica a cobertura Daños por agua de instalaciones",
+        "legal_reference": "Artículo 3.3 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños producidos por el desbordamiento o rotura de presas y diques de contención.",
+        "category": "Específica a cobertura Daños por agua de instalaciones",
+        "legal_reference": "Artículo 3.3 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños producidos por escapes, desbordamientos, roturas o atascos de arquetas, fosas sépticas, alcantarillas, sumideros, redes de riego y canalizaciones subterráneas de agua.",
+        "category": "Específica a cobertura Daños por agua de instalaciones",
+        "legal_reference": "Artículo 3.3 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños propios producidos por aguas provenientes de recipientes portátiles, acuarios, piscinas o estanques y sus instalaciones.",
+        "category": "Específica a cobertura Daños por agua de instalaciones",
+        "legal_reference": "Artículo 3.3 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los gastos de desatasco y otras labores de limpieza, reparación y sustitución derivadas del mantenimiento de las instalaciones.",
+        "category": "Específica a cobertura Daños por agua de instalaciones",
+        "legal_reference": "Artículo 3.3 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Las reparaciones, ajustes o roturas de grifos, llaves de paso, electrodomésticos, aparatos sanitarios, calderas, calentadores, acumuladores, radiadores, equipos de aire acondicionado y elementos o aparatos similares conectados a instalaciones fijas.",
+        "category": "Específica a cobertura Daños por agua de instalaciones",
+        "legal_reference": "Artículo 3.3 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños producidos por conducciones subterráneas que discurran por jardines.",
+        "category": "Específica a cobertura Daños por agua de instalaciones",
+        "legal_reference": "Artículo 3.3 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños causados cuando el siniestro se deba a la corrosión generalizada o desgaste notorio de las instalaciones.",
+        "category": "Específica a cobertura Daños por agua de instalaciones",
+        "legal_reference": "Artículo 3.3 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "El consumo excesivo de agua debido a la avería.",
+        "category": "Específica a cobertura Daños por agua de instalaciones",
+        "legal_reference": "Artículo 3.3 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "La reparación de tuberías, conducciones o depósitos dañados por congelación.",
+        "category": "Específica a cobertura Daños por agua de instalaciones",
+        "legal_reference": "Artículo 3.3 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños debidos a fallos de manejo o imputables a causas inherentes al funcionamiento de los bienes.",
+        "category": "Específica a cobertura Daños eléctricos",
+        "legal_reference": "Artículo 3.4 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños cubiertos por la garantía legal o contractual del fabricante o proveedor.",
+        "category": "Específica a cobertura Daños eléctricos",
+        "legal_reference": "Artículo 3.4 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Las bombillas, lámparas y apliques de cualquier tipo, tubos, válvulas electrónicas y aparatos de alumbrado.",
+        "category": "Específica a cobertura Daños eléctricos",
+        "legal_reference": "Artículo 3.4 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Las operaciones de mantenimiento y/o reparaciones cuyo origen no sea un daño eléctrico.",
+        "category": "Específica a cobertura Daños eléctricos",
+        "legal_reference": "Artículo 3.4 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños debidos al desgaste por el uso, avería, rotura o al propio funcionamiento mecánico del objeto, así como la pérdida de información o de parámetros de configuración de aparatos afectados.",
+        "category": "Específica a cobertura Daños eléctricos",
+        "legal_reference": "Artículo 3.4 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Si se asegura el contenido, los daños producidos en aparatos eléctricos que tengan una antigüedad superior a 5 años.",
+        "category": "Específica a cobertura Daños eléctricos",
+        "legal_reference": "Artículo 3.4 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los bienes que tengan un valor artístico.",
+        "category": "Específica a cobertura Roturas (Continente)",
+        "legal_reference": "Artículo 3.6 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los bienes que no formen parte fija de la vivienda o estén situados en el exterior.",
+        "category": "Específica a cobertura Roturas (Continente)",
+        "legal_reference": "Artículo 3.6 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Las roturas producidas por un vicio de colocación o las producidas durante una reforma, reparación, pintura y trabajos de preparación o realización de una mudanza.",
+        "category": "Específica a cobertura Roturas (Continente)",
+        "legal_reference": "Artículo 3.6 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los efectos de rayaduras, raspaduras, desconchados y otras causas que originen deterioros o defectos estéticos en superficies y azogados.",
+        "category": "Específica a cobertura Roturas (Continente)",
+        "legal_reference": "Artículo 3.6 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Pérdida o menoscabo de la armonía estética preexistente.",
+        "category": "Específica a cobertura Roturas (Continente)",
+        "legal_reference": "Artículo 3.6 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los elementos sanitarios de material distinto de loza, fibra de vidrio o cristal.",
+        "category": "Específica a cobertura Roturas (Elementos sanitarios - Continente)",
+        "legal_reference": "Artículo 3.6 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Roturas resultantes de un vicio de colocación.",
+        "category": "Específica a cobertura Roturas (Elementos sanitarios - Continente)",
+        "legal_reference": "Artículo 3.6 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Las rayaduras, raspaduras, desconchados y otras causas que originen deterioros o defectos estéticos en superficies y azogados.",
+        "category": "Específica a cobertura Roturas (Elementos sanitarios - Continente)",
+        "legal_reference": "Artículo 3.6 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Griferías.",
+        "category": "Específica a cobertura Roturas (Elementos sanitarios - Continente)",
+        "legal_reference": "Artículo 3.6 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Pérdida o menoscabo de la armonía estética preexistente.",
+        "category": "Específica a cobertura Roturas (Elementos sanitarios - Continente)",
+        "legal_reference": "Artículo 3.6 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los aparatos de imagen y/o sonido.",
+        "category": "Específica a cobertura Roturas (Contenido)",
+        "legal_reference": "Artículo 3.6 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los efectos de rayaduras, desconchados y otras causas que originen deterioros o defectos estéticos en superficies y azogados.",
+        "category": "Específica a cobertura Roturas (Contenido)",
+        "legal_reference": "Artículo 3.6 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los objetos de valor artístico.",
+        "category": "Específica a cobertura Roturas (Contenido)",
+        "legal_reference": "Artículo 3.6 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los acuarios y peceras.",
+        "category": "Específica a cobertura Roturas (Contenido)",
+        "legal_reference": "Artículo 3.6 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Muebles fabricados enteramente de metacrilato.",
+        "category": "Específica a cobertura Roturas (Contenido)",
+        "legal_reference": "Artículo 3.6 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Pérdida o menoscabo de la armonía estética preexistente.",
+        "category": "Específica a cobertura Roturas (Contenido)",
+        "legal_reference": "Artículo 3.6 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los cristales de electrodomésticos y chimeneas.",
+        "category": "Específica a cobertura Roturas (Contenido)",
+        "legal_reference": "Artículo 3.6 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "La rotura de marcos, molduras, objetos decorativos, lámparas, cristalerías, vajillas y menaje en general.",
+        "category": "Específica a cobertura Roturas (Contenido)",
+        "legal_reference": "Artículo 3.6 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "La rotura de lentes y sus monturas.",
+        "category": "Específica a cobertura Roturas (Contenido)",
+        "legal_reference": "Artículo 3.6 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los mecanismos de funcionamiento salvo que éstos sean inseparables de la placa de vitrocerámica o de inducción.",
+        "category": "Específica a cobertura Roturas (Placas vitrocerámicas - Contenido)",
+        "legal_reference": "Artículo 3.6 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "La avería propia de la placa vitrocerámica o de inducción.",
+        "category": "Específica a cobertura Roturas (Placas vitrocerámicas - Contenido)",
+        "legal_reference": "Artículo 3.6 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños causados intencionadamente por el tomador/asegurado, así como los derivados de su participación en apuestas, desafíos, riñas y actos delictivos.",
+        "category": "Específica a cobertura Responsabilidad Civil",
+        "legal_reference": "Artículo 3.7 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Las responsabilidades derivadas de incumplimientos de obligaciones contractuales.",
+        "category": "Específica a cobertura Responsabilidad Civil",
+        "legal_reference": "Artículo 3.7 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Las responsabilidades que resulten de la práctica de cualquier actividad profesional, industrial, comercial, laboral o como representante de una asociación.",
+        "category": "Específica a cobertura Responsabilidad Civil",
+        "legal_reference": "Artículo 3.7 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Las responsabilidades derivadas de la conducción de vehículos, embarcaciones o aeronaves de cualquier índole que requieran un permiso o licencia administrativos.",
+        "category": "Específica a cobertura Responsabilidad Civil",
+        "legal_reference": "Artículo 3.7 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Las responsabilidades que se deriven de actividades que deban estar cubiertas por un seguro obligatorio.",
+        "category": "Específica a cobertura Responsabilidad Civil",
+        "legal_reference": "Artículo 3.7 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Las responsabilidades que resulten de deportes realizados como profesional o participando en competiciones deportivas federadas o en competiciones organizadas con carácter regular por entidades públicas o privadas.",
+        "category": "Específica a cobertura Responsabilidad Civil",
+        "legal_reference": "Artículo 3.7 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Las responsabilidades que resulten, incluso como aficionado, de la práctica del boxeo, artes marciales, deportes aeronáuticos, el empleo de vehículos a motor y la práctica de la caza.",
+        "category": "Específica a cobertura Responsabilidad Civil",
+        "legal_reference": "Artículo 3.7 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños causados por animales no domésticos. En este sentido se consideran domésticos exclusivamente los perros, gatos, aves y roedores enjaulados, peces y tortugas.",
+        "category": "Específica a cobertura Responsabilidad Civil",
+        "legal_reference": "Artículo 3.7 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños causados por animales domésticos que sean potencialmente peligrosos y/o que conforme con la normativa vigente requieran que sus dueños dispongan de licencia administrativa y/o un seguro de responsabilidad civil obligatorio.",
+        "category": "Específica a cobertura Responsabilidad Civil",
+        "legal_reference": "Artículo 3.7 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "El pago de sanciones o multas, así como las consecuencias de su impago.",
+        "category": "Específica a cobertura Responsabilidad Civil",
+        "legal_reference": "Artículo 3.7 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Las responsabilidades civiles descritas en el apartado 3.7.2 frente a familiares, hasta el tercer grado de parentesco por afinidad o consanguinidad del tomador/asegurado.",
+        "category": "Específica a cobertura Responsabilidad Civil",
+        "legal_reference": "Artículo 3.7 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños derivados de actividades para las que la ley obligue a la contratación de un seguro específico de responsabilidad civil.",
+        "category": "Específica a cobertura Responsabilidad Civil",
+        "legal_reference": "Artículo 3.7 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños derivados de una actividad ilícita del tomador/asegurado o de la vulneración de una norma jurídica (incluida la normativa municipal).",
+        "category": "Específica a cobertura Responsabilidad Civil",
+        "legal_reference": "Artículo 3.7 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los perjuicios que no sean consecuencia directa de los daños garantizados.",
+        "category": "Específica a cobertura Responsabilidad Civil",
+        "legal_reference": "Artículo 3.7 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Las responsabilidades que resulten de daños ocasionados a objetos propiedad de terceros, que por cualquier razón se hallen en poder del tomador/asegurado o de personas de las que deba responder legalmente.",
+        "category": "Específica a cobertura Responsabilidad Civil",
+        "legal_reference": "Artículo 3.7 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "La polución o contaminación del agua y del aire.",
+        "category": "Específica a cobertura Responsabilidad Civil",
+        "legal_reference": "Artículo 3.7 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Reclamaciones de daños y perjuicios de terceras personas, que se deriven de cualquier acción realizada por el tomador/asegurado en Internet.",
+        "category": "Específica a cobertura Responsabilidad Civil",
+        "legal_reference": "Artículo 3.7 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "La responsabilidad derivada de daños ocasionados por la realización de obras de modificación, transformación o ampliación del inmueble que requieran licencia y sean realizadas por terceros a cambio de una remuneración.",
+        "category": "Específica a cobertura Responsabilidad Civil",
+        "legal_reference": "Artículo 3.7 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los robos realizados fuera de la vivienda asegurada.",
+        "category": "Específica a cobertura Robo y daños por robo",
+        "legal_reference": "Artículo 3.11 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los hurtos.",
+        "category": "Específica a cobertura Robo y daños por robo",
+        "legal_reference": "Artículo 3.11 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "La apropiación indebida. Se entiende por apropiación indebida el apoderamiento por terceros de bienes asegurados que hayan recibido en depósito, comisión o administración, o por otro título que produzca obligación de entregarlos o devolverlos.",
+        "category": "Específica a cobertura Robo y daños por robo",
+        "legal_reference": "Artículo 3.11 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los robos en los que concurra negligencia del tomador/asegurado.",
+        "category": "Específica a cobertura Robo y daños por robo",
+        "legal_reference": "Artículo 3.11 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los robos de los que sean autores o cómplices personas que dependan del tomador/asegurado, como por ejemplo el personal doméstico.",
+        "category": "Específica a cobertura Robo y daños por robo",
+        "legal_reference": "Artículo 3.11 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Joyas y objetos de oro y plata, equipos profesionales, mobiliario especial, dinero efectivo, tarjetas, cheques y títulos valores, que se encuentren en edificaciones secundarias y/o anexas.",
+        "category": "Específica a cobertura Robo y daños por robo",
+        "legal_reference": "Artículo 3.11 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "El contenido situado en el jardín, terrazas, patios, porches o similares de la vivienda asegurada.",
+        "category": "Específica a cobertura Robo y daños por robo",
+        "legal_reference": "Artículo 3.11 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Bienes que se encuentren en el exterior de la edificación principal.",
+        "category": "Específica a cobertura Hurto en el interior de la edificación principal",
+        "legal_reference": "Artículo 3.12 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los causados por negligencia del tomador/asegurado.",
+        "category": "Específica a cobertura Hurto en el interior de la edificación principal",
+        "legal_reference": "Artículo 3.12 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los siniestros en los que sean autores o cómplices personas que dependan del tomador/asegurado, como por ejemplo el personal doméstico.",
+        "category": "Específica a cobertura Hurto en el interior de la edificación principal",
+        "legal_reference": "Artículo 3.12 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Hurtos de bienes que se encuentren en edificaciones secundarias y/o anexas.",
+        "category": "Específica a cobertura Hurto en el interior de la edificación principal",
+        "legal_reference": "Artículo 3.12 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los siniestros ocasionados por el inquilino y las personas que con él convivan o de él dependan, en caso de viviendas en régimen de alquiler.",
+        "category": "Específica a cobertura Hurto en el interior de la edificación principal",
+        "legal_reference": "Artículo 3.12 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "El mero extravío o pérdida.",
+        "category": "Específica a cobertura Atraco fuera de la vivienda asegurada",
+        "legal_reference": "Artículo 3.13 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Hurto y robo fuera de la vivienda empleando fuerza en las cosas.",
+        "category": "Específica a cobertura Atraco fuera de la vivienda asegurada",
+        "legal_reference": "Artículo 3.13 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Móviles cubiertos por un seguro específico que garantice este suceso, los no identificados correctamente en la denuncia a las autoridades y aquéllos de los que no se acredite la baja o bloqueo del IMEI.",
+        "category": "Específica a cobertura Atraco fuera de la vivienda asegurada",
+        "legal_reference": "Artículo 3.13 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los siniestros provocados o facilitados por complicidad o negligencia del tomador/asegurado.",
+        "category": "Específica a cobertura Atraco fuera de la vivienda asegurada",
+        "legal_reference": "Artículo 3.13 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños causados por inquilinos u ocupantes (legales o ilegales) de la vivienda.",
+        "category": "Específica a cobertura Actos vandálicos",
+        "legal_reference": "Artículo 3.14 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños causados por personas vinculadas contractualmente al tomador/asegurado.",
+        "category": "Específica a cobertura Actos vandálicos",
+        "legal_reference": "Artículo 3.14 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Las pérdidas por hurto, robo o apropiación indebida.",
+        "category": "Específica a cobertura Actos vandálicos",
+        "legal_reference": "Artículo 3.14 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los siniestros provocados o facilitados por complicidad o negligencia del tomador/asegurado.",
+        "category": "Específica a cobertura Actos vandálicos",
+        "legal_reference": "Artículo 3.14 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños causados por vehículos u objetos que sean propiedad o estén en poder o bajo control del tomador/asegurado o de las personas que dependan, convivan o mantengan cualquier tipo de relación contractual con alguno de ellos.",
+        "category": "Específica a cobertura Impactos de vehículos, árboles y postes",
+        "legal_reference": "Artículo 3.15 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Documentos que guarden relación con la actividad profesional o comercial del tomador/asegurado.",
+        "category": "Específica a cobertura Gastos por reposición de documentos",
+        "legal_reference": "Artículo 3.5.7 de Condiciones Generales"
+      },
+      {
+        "description": "La reposición de documentos que tengan valor dinerario.",
+        "category": "Específica a cobertura Gastos por reposición de documentos",
+        "legal_reference": "Artículo 3.5.7 de Condiciones Generales"
+      },
+      {
+        "description": "Los gastos de alquiler cuando no se trate de la vivienda habitual del tomador/asegurado.",
+        "category": "Específica a cobertura Gastos por inhabitabilidad de la vivienda (Gastos de alquiler)",
+        "legal_reference": "Artículo 3.5.5 de Condiciones Generales"
+      },
+      {
+        "description": "Viviendas en las que, manifestándose estar habitadas, no sea posible acreditar documentalmente su arrendamiento.",
+        "category": "Específica a cobertura Gastos por inhabitabilidad de la vivienda (Pérdida de alquileres)",
+        "legal_reference": "Artículo 3.5.5 de Condiciones Generales"
+      },
+      {
+        "description": "La reparación de averías propias de mecanismos tales como enchufes, conductores, interruptores, etc.",
+        "category": "Específica a cobertura Asistencia en el hogar (Servicios de carácter urgente)",
+        "legal_reference": "Artículo 3.8 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "La reparación de averías propias de elementos de iluminación tales como lámparas, bombillas, fluorescentes, etc.",
+        "category": "Específica a cobertura Asistencia en el hogar (Servicios de carácter urgente)",
+        "legal_reference": "Artículo 3.8 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "La reparación de las averías propias de aparatos de calefacción, electrodomésticos y, en general, cualquier avería propia de un aparato que funcione por suministro eléctrico.",
+        "category": "Específica a cobertura Asistencia en el hogar (Servicios de carácter urgente)",
+        "legal_reference": "Artículo 3.8 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "La reparación de averías propias de mecanismos tales como enchufes, conductores, interruptores, etc.",
+        "category": "Específica a cobertura Envío de profesionales a solicitud del tomador/asegurado",
+        "legal_reference": "Artículo 3.8 de Condiciones Generales"
+      },
+      {
+        "description": "La reparación de averías propias de elementos de iluminación tales como lámparas, bombillas, fluorescentes, etc.",
+        "category": "Específica a cobertura Envío de profesionales a solicitud del tomador/asegurado",
+        "legal_reference": "Artículo 3.8 de Condiciones Generales"
+      },
+      {
+        "description": "La reparación de las averías propias de aparatos de calefacción, electrodomésticos y, en general, cualquier avería propia de un aparato que funcione por suministro eléctrico.",
+        "category": "Específica a cobertura Envío de profesionales a solicitud del tomador/asegurado",
+        "legal_reference": "Artículo 3.8 de Condiciones Generales"
+      },
+      {
+        "description": "Cualquier trabajo/servicio que no se encuentre descrito en el listado de trabajos por tipología de gremios incluido en el artículo 3.9. de las Condiciones Generales.",
+        "category": "Específica a cobertura Manitas hogar",
+        "legal_reference": "Artículo 3.9 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los materiales a instalar o sustituir.",
+        "category": "Específica a cobertura Manitas hogar",
+        "legal_reference": "Artículo 3.9 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Cualquier trabajo/servicio que no se realice en el interior de la vivienda.",
+        "category": "Específica a cobertura Manitas hogar",
+        "legal_reference": "Artículo 3.9 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños como consecuencia de un siniestro, tanto cubierto como no cubierto por la póliza.",
+        "category": "Específica a cobertura Manitas hogar",
+        "legal_reference": "Artículo 3.9 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Instalación de lámparas, apliques o plafones que precisen realizar nuevo punto de luz.",
+        "category": "Específica a cobertura Manitas hogar",
+        "legal_reference": "Artículo 3.9 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Instalación de halógenos.",
+        "category": "Específica a cobertura Manitas hogar",
+        "legal_reference": "Artículo 3.9 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Cambio de enchufes, clavijas e interruptores que precisen manipulación de cableado eléctrico.",
+        "category": "Específica a cobertura Manitas hogar",
+        "legal_reference": "Artículo 3.9 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Instalación de enchufe de vitrocerámica.",
+        "category": "Específica a cobertura Manitas hogar",
+        "legal_reference": "Artículo 3.9 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Reparación de persianas con mecanismo de cinta, manivela o eléctrica, empotradas en cajón y persianas metálicas.",
+        "category": "Específica a cobertura Manitas hogar",
+        "legal_reference": "Artículo 3.9 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Instalación de zócalos.",
+        "category": "Específica a cobertura Manitas hogar",
+        "legal_reference": "Artículo 3.9 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Instalación o cambio de cristales.",
+        "category": "Específica a cobertura Manitas hogar",
+        "legal_reference": "Artículo 3.9 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Trabajos puros de albañilería como dar lechadas o tapado de cala.",
+        "category": "Específica a cobertura Manitas hogar",
+        "legal_reference": "Artículo 3.9 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Cualquier reparación de cerraduras de puertas interiores.",
+        "category": "Específica a cobertura Manitas hogar",
+        "legal_reference": "Artículo 3.9 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Daños producidos por rozamientos en ventanas o puertas.",
+        "category": "Específica a cobertura Manitas hogar",
+        "legal_reference": "Artículo 3.9 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Limpieza de filtros y desagües de cualquier tipo de electrodomésticos (incluido aire acondicionado).",
+        "category": "Específica a cobertura Manitas hogar",
+        "legal_reference": "Artículo 3.9 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Soldaduras metálicas.",
+        "category": "Específica a cobertura Manitas hogar",
+        "legal_reference": "Artículo 3.9 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Trabajos que requieran medios especiales para su realización tales como arneses, andamios o similar.",
+        "category": "Específica a cobertura Manitas hogar",
+        "legal_reference": "Artículo 3.9 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Todo lo relacionado con puertas de acceso al domicilio (cerraduras, pestillos, cierres, manillas).",
+        "category": "Específica a cobertura Manitas hogar",
+        "legal_reference": "Artículo 3.9 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "No incluir el mecanismo de cambio de cisterna.",
+        "category": "Específica a cobertura Manitas hogar",
+        "legal_reference": "Artículo 3.9 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños estéticos sobre el contenido.",
+        "category": "Específica a cobertura Daños estéticos",
+        "legal_reference": "Artículo 3.19 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Cualquier elemento sanitario, cristales, lunas, espejos, armarios empotrados, marcos y puertas de paso a las distintas dependencias de la vivienda visibles desde pasillos, recibidores o distribuidores, murales, encimeras o cualquier otro elemento decorativo con valor artístico.",
+        "category": "Específica a cobertura Daños estéticos",
+        "legal_reference": "Artículo 3.19 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Daños a partes no interiores de la vivienda, tales como: patios, terrazas, porches, fachadas, muros u otros elementos similares.",
+        "category": "Específica a cobertura Daños estéticos",
+        "legal_reference": "Artículo 3.19 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los gastos derivados de la recomposición estética, cuando la coherencia estética de la estancia afectada no existiera con anterioridad al siniestro.",
+        "category": "Específica a cobertura Daños estéticos",
+        "legal_reference": "Artículo 3.19 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños estéticos tales como rayaduras, roces, manchas, desconchados, decoloraciones u otros deterioros de carácter superficial, cuando no sean consecuencia directa de un siniestro cubierto por la póliza.",
+        "category": "Específica a cobertura Daños estéticos",
+        "legal_reference": "Artículo 3.19 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Las piezas de los electrodomésticos, que deberán ser costeadas por el tomador/asegurado.",
+        "category": "Específica a cobertura Instalación o reparación de electrodomésticos",
+        "legal_reference": "Artículo 3.20 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Las reparaciones en los electrodomésticos cubiertos que tengan una antigüedad inferior a 6 meses, o superior a 10 años.",
+        "category": "Específica a cobertura Instalación o reparación de electrodomésticos",
+        "legal_reference": "Artículo 3.20 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Los daños estéticos, corrosión y/u oxidación ya sean causados por el normal uso y/o desgaste de electrodomésticos o acelerados por circunstancias ambientales no propicias.",
+        "category": "Específica a cobertura Instalación o reparación de electrodomésticos",
+        "legal_reference": "Artículo 3.20 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Las tareas de conservación, limpieza, desatasco, eliminación de cuerpos extraños, desincrustaciones y obstrucciones, puesta a punto o recalibrados debido al uso.",
+        "category": "Específica a cobertura Instalación o reparación de electrodomésticos",
+        "legal_reference": "Artículo 3.20 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "El transporte del electrodoméstico al servicio técnico especializado.",
+        "category": "Específica a cobertura Instalación o reparación de electrodomésticos",
+        "legal_reference": "Artículo 3.20 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Defectos reconocidos o aceptados por el fabricante y fallos de serie y reclamaciones de pérdida de utilidad del aparato debidas a la falta de piezas de recambio del fabricante. Las tareas de cambio de elementos desgastables o deteriorables por el normal uso como lámparas, cápsulas, cabezas lectoras o reproductoras, burletes, gomas de puerta o de acometida o desagüe, mangueras de aspirador, tubos a la intemperie, etc.",
+        "category": "Específica a cobertura Instalación o reparación de electrodomésticos",
+        "legal_reference": "Artículo 3.20 de Condiciones Limitativas y Condiciones Generales"
+      },
+      {
+        "description": "Hechos deliberadamente causados por el tomador/asegurado según sentencia judicial firme.",
+        "category": "Específica a cobertura Defensa Jurídica",
+        "legal_reference": "Artículo 4 de Condiciones Generales"
+      },
+      {
+        "description": "Defensa penal como miembro de Junta de Copropietarios.",
+        "category": "Específica a cobertura Defensa Jurídica",
+        "legal_reference": "Artículo 4.7 de Condiciones Generales"
+      },
+      {
+        "description": "Defensa y reclamación intereses frente a la Comunidad de Propietarios.",
+        "category": "Específica a cobertura Defensa Jurídica",
+        "legal_reference": "Artículo 4.7 de Condiciones Generales"
+      },
+      {
+        "description": "Como inquilino: conflictos derivados del contrato de alquiler (excepto por impago de renta). No quedan cubiertos por esta garantía los juicios de desahucio por falta de pago.",
+        "category": "Específica a cobertura Defensa Jurídica",
+        "legal_reference": "Artículo 4.7 de Condiciones Generales"
+      },
+      {
+        "description": "Defensa de la responsabilidad penal del tomador/asegurado con motivo de residir en la vivienda.",
+        "category": "Específica a cobertura Defensa Jurídica",
+        "legal_reference": "Artículo 4.7 de Condiciones Generales"
+      },
+      {
+        "description": "Defensa en infracciones administrativas municipales relacionadas con la vivienda. Queda excluida la vía contencioso-administrativa.",
+        "category": "Específica a cobertura Defensa Jurídica",
+        "legal_reference": "Artículo 4.7 de Condiciones Generales"
+      },
+      {
+        "description": "Defensa fiscal. Queda excluida la vía contencioso-administrativa.",
+        "category": "Específica a cobertura Defensa Jurídica",
+        "legal_reference": "Artículo 4.7 de Condiciones Generales"
+      }
+    ],
+    "limits_and_restrictions": [
+      {
+        "coverage_name": "Fenómenos atmosféricos",
+        "limit_type": "condiciones_meteorologicas",
+        "limit_value": "Lluvia: >40 litros/m²/hora; Viento: >80 km/h; Inundación: desbordamiento de lagos sin salida natural o cursos artificiales",
+        "conditions": "Las mediciones deben estar acreditadas mediante certificado del Centro Meteorológico zonal o medio de prueba útil equivalente."
+      },
+      {
+        "coverage_name": "Daños por agua de instalaciones",
+        "limit_type": "gastos_localizacion_reparacion",
+        "limit_value": "300€ por siniestro",
+        "conditions": "Solo aplicable en casos de mal estado de conservación de conducciones o fugas no visibles en instalaciones no vistas."
+      },
+      {
+        "coverage_name": "Robo y daños por robo (Joyas y objetos de oro y plata en vivienda no habitual)",
+        "limit_type": "capital_por_siniestro",
+        "limit_value": "600€",
+        "conditions": "Solo aplicable si la vivienda asegurada es la vivienda no habitual del tomador/asegurado."
+      },
+      {
+        "coverage_name": "Robo y daños por robo (Contenido en edificaciones secundarias)",
+        "limit_type": "capital_por_siniestro",
+        "limit_value": "3.000€",
+        "conditions": "No están cubiertas joyas, objetos de oro y plata, equipos profesionales, mobiliario especial, dinero, tarjetas, cheques y títulos valores en edificaciones secundarias."
+      },
+      {
+        "coverage_name": "Hurto en el interior de la edificación principal (Joyas, objetos de oro y plata, dinero, tarjetas, cheques y títulos valores)",
+        "limit_type": "capital_por_siniestro",
+        "limit_value": "300€",
+        "conditions": "Límite conjunto para estos bienes."
+      },
+      {
+        "coverage_name": "Atraco fuera de la vivienda asegurada (Contenido)",
+        "limit_type": "capital_por_siniestro",
+        "limit_value": "600€",
+        "conditions": "Límite conjunto para contenido."
+      },
+      {
+        "coverage_name": "Atraco fuera de la vivienda asegurada (Joyas y objetos de oro y plata)",
+        "limit_type": "capital_por_siniestro",
+        "limit_value": "300€",
+        "conditions": "Límite conjunto para joyas y objetos de oro y plata."
+      },
+      {
+        "coverage_name": "Atraco fuera de la vivienda asegurada (Dinero en efectivo)",
+        "limit_type": "capital_por_siniestro",
+        "limit_value": "300€",
+        "conditions": "Límite conjunto para dinero en efectivo."
+      },
+      {
+        "coverage_name": "Atraco fuera de la vivienda asegurada (Pérdidas patrimoniales por uso fraudulento de tarjetas)",
+        "limit_type": "capital_por_siniestro",
+        "limit_value": "300€",
+        "conditions": "Período indemnizable: 48 horas antes y 48 horas después de la comunicación de la sustracción a la entidad bancaria."
+      },
+      {
+        "coverage_name": "Atraco fuera de la vivienda asegurada (Gastos de reobtención de documentos)",
+        "limit_type": "capital_por_siniestro",
+        "limit_value": "100€",
+        "conditions": "Solo para documentos personales como DNI, pasaporte, permiso de conducir."
+      },
+      {
+        "coverage_name": "Gastos por inhabitabilidad de la vivienda (Gastos de alquiler)",
+        "limit_type": "plazo_indemnizable",
+        "limit_value": "12 meses",
+        "conditions": "Solo aplicable en modalidad Completo y para vivienda habitual."
+      },
+      {
+        "coverage_name": "Gastos por inhabitabilidad de la vivienda (Pérdida de alquileres)",
+        "limit_type": "plazo_indemnizable",
+        "limit_value": "12 meses",
+        "conditions": "Solo aplicable en modalidad Completo y para vivienda con arrendamiento documentado."
+      },
+      {
+        "coverage_name": "Gastos por mudanza y guardamuebles",
+        "limit_type": "plazo_indemnizable",
+        "limit_value": "6 meses",
+        "conditions": "Solo aplicable en modalidad Completo."
+      },
+      {
+        "coverage_name": "Gastos por reposición de documentos",
+        "limit_type": "porcentaje_capital",
+        "limit_value": "5% del capital asegurado del contenido",
+        "conditions": "Solo aplicable en modalidad Completo."
+      },
+      {
+        "coverage_name": "Roturas (Continente y Contenido)",
+        "limit_type": "porcentaje_capital",
+        "limit_value": "10% del capital asegurado",
+        "conditions": "Incluye gastos de transporte y colocación de los objetos dañados."
+      },
+      {
+        "coverage_name": "Responsabilidad Civil",
+        "limit_type": "capital_por_siniestro",
+        "limit_value": "100.000€ (Básico) / 200.000€ (Completo)",
+        "conditions": "Solo para daños involuntarios a terceros por responsabilidad civil extracontractual y no profesional."
+      },
+      {
+        "coverage_name": "Defensa Jurídica",
+        "limit_type": "capital_por_poliza_anualidad",
+        "limit_value": "1.500€ (Básico) / 3.000€ (Completo)",
+        "conditions": "Solo para hechos derivados de la vida privada o particular del tomador/asegurado."
+      },
+      {
+        "coverage_name": "Defensa Jurídica (con profesionales de libre elección)",
+        "limit_type": "capital_por_poliza_anualidad",
+        "limit_value": "750€ (Básico) / 1.500€ (Completo)",
+        "conditions": "Solo para hechos derivados de la vida privada o particular del tomador/asegurado."
+      },
+      {
+        "coverage_name": "Deterioro de alimentos refrigerados",
+        "limit_type": "capital_por_siniestro_anualidad",
+        "limit_value": "150€",
+        "conditions": "Solo aplicable en modalidad Completo y para alimentos de consumo familiar."
+      },
+      {
+        "coverage_name": "Daños a placas solares y paneles fotovoltaicos o colectores solares",
+        "limit_type": "capital_por_siniestro_anualidad",
+        "limit_value": "6.000€",
+        "conditions": "Solo aplicable en modalidad Completo y para instalaciones de uso privado."
+      },
+      {
+        "coverage_name": "Daños estéticos",
+        "limit_type": "capital_por_siniestro",
+        "limit_value": "1.500€",
+        "conditions": "Solo aplicable en modalidad Completo y para la estancia afectada."
+      },
+      {
+        "coverage_name": "Defensa Jurídica (Mínimo litigioso)",
+        "limit_type": "importe_minimo",
+        "limit_value": "300€",
+        "conditions": "No se incluyen litigios cuya cuantía sea menor a 300€."
+      },
+      {
+        "coverage_name": "Defensa Jurídica (Carencia para contratos)",
+        "limit_type": "plazo_carencia",
+        "limit_value": "3 meses",
+        "conditions": "Solo aplicable para coberturas que afectan a contratos concluidos por el tomador/asegurado."
+      },
+      {
+        "coverage_name": "Defensa Jurídica (Carencia para reclamaciones por incumplimiento de obligaciones de pago de rentas o pensiones)",
+        "limit_type": "plazo_carencia",
+        "limit_value": "6 meses",
+        "conditions": "Solo aplicable para reclamaciones por incumplimiento de obligaciones de pago de rentas o pensiones en caso de nulidad, separación o divorcio."
+      },
+      {
+        "coverage_name": "Contenido (Mobiliario especial)",
+        "limit_type": "porcentaje_capital",
+        "limit_value": "20% sobre capital asegurado",
+        "conditions": "Cualquier objeto cuyo coste de sustitución exceda 6.000€ se considerará mobiliario especial."
+      },
+      {
+        "coverage_name": "Contenido (Joyas y objetos de oro y plata)",
+        "limit_type": "porcentaje_capital",
+        "limit_value": "10% sobre capital asegurado (máximo 3.000€)",
+        "conditions": "Para viviendas no habituales, el límite por siniestro para joyas y objetos de oro y plata será de 600€."
+      },
+      {
+        "coverage_name": "Contenido (Equipos profesionales)",
+        "limit_type": "porcentaje_capital",
+        "limit_value": "25% sobre capital asegurado",
+        "conditions": "Solo para mobiliario propio del ejercicio profesional ubicado en el interior de la vivienda."
+      },
+      {
+        "coverage_name": "Contenido (Dinero en efectivo, tarjetas, cheques y títulos valores)",
+        "limit_type": "capital_por_siniestro",
+        "limit_value": "300€",
+        "conditions": "Límite conjunto para estos bienes."
+      },
+      {
+        "coverage_name": "Asistencia en el hogar (Envío de profesionales en caso de siniestro - Servicios urgentes)",
+        "limit_type": "plazo_servicio",
+        "limit_value": "3 horas",
+        "conditions": "En horario laboral de lunes a viernes no festivos de 9:00 a 18:00 horas."
+      },
+      {
+        "coverage_name": "Asistencia en el hogar (Envío de profesionales en caso de siniestro - Visita de profesional o perito)",
+        "limit_type": "plazo_servicio",
+        "limit_value": "24 horas",
+        "conditions": "En horario laboral de lunes a viernes no festivos de 9:00 a 18:00 horas."
+      },
+      {
+        "coverage_name": "Asistencia en el hogar (Envío de profesionales en caso de siniestro - Visita de perito)",
+        "limit_type": "plazo_servicio",
+        "limit_value": "48 horas",
+        "conditions": "En horario laboral de lunes a viernes no festivos de 9:00 a 18:00 horas."
+      },
+      {
+        "coverage_name": "Asistencia en el hogar (Envío de profesionales en caso de siniestro - Inicio de reparaciones)",
+        "limit_type": "plazo_servicio",
+        "limit_value": "48 horas",
+        "conditions": "En horario laboral de lunes a viernes no festivos de 9:00 a 18:00 horas."
+      },
+      {
+        "coverage_name": "Asistencia en el hogar (Envío de profesionales a solicitud del tomador/asegurado)",
+        "limit_type": "plazo_servicio",
+        "limit_value": "48 horas",
+        "conditions": "En horario laboral de lunes a viernes no festivos de 9:00 a 18:00 horas."
+      },
+      {
+        "coverage_name": "Manitas hogar",
+        "limit_type": "frecuencia_servicio",
+        "limit_value": "1 servicio por anualidad",
+        "conditions": "Solo aplicable en modalidad Completo."
+      },
+      {
+        "coverage_name": "Asistencia digital remota",
+        "limit_type": "numero_dispositivos",
+        "limit_value": "4 dispositivos por póliza",
+        "conditions": "Solo aplicable en modalidad Completo."
+      },
+      {
+        "coverage_name": "Asistencia en el hogar (Reposición de TV/Internet)",
+        "limit_type": "plazo_servicio",
+        "limit_value": "15 días",
+        "conditions": "Solo aplicable en caso de siniestro cubierto."
+      },
+      {
+        "coverage_name": "Asistencia en el hogar (Hotel)",
+        "limit_type": "capital_por_siniestro",
+        "limit_value": "500€",
+        "conditions": "Solo aplicable en caso de siniestro cubierto que deje la vivienda inhabitable."
+      },
+      {
+        "coverage_name": "Asistencia en el hogar (Restaurante)",
+        "limit_type": "capital_por_siniestro",
+        "limit_value": "300€",
+        "conditions": "Solo aplicable en caso de siniestro cubierto que inutilice la cocina."
+      },
+      {
+        "coverage_name": "Asistencia en el hogar (Lavandería)",
+        "limit_type": "capital_por_siniestro",
+        "limit_value": "200€",
+        "conditions": "Solo aplicable en caso de siniestro cubierto que inutilice la lavadora."
+      },
+      {
+        "coverage_name": "Asistencia en el hogar (Personal de seguridad)",
+        "limit_type": "plazo_servicio",
+        "limit_value": "48 horas",
+        "conditions": "Solo aplicable en caso de robo, intento de robo, atraco u otro siniestro cubierto."
+      }
+    ],
+    "obligations": {
+      "general_obligations": [
+        "Pagar los recibos del seguro (prima) en las fechas de su vencimiento.",
+        "Comunicar a la Compañía cualquier alteración de los factores y circunstancias declaradas que agraven el riesgo.",
+        "En el plazo de 1 mes desde la entrega del contrato, subsanar cualquier divergencia entre el contenido del contrato y la solicitud de seguro o de las cláusulas acordadas.",
+        "Comunicar a la Compañía la transmisión de la vivienda asegurada, cambio de acreedor hipotecario, cancelación de hipoteca o constitución de nueva hipoteca.",
+        "Conservar los restos y vestigios del siniestro hasta terminada la tasación de los daños, salvo imposibilidad material justificada.",
+        "Denunciar a las autoridades los casos de robo o su intento, atraco, hurto y vandalismo.",
+        "Seguir las instrucciones de la Compañía en caso de siniestro.",
+        "Comunicar a la Compañía los demás seguros vigentes que haya concertados sobre los mismos bienes, riesgos y tiempo.",
+        "Entregar el dispositivo electrónico asegurado dañado desbloqueado de cualquier código, protección, sistemas de búsqueda o bloqueo que impida el acceso o manipulación, siguiendo las instrucciones de la Compañía.",
+        "Proporcionar a la Compañía la factura nominal de compra del dispositivo electrónico asegurado.",
+        "No intentar reparar el dispositivo electrónico asegurado por su cuenta sin autorización expresa de la Compañía.",
+        "No utilizar un servicio postventa de reparación de su elección sin previa autorización del presupuesto por parte de la Compañía."
+      ],
+      "claim_notification_deadline_days": 7,
+      "claim_obligations": [
+        "Comunicar el acaecimiento del siniestro dentro del plazo máximo de siete días de haberlo conocido.",
+        "Remitir en los cinco días siguientes a la comunicación del siniestro, relación de los objetos existentes al tiempo del siniestro, la de los salvados y la estimación de los daños y gastos.",
+        "Facilitar a la Compañía toda clase de informaciones sobre las circunstancias y consecuencias del siniestro.",
+        "Emplear todos los medios a su alcance para aminorar las consecuencias del siniestro.",
+        "Manifestar al tercero perjudicado, cuando se trate de Responsabilidad Civil, la existencia y contenido de este contrato, sin aceptar, negociar, admitir o rechazar reclamación alguna sin la autorización de la Compañía.",
+        "Para siniestros de dispositivos electrónicos: entregar el dispositivo dañado desbloqueado y proporcionar factura nominal de compra."
+      ]
+    },
+    "contract_terms": {
+      "duration": "Anual con prórroga automática por períodos anuales",
+      "renewal_type": "automatic",
+      "cancellation_notice_days_policyholder": 30,
+      "cancellation_notice_days_insurer": 60,
+      "termination_causes": [
+        "Decisión del tomador/asegurado comunicada por escrito a la Compañía con 1 mes de antelación a la fecha de renovación.",
+        "Decisión de la Compañía comunicada por escrito al tomador/asegurado con 2 meses de antelación a la fecha de renovación.",
+        "Impago de la prima en los términos establecidos.",
+        "Transmisión de la vivienda asegurada (si el tomador/asegurado es propietario) o finalización del contrato de alquiler (si el tomador/asegurado es arrendatario).",
+        "Fallecimiento o cambio de tomador/asegurado.",
+        "Declaración inexacta del tomador/asegurado (rescisión por la Compañía en plazo de 1 mes desde el conocimiento de la reserva o inexactitud).",
+        "Agravación del riesgo (rescisión por la Compañía en plazo de 1 mes desde el conocimiento de la agravación o propuesta de modificación no aceptada)."
+      ],
+      "payment_method": "Domiciliación bancaria",
+      "payment_frequency": [
+        "mensual",
+        "trimestral",
+        "anual"
+      ]
+    },
+    "pricing": {
+      "base_premium": null,
+      "copay_info": null,
+      "pricing_factors": [
+        "Valor de los bienes asegurados (continente y/o contenido)",
+        "Modalidad contratada (Básico o Completo)",
+        "Ubicación de la vivienda (vivienda habitual, segunda residencia, alquiler)",
+        "Historial de siniestralidad del tomador/asegurado",
+        "Revalorización anual automática de capitales asegurados según IPC",
+        "Zona geográfica de la vivienda (riesgo de fenómenos atmosféricos, etc.)"
+      ],
+      "discounts": [
+        "Descuentos por contratación digital",
+        "Descuentos por bundling con otros productos del Grupo NN",
+        "Descuentos por no siniestralidad",
+        "Descuentos por pago anual (vs. fraccionado)"
+      ]
+    },
+    "geographic_coverage": {
+      "primary_territory": "España",
+      "worldwide_coverage": [
+        "Responsabilidad Civil (para desplazamientos ocasionales no superiores a 3 meses consecutivos)"
+      ],
+      "special_conditions_abroad": "La cobertura de Responsabilidad Civil aplica para hechos ocurridos en el extranjero durante desplazamientos ocasionales de carácter privado con duración no superior a 3 meses consecutivos."
+    },
+    "source_documents": [
+      {
+        "filename": "hogar_esencial_cl.md",
+        "document_type": "limiting_conditions",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "hogar_esencial_cg.md",
+        "document_type": "general_conditions",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "hogar_esencial_folleto.md",
+        "document_type": "brochure",
+        "extraction_confidence": 0.9
+      },
+      {
+        "filename": "hogar_esencial_ipid.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      }
+    ]
+  }
+}
