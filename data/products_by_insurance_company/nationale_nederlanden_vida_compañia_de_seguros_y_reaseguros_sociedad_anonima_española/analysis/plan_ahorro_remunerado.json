@@ -1,0 +1,206 @@
+{
+  "product_id": "urn:C0736-04",
+  "company_key": "C0736",
+  "product_name": "plan_ahorro_remunerado",
+  "branches": [
+    "00"
+  ],
+  "source_url": "https://www.nnespana.es/ahorro-inversion/plan-ahorro-remunerado",
+  "document_references": [],
+  "analysis_path": null,
+  "fetched_at": null,
+  "metadata": {
+    "analyzed_at": "2026-12-24T10:03:32.325239+00:00",
+    "analyzer_version": "1.0.0",
+    "quality_flags": {
+      "has_known_quality_issues": false,
+      "untrusted": false,
+      "incomplete_inputs": false
+    },
+    "analysis_provenance": {
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "schema_version": "1.0",
+      "prompt_hash": "101687f9bf23a517d087d63785a0641177d5d15e5adc5d52209cedccd8df78a5",
+      "input_hash": "6e5035c1fb22184d8e9f163342a854c5f594604c6572d18ea845d239e41efa5d",
+      "markdown_hashes": {
+        "plan_ahorro_remunerado_cg.md": "c558fa742b3257fdf19544740168f050fd6788fa4f6a3c9848fa0f2e7e9a23b2",
+        "plan_ahorro_remunerado_folleto.md": "44cbf7214cdef4d3b9f9532ff6a9674853525ef79333420f613d14b459d2a65e"
+      },
+      "markdown_files": [
+        "plan_ahorro_remunerado_cg.md",
+        "plan_ahorro_remunerado_folleto.md"
+      ]
+    }
+  },
+  "analysis": {
+    "product_summary": {
+      "product_type": "Seguro de Ahorro Vitalicio con Rentabilidad Garantizada",
+      "target_audience": "Particulares que buscan un producto de ahorro flexible con garantía de capital y rentabilidad ajustada al mercado",
+      "description_es": "FlexiCuenta Asegurada es un seguro de ahorro de Nationale-Nederlanden diseñado para permitir a los clientes acumular capital con total flexibilidad. El producto garantiza el 100% del capital aportado incrementado con un tipo de interés técnico ajustado a las condiciones del mercado financiero. No tiene plazos de vencimiento ni comisiones por rescate, y permite al tomador realizar aportaciones únicas o sucesivas desde 150€ hasta 200.000€. Incluye una cobertura adicional por fallecimiento del asegurado, con un capital garantizado que varía según la edad actuarial. El capital está garantizado y el producto permite disponer del dinero en cualquier momento, tributando según la fiscalidad vigente. Nationale-Nederlanden, parte del Grupo NN con 175 años de historia, ofrece este producto con una gestión transparente y sin gastos ocultos.",
+      "description_en": "FlexiCuenta Asegurada is a savings insurance product from Nationale-Nederlanden designed to allow customers to accumulate capital with total flexibility. The product guarantees 100% of the capital contributed, increased with a technical interest rate adjusted to financial market conditions. It has no maturity deadlines or redemption fees, and allows the policyholder to make single or successive contributions from €150 to €200,000. It includes an additional death coverage for the insured, with a guaranteed capital that varies according to the actuarial age. The capital is guaranteed, and the product allows access to funds at any time, subject to current tax regulations. Nationale-Nederlanden, part of the NN Group with 175 years of history, offers this product with transparent management and no hidden fees.",
+      "key_benefits": [
+        "Garantía del 100% del capital aportado incrementado con tipo de interés técnico",
+        "Flexibilidad total: aportaciones únicas o sucesivas desde 150€ hasta 200.000€",
+        "Sin plazos de vencimiento ni comisiones por rescate",
+        "Cobertura adicional por fallecimiento del asegurado con capital garantizado",
+        "Tipo de interés ajustado a las mejores condiciones del mercado",
+        "Sin gastos ni comisiones ocultas",
+        "Acceso al dinero en cualquier momento",
+        "Gestión transparente y sin riesgos de inversión"
+      ],
+      "insurance_company": "Nationale-Nederlanden Vida, Compañía de Seguros y Reaseguros, S.A.E.",
+      "administrative_code": "C0736"
+    },
+    "coverages": [
+      {
+        "name": "Ahorro con rentabilidad garantizada",
+        "category": "basic",
+        "description": "La Compañía garantiza el 100% del importe de las primas pagadas incrementado con el tipo de interés técnico. El tipo de interés se ajusta en cada momento a las mejores condiciones de los mercados financieros y podrá ser modificado por la Compañía, comunicándoselo previamente.",
+        "covered_events": [
+          "Aportación de primas por parte del tomador"
+        ],
+        "benefits": [
+          "Capital garantizado igual al 100% de las primas pagadas más el tipo de interés técnico aplicable"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "El tipo de interés técnico se deduce de los gastos de emisión, administración y el coste del capital en riesgo. Si el rendimiento de las inversiones no cubre el coste del capital en riesgo, este será soportado por las provisiones matemáticas."
+        ]
+      },
+      {
+        "name": "Fallecimiento del asegurado",
+        "category": "basic",
+        "description": "La Compañía garantiza al beneficiario el pago de la totalidad del importe del ahorro acumulado en la póliza en el momento de la comunicación del suceso. Si este importe es superior a 500,00€, el beneficiario recibirá adicionalmente una cantidad en función de la edad actuarial del asegurado al fallecer.",
+        "covered_events": [
+          "Fallecimiento del asegurado"
+        ],
+        "benefits": [
+          "Pago del ahorro acumulado al beneficiario",
+          "Pago adicional según edad actuarial del asegurado: hasta 40 años: 600,00€; de 41 a 55 años: 400,00€; de 56 a 70 años: 200,00€; más de 70 años: 100,00€ (solo si el ahorro acumulado supera 500,00€)"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "No se abona prestación adicional si la provisión matemática es inferior a 500,00€ en el momento de la comunicación del suceso."
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "description": "No se abona prestación adicional de fallecimiento si en el momento de la comunicación del suceso la provisión matemática de la póliza es inferior a 500,00€.",
+        "category": "Specific to coverage Fallecimiento del asegurado",
+        "legal_reference": null
+      },
+      {
+        "description": "La Compañía no abona interés ni compensación en caso de retrasos en los pagos de cantidades debidas por ella, si tal retraso se debe a causa justificada o que no le fuera imputable, como falta de reclamación de las cantidades, documentación insuficiente o cualquier otra circunstancia ajena a la Compañía.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Los importes de las prestaciones a pagar por la Compañía se determinan teniendo en cuenta todas las cantidades que el tomador pueda adeudar a la Compañía.",
+        "category": "General",
+        "legal_reference": null
+      }
+    ],
+    "limits_and_restrictions": [
+      {
+        "coverage_name": "Fallecimiento del asegurado",
+        "limit_type": "minimum_amount",
+        "limit_value": "500,00€",
+        "conditions": "No se abona prestación adicional si la provisión matemática es inferior a 500,00€ en el momento de la comunicación del suceso."
+      },
+      {
+        "coverage_name": "Aportaciones",
+        "limit_type": "minimum_amount",
+        "limit_value": "150,00€",
+        "conditions": "El importe de las aportaciones debe ser como mínimo de 150,00€ para ser aceptado por la Compañía."
+      },
+      {
+        "coverage_name": "Aportaciones máximas",
+        "limit_type": "maximum_amount",
+        "limit_value": "200.000€",
+        "conditions": "El importe máximo de aportaciones únicas o sucesivas es de 200.000€."
+      },
+      {
+        "coverage_name": "Rescate parcial",
+        "limit_type": "minimum_amount",
+        "limit_value": "150,00€",
+        "conditions": "El tomador puede solicitar liquidaciones parciales superiores o iguales a 150,00€ a cuenta del valor de rescate."
+      },
+      {
+        "coverage_name": "Cancelación por bajo valor de rescate",
+        "limit_type": "minimum_amount",
+        "limit_value": "500,00€",
+        "conditions": "La Compañía puede cancelar el contrato si el valor de la provisión matemática durante seis meses consecutivos permanece por debajo de 500,00€."
+      }
+    ],
+    "obligations": {
+      "general_obligations": [
+        "El tomador debe pagar las primas en el domicilio bancario indicado en las Condiciones Particulares.",
+        "El tomador debe comunicar a la Compañía cualquier cambio en el domicilio bancario de domiciliación de primas.",
+        "El tomador debe acreditar la titularidad de la nueva cuenta bancaria si solicita modificar el domicilio de domiciliación.",
+        "El tomador no puede realizar aportaciones en efectivo.",
+        "El tomador debe cumplir con las obligaciones fiscales derivadas del producto.",
+        "El tomador debe notificar a la Compañía cualquier cambio en sus datos personales o situación que pueda afectar al contrato."
+      ],
+      "claim_notification_deadline_days": 40,
+      "claim_obligations": [
+        "El tomador o beneficiario debe comunicar el siniestro a la Compañía.",
+        "La Compañía se reserva el derecho de pedir la documentación necesaria para validar el pago de la prestación.",
+        "El beneficiario debe presentar la documentación requerida para acreditar su identidad y/o derecho al cobro.",
+        "El pago de la prestación se realiza en un plazo máximo de 40 días desde la recepción de la declaración de siniestro (si la Compañía no paga este importe mínimo en el plazo de 3 meses, la prestación se incrementa con el interés legal establecido)."
+      ]
+    },
+    "contract_terms": {
+      "duration": "Vitalicia (sin plazo de vencimiento definido)",
+      "renewal_type": "no_renewal",
+      "cancellation_notice_days_policyholder": 30,
+      "cancellation_notice_days_insurer": null,
+      "termination_causes": [
+        "Cancelación por el tomador en cualquier momento (con opción a valor de rescate)",
+        "Cancelación por la Compañía si el valor de la provisión matemática permanece por debajo de 500,00€ durante seis meses consecutivos",
+        "Rescate total o parcial del capital acumulado",
+        "Fallecimiento del asegurado (pago del capital acumulado a los beneficiarios)",
+        "Incumplimiento de obligaciones por parte del tomador (ej. impago de primas)",
+        "Transferencia de los derechos de la póliza a un tercero"
+      ],
+      "payment_method": "Domiciliación bancaria",
+      "payment_frequency": [
+        "única",
+        "sucesiva (a discreción del tomador)"
+      ]
+    },
+    "pricing": {
+      "base_premium": null,
+      "copay_info": null,
+      "pricing_factors": [
+        "Importe de las aportaciones (mínimo 150€, máximo 200.000€)",
+        "Tipo de interés técnico ajustado al mercado",
+        "Gastos de emisión y administración",
+        "Coste del capital en riesgo (si el rendimiento de las inversiones no lo cubre)"
+      ],
+      "discounts": [
+        "No se mencionan descuentos específicos en los documentos analizados."
+      ]
+    },
+    "geographic_coverage": {
+      "primary_territory": "España",
+      "worldwide_coverage": null,
+      "special_conditions_abroad": null
+    },
+    "source_documents": [
+      {
+        "filename": "plan_ahorro_remunerado_cg.md",
+        "document_type": "general_conditions",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "plan_ahorro_remunerado_folleto.md",
+        "document_type": "brochure",
+        "extraction_confidence": 1.0
+      }
+    ]
+  }
+}

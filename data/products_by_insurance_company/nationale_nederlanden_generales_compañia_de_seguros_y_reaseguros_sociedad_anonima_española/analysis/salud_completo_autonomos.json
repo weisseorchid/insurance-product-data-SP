@@ -1,232 +1,878 @@
 {
-  "product_name": "salud_completo_autonomos",
-  "product_branch": "00",
   "product_id": "urn:C0737-04",
-  "source_urls": [
-    "https://www.nnespana.es/seguros/seguro-vida-familia"
+  "company_key": "C0737",
+  "product_name": "salud_completo_autonomos",
+  "branches": [
+    "02"
   ],
+  "source_url": "https://www.nnespana.es/seguros/salud-completo-autonomos-con-copago",
+  "document_references": [],
+  "analysis_path": null,
+  "fetched_at": null,
   "metadata": {
-    "analyzed_at": "2026-01-27T13:39:35.631728+00:00",
-    "analyzer_version": "1.0.0"
+    "analyzed_at": "2026-12-24T10:15:46.409762+00:00",
+    "analyzer_version": "1.0.0",
+    "quality_flags": {
+      "has_known_quality_issues": false,
+      "untrusted": false,
+      "incomplete_inputs": false
+    },
+    "analysis_provenance": {
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "schema_version": "1.0",
+      "prompt_hash": "101687f9bf23a517d087d63785a0641177d5d15e5adc5d52209cedccd8df78a5",
+      "input_hash": "f5aebf9dc4406550ea6beaadb7076f0d1d8765f3eba6062c8b6bf55a1b152bd1",
+      "markdown_hashes": {
+        "salud_completo_autonomos_cl.md": "ef1fec893a86890d1e322d1449d83fab14c5d9199aa0c7e3305c2f366388cecc",
+        "salud_completo_autonomos_cg.md": "280beaa81c3e1457f98c8681bf02098548ad53dd685df5df9deda8302711aa22",
+        "salud_completo_autonomos_folleto.md": "2cbdf40aef61b3ef95cbe54f1f4f7ea1d5fc5e7ced7f8ce2603f2a2e9e421141",
+        "salud_completo_autonomos_ipid.md": "c7152ca372b741262fd22665575e6c4b330db551052cd2206296eade142b4555",
+        "salud_completo_autonomos_guia.md": "50188174449b3a4401c3047cdf0b31117f4102c0ce4383e6b2f81e1ba5d8b9b7"
+      },
+      "markdown_files": [
+        "salud_completo_autonomos_cl.md",
+        "salud_completo_autonomos_cg.md",
+        "salud_completo_autonomos_folleto.md",
+        "salud_completo_autonomos_ipid.md",
+        "salud_completo_autonomos_guia.md"
+      ]
+    }
   },
   "analysis": {
     "product_summary": {
-      "product_type": "Seguro de Salud",
-      "target_audience": "Autónomos y sus familias",
-      "description_es": "Seguro de asistencia sanitaria completa para profesionales autónomos que incluye acceso a cuadro médico, especialidades, hospitalización, pruebas diagnósticas y coberturas específicas para el bienestar profesional como protección en caso de baja.",
-      "description_en": "Comprehensive health insurance for self-employed professionals including medical network access, specialties, hospitalization, diagnostic tests, and specific professional protection coverages such as sick leave assistance.",
+      "product_type": "Seguro de Salud para Autónomos",
+      "target_audience": "Autónomos y sus familias (hijos hasta 26 años no emancipados)",
+      "description_es": "Seguro de asistencia sanitaria con copagos diseñado para autónomos y sus familias, que ofrece cobertura médica completa (asistencia primaria, especialidades, hospitalización, pruebas diagnósticas, métodos terapéuticos, urgencias, servicios digitales y coberturas adicionales como protección para profesionales autónomos y cobertura en el extranjero). Incluye acceso a un cuadro médico concertado, videoconsultas, programas de salud digitales (Blua) y servicios específicos para autónomos como protección en caso de baja médica prolongada o accidentes laborales. La prima es anual y renovable, con copagos proporcionales al uso de los servicios.",
+      "description_en": "Health insurance with copayments designed for self-employed individuals and their families, offering comprehensive medical coverage (primary care, specialties, hospitalization, diagnostic tests, therapeutic methods, emergencies, digital services, and additional coverages such as protection for self-employed professionals and coverage abroad). Includes access to a contracted medical network, video consultations, digital health programs (Blua), and specific services for self-employed individuals such as protection in case of prolonged sick leave or work accidents. The premium is annual and renewable, with copayments proportional to the use of services.",
       "key_benefits": [
-        "Cuadro médico completo con libre acceso a especialistas",
-        "Videoconsultas de urgencia 24h y especialidades",
-        "Protección Total para profesionales (asistencia en caso de baja >72h)",
-        "Cobertura dental incluida",
-        "Asistencia en el extranjero hasta 12.000€"
+        "Cuadro médico completo con acceso a especialidades médicas y hospitalización",
+        "Cobertura de urgencias 24h/365 días (presenciales, telefónicas y digitales)",
+        "Pruebas diagnósticas y métodos terapéuticos (simples y de alta tecnología)",
+        "Servicios digitales: videoconsultas con especialistas, urgencias digitales y programas de salud personalizados (Blua)",
+        "Cobertura en el extranjero para estancias de hasta 90 días",
+        "Coberturas específicas para autónomos: protección en caso de baja médica prolongada, accidentes laborales y de tráfico, y garantía de decesos por accidente",
+        "Flexibilidad con copagos proporcionales al uso de servicios",
+        "App integrada para gestión de citas, informes, recetas y copagos"
       ],
-      "insurance_company": "NATIONALE-NEDERLANDEN GENERALES, COMPAÑIA DE SEGUROS Y REASEGUROS, SOCIEDAD ANONIMA ESPAÑOLA",
-      "administrative_code": "C-0737"
+      "insurance_company": "Nationale-Nederlanden Generales, Compañía de Seguros y Reaseguros, S.A.E. (coasegurada con Sanitas S.A. de Seguros)",
+      "administrative_code": "C0737"
     },
     "coverages": [
       {
-        "name": "Asistencia Primaria",
+        "name": "Asistencia Primaria (Medicina Familiar y Pediatría)",
         "category": "basic",
-        "description": "Incluye medicina familiar, pediatría (hasta 15 años), puericultura y servicio de enfermería.",
+        "description": "Incluye consultas médicas en consulta y a domicilio, prescripción de pruebas diagnósticas básicas (analítica y radiología general), y asistencia médica en casos urgentes. Para pediatría, cubre hasta los 15 años de edad.",
         "covered_events": [
-          "Consulta médica",
-          "Asistencia a domicilio si el estado del paciente lo impide"
+          "Consultas médicas de medicina familiar",
+          "Consultas pediátricas hasta 15 años",
+          "Asistencia médica a domicilio por enfermedad que impida el traslado",
+          "Urgencias médicas"
         ],
         "benefits": [
-          "Indicación y prescripción de pruebas diagnósticas básicas"
-        ],
-        "capital_or_limit": "Ilimitado",
-        "waiting_period_days": 0,
-        "conditions": null
-      },
-      {
-        "name": "Hospitalización",
-        "category": "basic",
-        "description": "Asistencia en régimen de internamiento en clínica u hospital.",
-        "covered_events": [
-          "Intervenciones quirúrgicas",
-          "Tratamientos médicos en hospitalización"
-        ],
-        "benefits": [
-          "Habitación individual con cama de acompañante",
-          "Gastos de quirófano y medicación hospitalaria",
-          "Manutención del enfermo"
+          "Consulta médica en consulta",
+          "Asistencia médica a domicilio",
+          "Prescripción de pruebas diagnósticas básicas (analítica y radiología general)",
+          "Atención en urgencias"
         ],
         "capital_or_limit": null,
-        "waiting_period_days": 300,
+        "waiting_period_days": null,
         "conditions": [
-          "10 meses para hospitalización e intervenciones de Grupo III al VIII",
-          "3 meses para intervenciones del Grupo 0 al II"
+          "Cobertura sujeta a disponibilidad en el cuadro médico concertado",
+          "Para asistencia a domicilio, requiere prescripción médica salvo en medicina familiar y pediatría"
         ]
       },
       {
-        "name": "Protección Total para Profesionales",
+        "name": "Especialidades Médicas",
         "category": "basic",
-        "description": "Garantías de asistencia global cuando el asegurado requiere hospitalización o inmovilización por baja médica de más de 72 horas.",
+        "description": "Acceso a especialidades médicas según el cuadro concertado, incluyendo pruebas diagnósticas y tratamientos prescritos por facultativos del cuadro.",
         "covered_events": [
-          "Baja médica certificada > 72 horas",
-          "Inmovilización en domicilio",
-          "Hospitalización > 72 horas"
+          "Consultas con especialistas médicos",
+          "Pruebas diagnósticas y tratamientos prescritos"
         ],
         "benefits": [
-          "Auxiliar a domicilio (máx 30h/mes)",
-          "Envío de medicamentos",
-          "Asistencia informática remota",
-          "Garantía de movilidad (2 servicios taxi/semana)",
-          "Protección de pagos (mensualidad de prima, máx 200€/año)",
-          "Fisioterapia a domicilio (máx 20h/año)"
+          "Consulta con especialista",
+          "Pruebas diagnósticas básicas y complejas (según especialidad)",
+          "Tratamientos médicos prescritos"
         ],
-        "capital_or_limit": "200€ anuales para protección de pagos",
-        "waiting_period_days": 0,
-        "conditions": null
-      },
-      {
-        "name": "Asistencia de Urgencias en el Extranjero",
-        "category": "basic",
-        "description": "Cobertura de urgencias médicas por enfermedad o accidente durante viajes.",
-        "covered_events": [
-          "Enfermedad sobrevenida en el extranjero",
-          "Accidente en el extranjero"
-        ],
-        "benefits": [
-          "Gastos médicos y quirúrgicos",
-          "Gastos odontológicos de urgencia (máx 300€)",
-          "Traslado o repatriación",
-          "Prolongación de estancia en hotel"
-        ],
-        "capital_or_limit": "12.000€ por asegurado y año",
-        "waiting_period_days": 0,
+        "capital_or_limit": null,
+        "waiting_period_days": null,
         "conditions": [
-          "Válido para estancias de hasta 90 días consecutivos"
+          "Requiere prescripción médica para pruebas diagnósticas y tratamientos",
+          "Algunas especialidades requieren autorización previa de la Compañía"
         ]
       },
       {
-        "name": "Decesos por Accidente",
+        "name": "Hospitalización e Intervenciones Quirúrgicas",
         "category": "basic",
-        "description": "Gestión y prestación de servicios funerarios en caso de fallecimiento por causa accidental.",
+        "description": "Cobertura de hospitalización en régimen de ingreso o hospital de día, incluyendo tratamientos quirúrgicos, métodos diagnósticos y terapéuticos, y estancias con manutención. La hospitalización se realiza en habitación individual convencional y cama de acompañante (excepto en hospitalizaciones psiquiátricas, UVI e incubadora).",
         "covered_events": [
-          "Fallecimiento accidental"
+          "Hospitalización en régimen de ingreso",
+          "Hospitalización en régimen de hospital de día",
+          "Intervenciones quirúrgicas",
+          "Tratamientos médicos y diagnósticos en hospitalización"
         ],
         "benefits": [
-          "Servicio fúnebre completo",
-          "Traslado nacional al cementerio designado"
+          "Gastos de hospitalización (estancia y manutención)",
+          "Tratamientos quirúrgicos y médicos",
+          "Métodos diagnósticos y terapéuticos",
+          "Gastos de quirófano y medicamentos (conforme a ficha técnica)",
+          "Fisioterapia respiratoria postoperatoria (hasta 5 sesiones) en cirugía torácica"
         ],
-        "capital_or_limit": "5.250€",
-        "waiting_period_days": 0,
-        "conditions": null
+        "capital_or_limit": null,
+        "waiting_period_days": 10,
+        "conditions": [
+          "Requiere autorización previa de la Compañía para intervenciones quirúrgicas e hospitalizaciones",
+          "Excluye hospitalización por motivos sociales",
+          "Excluye uso de radiofármacos con fines terapéuticos excepto Ioduro (131I) de sodio para cáncer de tiroides"
+        ]
+      },
+      {
+        "name": "Urgencias",
+        "category": "basic",
+        "description": "Asistencia sanitaria en casos de urgencia, incluyendo atención en centros concertados, a domicilio (en poblaciones con servicio concertado) y urgencias vitales. Incluye servicio telefónico 24h para asesoramiento médico.",
+        "covered_events": [
+          "Urgencias médicas",
+          "Urgencias vitales",
+          "Asistencia en domicilio por urgencia (en poblaciones concertadas)"
+        ],
+        "benefits": [
+          "Atención en centros de urgencia concertados",
+          "Asistencia en domicilio por urgencia (en poblaciones concertadas)",
+          "Servicio telefónico 24h para asesoramiento médico",
+          "Traslados en ambulancia a hospital concertado (si estado clínico lo permite)"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "En urgencias vitales, el asegurado debe contactar con la Compañía en plazo máximo de 7 días tras el ingreso para notificar el siniestro"
+        ]
+      },
+      {
+        "name": "Pruebas Diagnósticas y Métodos Terapéuticos",
+        "category": "basic",
+        "description": "Cobertura de pruebas diagnósticas (simples y de alta tecnología) y métodos terapéuticos prescritos por facultativos del cuadro médico.",
+        "covered_events": [
+          "Pruebas diagnósticas básicas (analítica, radiología simple)",
+          "Pruebas diagnósticas complejas (TAC, resonancia magnética, PET, etc.)",
+          "Métodos terapéuticos simples (inyecciones, curas)",
+          "Métodos terapéuticos complejos (litotricia, radioterapia, quimioterapia, etc.)"
+        ],
+        "benefits": [
+          "Realización de pruebas diagnósticas",
+          "Aplicación de métodos terapéuticos prescritos",
+          "Medios de contraste (por cuenta de la Compañía)"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 6,
+        "conditions": [
+          "Pruebas diagnósticas complejas requieren autorización previa de la Compañía",
+          "Métodos terapéuticos complejos requieren autorización previa (10 meses de carencia)"
+        ]
+      },
+      {
+        "name": "Cobertura Digital (Videoconsultas y Servicios Blua)",
+        "category": "included_service",
+        "description": "Servicios digitales que incluyen videoconsultas con especialistas, urgencias digitales 24h, y programas de salud personalizados (Blua) como entrenamiento personal, nutrición, psicología, embarazo, salud infantil, cuidado del suelo pélvico y deshabituación tabáquica.",
+        "covered_events": [
+          "Videoconsultas con especialistas",
+          "Urgencias digitales 24h",
+          "Programas de salud digitales (Blua)"
+        ],
+        "benefits": [
+          "Consulta médica a distancia con facultativos del cuadro",
+          "Acceso a programas de salud personalizados",
+          "Seguimiento y recomendaciones de salud",
+          "Gestión de citas y recetas digitales"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Videoconsultas no sustituyen consultas presenciales y pueden requerir derivación a consulta física",
+          "Programas Blua requieren aceptación de condiciones específicas y están sujetos a exclusiones detalladas en cada programa"
+        ]
+      },
+      {
+        "name": "Cobertura en el Extranjero",
+        "category": "basic",
+        "description": "Cobertura de urgencias médicas en el extranjero para estancias de hasta 90 días consecutivos desde el inicio del viaje. Incluye gastos médicos, hospitalización, ambulancia, traslados, prolongación de estancia en hotel para acompañante, desplazamiento de familiar, regreso anticipado, acompañamiento de menores, búsqueda de equipajes, envío de documentos y objetos personales, adelanto de fondos, asistencia jurídica y adelanto de fianza penal.",
+        "covered_events": [
+          "Urgencias médicas en el extranjero",
+          "Hospitalización en el extranjero",
+          "Accidentes en el extranjero"
+        ],
+        "benefits": [
+          "Gastos médicos (médicos, cirujanos, hospitales/clínicas concertadas)",
+          "Gastos odontológicos de urgencia (hasta 300€ por asegurado)",
+          "Gastos de hospitalización",
+          "Traslados en ambulancia ordenada por médico",
+          "Prolongación de estancia en hotel de acompañante (hasta 60€/día, máximo 10 días)",
+          "Desplazamiento de familiar para acompañar al asegurado hospitalizado (hasta 5 días)",
+          "Traslado en caso de fallecimiento (gestiones y gastos de traslado del féretro, pero no funeral)",
+          "Regreso anticipado de familiares asegurados (hasta 2 adultos y menores de 14 años)",
+          "Acompañamiento de menores (hasta 1 persona designada)",
+          "Búsqueda y localización de equipajes",
+          "Envío de documentos y objetos personales (hasta 10 kg)",
+          "Adelanto de fondos (hasta 1.500€)",
+          "Asistencia jurídica (hasta 1.500€)",
+          "Adelanto de fianza penal (hasta 10.000€)",
+          "Envío de medicamentos (excluye casos de no disponibilidad en canales habituales)"
+        ],
+        "capital_or_limit": "12.000€ por asegurado y anualidad de póliza",
+        "waiting_period_days": null,
+        "conditions": [
+          "Requiere contacto previo con la Compañía antes de recibir prestación médica (salvo urgencia vital)",
+          "Excluye gastos médicos inferiores a 3€, enfermedades crónicas conocidas antes del viaje (excepto complicaciones imprevisibles), enfermedades mentales, y tratamientos prescritos en España"
+        ]
+      },
+      {
+        "name": "Segunda Opinión Médica Internacional",
+        "category": "included_service",
+        "description": "Servicio de segunda opinión médica internacional para enfermedades graves, crónicas o de mal pronóstico, que requieran atención programada, nuevas pruebas diagnósticas o medidas terapéuticas. Incluye informe médico detallado con historia clínica, opinión de expertos y currículum de los especialistas consultados.",
+        "covered_events": [
+          "Enfermedades graves, crónicas o de mal pronóstico"
+        ],
+        "benefits": [
+          "Informe de segunda opinión médica",
+          "Historia clínica resumida",
+          "Opinión de especialistas internacionales",
+          "Currículum de los expertos consultados"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Excluye enfermedades agudas o que requieran respuesta urgente",
+          "Requiere envío de documentación médica previa (informes, radiografías, etc.)"
+        ]
       },
       {
         "name": "Cobertura Dental",
         "category": "basic",
-        "description": "Acceso a servicios odontológicos básicos.",
-        "covered_events": [],
-        "benefits": [
+        "description": "Cobertura dental que incluye consultas de odontología general, higiene bucodental, extracción de pieza simple o restos radiculares, y consultas en caso de urgencia. Las prestaciones detalladas y franquicias aplicables se especifican en las Condiciones Particulares.",
+        "covered_events": [
           "Consultas de odontología general",
           "Higiene bucodental",
-          "Extracciones simples",
-          "Urgencias dentales"
+          "Extracción de pieza simple o restos radiculares",
+          "Urgencias odontológicas"
+        ],
+        "benefits": [
+          "Consulta odontológica general",
+          "Limpieza bucal",
+          "Extracción de pieza simple",
+          "Tratamiento de urgencias odontológicas"
         ],
         "capital_or_limit": null,
-        "waiting_period_days": 0,
-        "conditions": null
+        "waiting_period_days": null,
+        "conditions": [
+          "Prestaciones sujetas a franquicias o copagos según Condiciones Particulares",
+          "Excluye endodoncias, reconstrucciones estéticas, limpieza bucal (si no es urgencia), prótesis, fundas e implantes"
+        ]
+      },
+      {
+        "name": "Garantía de Accidentes de Tráfico y Laborales",
+        "category": "basic",
+        "description": "Cobertura de asistencia sanitaria derivada de accidentes de tráfico, accidentes laborales o enfermedades profesionales reconocidas por las autoridades competentes. Excluye lesiones derivadas de actividades deportivas profesionales.",
+        "covered_events": [
+          "Accidentes de tráfico",
+          "Accidentes laborales",
+          "Enfermedades profesionales"
+        ],
+        "benefits": [
+          "Asistencia sanitaria por accidentes cubiertos"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Excluye asistencia sanitaria por enfermedades, lesiones o defectos derivados de actividades deportivas profesionales"
+        ]
+      },
+      {
+        "name": "Protección Total para Profesionales",
+        "category": "included_service",
+        "description": "Servicios adicionales para autónomos en caso de hospitalización superior a 72 horas o inmovilización en domicilio por convalecencia con baja médica superior a 72 horas. Incluye auxiliar a domicilio, envío de medicamentos, asistencia informática, garantía de movilidad, correo en casa, fisioterapia a domicilio y protección de pagos.",
+        "covered_events": [
+          "Hospitalización superior a 72 horas",
+          "Inmovilización en domicilio por convalecencia con baja médica superior a 72 horas"
+        ],
+        "benefits": [
+          "Auxiliar a domicilio (hasta 30 horas en 1 mes, mínimo 2 horas continuas/día)",
+          "Envío de medicamentos (hasta 2 veces/semana durante 2 semanas)",
+          "Asistencia informática telefónica o remota (para programas legales con licencia en vigor)",
+          "Garantía de movilidad (2 servicios de taxi/semana en radio de 30 km, hasta 20 horas/año)",
+          "Correo en casa (2 servicios de taxi/semana en radio de 30 km)",
+          "Fisioterapia a domicilio (hasta 20 horas/año)",
+          "Protección de pagos (1 mensualidad de prima a partir del 3er día de baja, hasta 200€ por póliza/año)"
+        ],
+        "capital_or_limit": "200€ por póliza y anualidad (protección de pagos)",
+        "waiting_period_days": null,
+        "conditions": [
+          "Carenza: 6 meses para misma enfermedad, 1 mes para enfermedad distinta, sin carencia para accidentes",
+          "Edad máxima de cobertura: 75 años para el tomador",
+          "Para menores de 16 años: desplazamiento de familiar, traslados de hijos, acompañamiento al colegio y apoyo escolar a domicilio"
+        ]
+      },
+      {
+        "name": "Garantía de Decesos por Accidente",
+        "category": "included_service",
+        "description": "Servicio funerario y gestiones para traslado del asegurado fallecido por accidente, incluyendo gestión del servicio fúnebre, traslado nacional, y vehículo para acompañamiento hasta el cementerio o crematorio.",
+        "covered_events": [
+          "Fallecimiento por accidente"
+        ],
+        "benefits": [
+          "Servicio fúnebre (gestión y realización)",
+          "Traslado nacional del asegurado fallecido al cementerio o crematorio designado",
+          "Vehículo para acompañamiento hasta el cementerio o crematorio (en localidades distintas a la de residencia)",
+          "Gestión de incineración y traslado de cenizas (opcional)"
+        ],
+        "capital_or_limit": "5.250€",
+        "waiting_period_days": null,
+        "conditions": [
+          "Excluye fallecimientos por conflictos armados, epidemias declaradas, revueltas, motines, huelgas, y catástrofes calificadas como nacionales",
+          "Requiere contacto inmediato con la Compañía y entrega del certificado médico oficial de defunción"
+        ]
+      },
+      {
+        "name": "Fisioterapia",
+        "category": "basic",
+        "description": "Cobertura de fisioterapia ambulatoria para afecciones del aparato locomotor, incluyendo terapia con ondas de choque para lesiones osteotendinosas crónicas (más de 6 meses de evolución) con límite de 5 sesiones por articulación/año. También incluye fisioterapia en régimen de ingreso hospitalario para recuperación del aparato locomotor post-cirugía ortopédica, post-cirugía torácica, infarto agudo de miocardio o cirugía con circulación extracorpórea.",
+        "covered_events": [
+          "Fisioterapia ambulatoria para afecciones del aparato locomotor",
+          "Fisioterapia en régimen de ingreso hospitalario (recuperación post-cirugía ortopédica, torácica, infarto o circulación extracorpórea)",
+          "Drenaje linfático post-cirugía oncológica"
+        ],
+        "benefits": [
+          "Sesiones de fisioterapia ambulatoria",
+          "Terapia con ondas de choque (hasta 5 sesiones por articulación/año)",
+          "Fisioterapia en régimen de ingreso hospitalario"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Requiere prescripción y autorización previa de la Compañía",
+          "Excluye rehabilitación neurológica, atención temprana, terapia ocupacional, rehabilitación cardíaca ambulatoria, rehabilitación respiratoria (excepto post-cirugía torácica en ingresados), rehabilitación de ATM, vestibular, en medios acuáticos, oftalmológica o con equipamiento robótico",
+          "Excluye fisioterapia a domicilio y tratamientos de mantenimiento"
+        ]
+      },
+      {
+        "name": "Logopedia y Foniatría",
+        "category": "basic",
+        "description": "Cobertura de logopedia y foniatría para procesos orgánicos de laringe y cuerdas vocales, incluyendo inflamación, tumores benignos/malignos, alteraciones de cuerdas vocales y malformaciones congénitas. También incluye terapia reeducativa del lenguaje para procesos derivados de accidente cerebrovascular agudo.",
+        "covered_events": [
+          "Procesos orgánicos de laringe y cuerdas vocales (inflamación, tumores, alteraciones, malformaciones)",
+          "Accidente cerebrovascular agudo"
+        ],
+        "benefits": [
+          "Sesiones de logopedia y foniatría (hasta 80 sesiones/año)",
+          "Terapia reeducativa del lenguaje"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 6,
+        "conditions": [
+          "Requiere prescripción de especialista en otorrinolaringología o neurólogo y autorización previa de la Compañía"
+        ]
+      },
+      {
+        "name": "Psicología",
+        "category": "basic",
+        "description": "Cobertura de atención psicológica individual prescrita por psiquiatras, médicos asesores de salud familiar, pediatras u oncólogos médicos, para tratamiento de patologías susceptibles de intervención psicológica. Incluye diagnóstico psicológico simple.",
+        "covered_events": [
+          "Tratamientos psicológicos para patologías susceptibles"
+        ],
+        "benefits": [
+          "Sesiones de psicología (hasta 15 sesiones/año)",
+          "Diagnóstico psicológico simple"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 6,
+        "conditions": [
+          "Excluye psicoanálisis, terapia psicoanalítica, hipnosis, tratamiento de narcolepsia y rehabilitación psicosocial o neuropsiquiatría"
+        ]
+      },
+      {
+        "name": "Podología (Quiropodia)",
+        "category": "basic",
+        "description": "Cobertura de quiropodia (tratamiento para eliminación de callosidades y alteraciones en uñas de los pies) por podólogo.",
+        "covered_events": [
+          "Tratamientos de quiropodia"
+        ],
+        "benefits": [
+          "Sesiones de quiropodia (hasta 12 sesiones/año)"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Excluye tratamientos podológicos no relacionados con callosidades o alteraciones ungueales"
+        ]
+      },
+      {
+        "name": "Prótesis e Implantes",
+        "category": "basic",
+        "description": "Cobertura de prótesis internas e implantes según lo especificado en las Condiciones Generales, incluyendo lentes intraoculares monofocales simples para cirugía de cataratas, tejido corneal para trasplante de córnea, prótesis de cadera/rodilla, material de osteosíntesis, válvulas cardíacas (excluyendo las implantadas por vía percutánea o transapical), marcapasos (excluyendo desfibriladores y corazón artificial), coils, stents, by-pass, endoprótesis vasculares, reservorios para quimioterapia o tratamiento del dolor, mallas abdominales (excepto biológicas), stents biliares, endoprótesis esofágicas/duodenales/colónicas, endoprótesis ureterales, sistemas de suspensión urológica, sistemas de derivación de LCR, prótesis testiculares, prótesis de mama y expansores.",
+        "covered_events": [
+          "Implantación de prótesis e implantes cubiertos"
+        ],
+        "benefits": [
+          "Provisión de prótesis e implantes según lo especificado"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Excluye prótesis externas, prótesis personalizadas, material ortopédico, fijadores externos, materiales biológicos/sintéticos no especificados, válvulas cardíacas implantadas por vía percutánea o transapical, desfibriladores, corazón artificial, bombas implantables para infusión de medicamentos, electrodos de estimulación medular"
+        ]
+      },
+      {
+        "name": "Programa Materno Infantil",
+        "category": "included_service",
+        "description": "Programa que incluye clases teóricas y prácticas de preparación al parto, exámenes de salud del niño, y asesoramiento telefónico por profesionales de enfermería durante los seis primeros meses de vida del niño.",
+        "covered_events": [
+          "Preparación al parto",
+          "Exámenes de salud del niño",
+          "Asesoramiento telefónico postparto"
+        ],
+        "benefits": [
+          "Clases de preparación al parto",
+          "Exámenes de salud del recién nacido",
+          "Asesoramiento telefónico por enfermería durante 6 meses"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Cubre hasta los 15 años de edad para pediatría"
+        ]
+      },
+      {
+        "name": "Terapias Respiratorias Domiciliarias",
+        "category": "basic",
+        "description": "Cobertura de terapias respiratorias domiciliarias, incluyendo oxigenoterapia (líquida, con concentrador o gaseosa), CPAP para síndrome de apnea-hipopnea del sueño, ventiloterapia parcial con BIPAP y aerosolterapia.",
+        "covered_events": [
+          "Terapias respiratorias domiciliarias"
+        ],
+        "benefits": [
+          "Oxigenoterapia (líquida, concentrador o gaseosa)",
+          "CPAP para SAHS (excluye autoCPAP)",
+          "Ventiloterapia parcial con BIPAP",
+          "Aerosolterapia"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Oxigenoterapia líquida requiere prescripción para administración de al menos 15 horas diarias",
+          "Excluye concentrador de oxígeno portátil"
+        ]
+      },
+      {
+        "name": "Medicina Preventiva",
+        "category": "basic",
+        "description": "Programas de medicina preventiva que incluyen consultas médicas, exploración física y pruebas diagnósticas básicas para diagnóstico precoz de enfermedades.",
+        "covered_events": [
+          "Consultas médicas preventivas",
+          "Exploraciones físicas",
+          "Pruebas diagnósticas básicas"
+        ],
+        "benefits": [
+          "Consulta médica preventiva",
+          "Exploración física",
+          "Pruebas diagnósticas básicas"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Incluye programas específicos por especialidad (pediatría, ginecología, urología, etc.)"
+        ]
       }
     ],
     "exclusions": [
       {
-        "description": "Enfermedades o lesiones preexistentes a la fecha de alta no declaradas.",
+        "description": "Enfermedades, lesiones, dolencias, defectos constitucionales o congénitos, deformaciones, estado o situación médica preexistente a la fecha de alta de cada asegurado en la póliza y/o sus secuelas de origen anterior a la fecha de inclusión del asegurado.",
         "category": "General",
-        "legal_reference": null
+        "legal_reference": "Artículo 3.A de Condiciones Limitativas y Artículo 3.A de Condiciones Generales"
       },
       {
-        "description": "Asistencia en centros de la Seguridad Social o del Sistema Nacional de Salud.",
+        "description": "Asistencia sanitaria relacionada con enfermedades, accidentes, lesiones, malformaciones o defectos producidos como consecuencia de guerras civiles o internacionales, actos de terrorismo (química, biológica, nuclear), revoluciones, maniobras militares, epidemias declaradas oficialmente, radiación nuclear o contaminación radiactiva, fenómenos naturales (terremotos, inundaciones, erupciones volcánicas) y actividades deportivas de riesgo (actividades aéreas, pruebas de velocidad con vehículos a motor, submarinismo, esquí fuera de pista, bobsleigh, escalada, boxeo, lucha, toreo, artes marciales, rugby, quad, espeleología, actividades de navegación o en aguas bravas, rafting, puenting, hidrospeed, barranquismo, paracaidismo, parapente, aerostación, vuelo libre, vuelo sin motor, caza, hípica, competiciones deportivas y entrenamientos).",
         "category": "General",
-        "legal_reference": null
+        "legal_reference": "Artículo 3.B de Condiciones Limitativas y Artículo 3.B de Condiciones Generales"
       },
       {
-        "description": "Deportes de riesgo (submarinismo, paracaidismo, escalada, etc.) y competiciones profesionales.",
+        "description": "Asistencia sanitaria prestada en centros o servicios de la Seguridad Social o integrados en el Sistema Nacional de Salud, centros médicos o clínicas de medicina integrativa, o cualquier centro que no se limite a prestar servicios de medicina convencional según la Ley 44/2003 y el Real Decreto 1030/2006.",
         "category": "General",
-        "legal_reference": null
+        "legal_reference": "Artículo 3.C de Condiciones Limitativas y Artículo 3.C de Condiciones Generales"
       },
       {
-        "description": "Tratamientos estéticos o cosméticos, salvo reconstrucción mamaria por cáncer.",
-        "category": "Específica",
-        "legal_reference": null
-      },
-      {
-        "description": "Interrupción voluntaria del embarazo.",
-        "category": "Específica",
-        "legal_reference": null
-      },
-      {
-        "description": "Alcoholismo crónico, drogadicción e intoxicaciones por abuso de sustancias.",
+        "description": "Hospitalización por problemas de tipo social.",
         "category": "General",
-        "legal_reference": null
+        "legal_reference": "Artículo 3.D de Condiciones Limitativas y Artículo 3.D de Condiciones Generales"
       },
       {
-        "description": "Cirugía robótica, bariátrica y radiocirugía.",
-        "category": "Específica",
-        "legal_reference": null
+        "description": "Asistencia médica y/u hospitalaria prestada por facultativo que sea o haya sido cónyuge, pariente por consanguinidad o afinidad (hasta 4º grado) del tomador o asegurado, o por facultativo con relación de dependencia profesional, laboral, mercantil o de sociedad/intereses con el asegurado o tomador.",
+        "category": "General",
+        "legal_reference": "Artículo 3.E de Condiciones Limitativas y Artículo 3.E de Condiciones Generales"
+      },
+      {
+        "description": "Asistencia sanitaria derivada de alcoholismo crónico, drogadicción, intoxicaciones por abuso de alcohol, psicofármacos, estupefacientes o alucinógenos, intento de suicidio, autolesiones, enfermedades o accidentes sufridos por dolo o culpa grave del asegurado.",
+        "category": "General",
+        "legal_reference": "Artículo 3.F de Condiciones Limitativas y Artículo 3.F de Condiciones Generales"
+      },
+      {
+        "description": "Medios, procedimientos o técnicas diagnósticas, quirúrgicas o terapéuticas de aparición posterior a la fecha de contratación de la póliza, salvo comunicación escrita de la Compañía incorporando dichas técnicas a las coberturas. También excluye métodos terapéuticos, técnicas quirúrgicas o pruebas diagnósticas realizadas en ensayos clínicos o sin aprobación de la Agencia Europea del Medicamento, Agencia Española de Medicamentos y Productos Sanitarios o agencias de evaluación de tecnologías sanitarias de las CCAA.",
+        "category": "General",
+        "legal_reference": "Artículo 3.G de Condiciones Limitativas y Artículo 3.G de Condiciones Generales"
+      },
+      {
+        "description": "Servicios relacionados con patologías o tratamientos no incluidos en la cobertura de la póliza, diagnóstico y tratamientos para esterilidad/infertilidad (excepto pruebas específicas en ginecología y urología), impotencia/disfunción eréctil, interrupción voluntaria del embarazo, trasplantes de órganos/tejidos/células (excepto trasplante autólogo de médula ósea o células progenitoras de sangre periférica por tumores hematológicos y trasplante de córnea), cirugía robótica, estudios genéticos para predisposición a enfermedades (excepto estudios específicos en ginecología/obstetricia y oncología), prótesis y material implantable no especificado, intervenciones con carácter puramente estético o cosmético, tratamientos con plasma rico en plaquetas o factores de crecimiento, ácido hialurónico, terapia educativa sin patología orgánica, reconocimientos médicos preventivos generales, medicinas alternativas (naturopatía, homeopatía, acupuntura, etc.), servicios de ocio/confort/deporte, órtesis, productos ortopédicos, gafas, lentillas, aparatos auditivos, tratamientos con cámara hiperbárica, radiofrecuencia musculoesquelética (excepto articulaciones vertebrales), cirugía endoscópica de columna, técnicas quirúrgicas con láser (excepto fotocoagulación oftálmica para retinopatías isquémicas/edema macular/glaucoma/lesiones retinianas, cross linking corneal para queratocono, tratamientos de hemorroides, cirugía vascular periférica con patología, otorrinolaringología láser de CO2, fisioterapia músculo-esquelética, litotricia endoureteral/vesical por láser, vaporización/enucleación prostática con láser), gastos por viaje y desplazamiento (excepto ambulancias), cirugía refractiva, medicamentos no comercializados en España, vacunas/autovacunas, medicamentos de origen humano, terapia avanzada (génica/celular), plantas medicinales, homeopáticos, radiofármacos con fines terapéuticos (excepto Ioduro (131I) de sodio para hipertiroidismo/cáncer de tiroides y Citrato de ytrio (90Y) para sinoviortesis radioisotópica), técnicas de transferencia celular adoptiva, estudios farmacocinéticos, partos en medio acuático/a domicilio/por medios alternativos, cirugía bariátrica/metabólica, balón intragástrico, tratamientos endoscópicos de obesidad, radiocirugía, cirugía de la epilepsia, esclerosis con espuma/microespuma en angiología y cirugía vascular, tratamiento con ultrasonidos focalizados de alta intensidad.",
+        "category": "General",
+        "legal_reference": "Artículo 3.H, I, J, K, L, M, N, O, P, Q, R de Condiciones Limitativas y Artículo 3.H de Condiciones Generales"
+      },
+      {
+        "description": "Asistencia sanitaria en centros no concertados con la Compañía o en el Sistema Público de Salud.",
+        "category": "Específica a Cobertura",
+        "legal_reference": "Exclusiones en múltiples artículos de Condiciones Generales y Limitativas"
+      },
+      {
+        "description": "Asistencia sanitaria por motivos de tipo social.",
+        "category": "Específica a Cobertura",
+        "legal_reference": "Artículo 3.D de Condiciones Limitativas y Artículo 3.D de Condiciones Generales"
+      },
+      {
+        "description": "Asistencia médica por facultativo con relación de dependencia o interés con el asegurado/tomador.",
+        "category": "Específica a Cobertura",
+        "legal_reference": "Artículo 3.E de Condiciones Limitativas y Artículo 3.E de Condiciones Generales"
+      },
+      {
+        "description": "Asistencia sanitaria derivada de alcoholismo crónico, drogadicción, intoxicaciones, intento de suicidio, autolesiones o culpa grave del asegurado.",
+        "category": "Específica a Cobertura",
+        "legal_reference": "Artículo 3.F de Condiciones Limitativas y Artículo 3.F de Condiciones Generales"
+      },
+      {
+        "description": "Técnicas o tratamientos no aprobados o no incluidos en la cobertura según comunicación escrita de la Compañía.",
+        "category": "Específica a Cobertura",
+        "legal_reference": "Artículo 3.G de Condiciones Limitativas y Artículo 3.G de Condiciones Generales"
+      },
+      {
+        "description": "Servicios relacionados con patologías o tratamientos no cubiertos, esterilidad/infertilidad, trasplantes (excepto específicos), cirugía robótica, estudios genéticos no autorizados, prótesis no especificadas, intervenciones estéticas, tratamientos con plasma rico en plaquetas/factores de crecimiento, ácido hialurónico, terapias sin patología orgánica, medicinas alternativas, servicios de ocio/confort, órtesis/productos ortopédicos, tratamientos con cámara hiperbárica, radiofrecuencia no vertebral, cirugía endoscópica de columna, técnicas láser no autorizadas, gastos de viaje no en ambulancia, cirugía refractiva, medicamentos no comercializados en España, radiofármacos no autorizados, técnicas de transferencia celular, estudios farmacocinéticos, partos no convencionales, cirugía bariátrica/metabólica, radiocirugía, cirugía de la epilepsia, esclerosis con espuma, ultrasonidos focalizados de alta intensidad.",
+        "category": "Específica a Cobertura",
+        "legal_reference": "Artículo 3.H, I, J, K, L, M, N, O, P, Q, R de Condiciones Limitativas y Artículo 3.H de Condiciones Generales"
+      },
+      {
+        "description": "Enfermedades mentales y crónicas conocidas antes del viaje en cobertura en el extranjero (excepto complicaciones imprevisibles).",
+        "category": "Específica a Cobertura en el Extranjero",
+        "legal_reference": "Condiciones Limitativas, Cobertura en el Extranjero"
+      },
+      {
+        "description": "Gastos médicos en el extranjero inferiores a 3€.",
+        "category": "Específica a Cobertura en el Extranjero",
+        "legal_reference": "Condiciones Limitativas, Cobertura en el Extranjero"
+      },
+      {
+        "description": "Tratamientos prescritos en España en cobertura en el extranjero.",
+        "category": "Específica a Cobertura en el Extranjero",
+        "legal_reference": "Condiciones Limitativas, Cobertura en el Extranjero"
+      },
+      {
+        "description": "Enfermedades agudas o que requieran respuesta urgente en segunda opinión médica internacional.",
+        "category": "Específica a Cobertura de Segunda Opinión Médica",
+        "legal_reference": "Condiciones Generales, Segunda Opinión Médica"
+      },
+      {
+        "description": "Consultas o atenciones que requieran presencia física del facultativo, diagnóstico de enfermedades, prescripción de pruebas o tratamientos en servicios digitales Blua.",
+        "category": "Específica a Cobertura Digital",
+        "legal_reference": "Condiciones Generales, Cobertura Digital y a Distancia"
+      },
+      {
+        "description": "Atención a patologías congénitas o adquiridas que impidan la realización del plan en servicios digitales Blua.",
+        "category": "Específica a Cobertura Digital",
+        "legal_reference": "Condiciones Generales, Cobertura Digital y a Distancia"
+      },
+      {
+        "description": "Trastornos específicos en programas digitales Blua: bajo peso (IMC < 17), trastornos de alimentación (anorexia, bulimia), patologías médicas/pluripatologías graves, psicóticos, depresión grave, trastornos de personalidad, demencias, obesidad mórbida (IMC > 40 o > 35 con comorbilidades).",
+        "category": "Específica a Programas Digitales Blua",
+        "legal_reference": "Condiciones Limitativas, Cobertura Digital y a Distancia"
+      },
+      {
+        "description": "Enfermedades anteriores a la suscripción del seguro no declaradas en el cuestionario de salud.",
+        "category": "Específica a Obligaciones del Tomador/Asegurado",
+        "legal_reference": "Artículo 7 de Condiciones Generales"
+      },
+      {
+        "description": "Baja médica por maternidad, intervenciones quirúrgicas o tratamientos por razones estéticas (excepto secuelas de accidente), lesiones por dolo o culpa grave, alcoholismo, consumo de drogas no prescritas, perturbación mental, sonambulismo, desafío, lucha, riña (excepto legítima defensa), actuación delictiva declarada judicialmente, enfermedades anteriores a la suscripción, dolores de espalda sin evidencia médica, cefaleas y enfermedades mentales (incluyendo depresión y estrés), provocados voluntariamente por el asegurado, tentativa de suicidio en el primer año, práctica profesional de deporte, reacción o radiación nuclear, siniestros cubiertos por el Consorcio de Compensación de Seguros (terremotos, maremotos, inundaciones extraordinarias, erupciones volcánicas, tempestad ciclónica atípica, tornados, caídas de meteoritos, terrorismo, rebelión, sedición, motín, tumulto, actuaciones de Fuerzas Armadas o Cuerpos de Seguridad en tiempos de paz).",
+        "category": "Específica a Protección Total para Profesionales",
+        "legal_reference": "Condiciones Limitativas, Cobertura para Profesionales Autónomos"
+      },
+      {
+        "description": "Fallecimientos por conflictos armados, epidemias declaradas, revueltas, motines, huelgas, catástrofes nacionales.",
+        "category": "Específica a Garantía de Decesos por Accidente",
+        "legal_reference": "Condiciones Generales, Garantía de Decesos por Accidente"
+      },
+      {
+        "description": "Fisioterapia neurológica, atención temprana, terapia ocupacional, rehabilitación cardíaca ambulatoria, rehabilitación respiratoria (excepto post-cirugía torácica en ingresados), rehabilitación de ATM, vestibular, en medios acuáticos, oftalmológica o con equipamiento robótico; fisioterapia a domicilio; tratamientos de mantenimiento.",
+        "category": "Específica a Fisioterapia",
+        "legal_reference": "Condiciones Generales y Limitativas, Fisioterapia"
+      },
+      {
+        "description": "Rehabilitación neuropsicológica o estimulación cognitiva.",
+        "category": "Específica a Fisioterapia",
+        "legal_reference": "Condiciones Generales y Limitativas, Fisioterapia"
+      },
+      {
+        "description": "Logopedia para patologías no orgánicas de laringe/cuerdas vocales o fuera de las indicaciones cubiertas.",
+        "category": "Específica a Logopedia y Foniatría",
+        "legal_reference": "Condiciones Generales y Limitativas, Logopedia y Foniatría"
+      },
+      {
+        "description": "Psicoanálisis, terapia psicoanalítica, hipnosis, tratamiento de narcolepsia, rehabilitación psicosocial o neuropsiquiatría.",
+        "category": "Específica a Psicología",
+        "legal_reference": "Condiciones Generales y Limitativas, Psicología"
+      },
+      {
+        "description": "Pruebas genéticas no autorizadas (tipaje DNA HLA clase I y II, PCA3, secuenciación genómica, exoma clínico, microarray, farmacogenética excepto déficit de dihidropirimidina deshidrogenasa, terapia génica).",
+        "category": "Específica a Estudios Genéticos",
+        "legal_reference": "Condiciones Generales y Limitativas, Estudios Genéticos"
+      },
+      {
+        "description": "Determinaciones de IgE específica frente a alérgenos recombinantes e IgG4, test cualitativo de anticuerpos IgE, diagnóstico molecular de alergia (microarrays) en alergología; test de disbiosis intestinal, intolerancia alimentaria ALCAT, actividad diaminoxidasa (DAO), paneles de anticuerpos cualitativos, PCR múltiple en análisis clínicos.",
+        "category": "Específica a Especialidades Médicas",
+        "legal_reference": "Condiciones Generales y Limitativas, Alergología y Análisis Clínicos"
+      },
+      {
+        "description": "Hólter implantable subcutáneo en cardiología; crioablación y técnicas percutáneas para recambio/reparación de válvulas cardíacas en cirugía cardiovascular; laparoscopia 3D, cirugía bariátrica/metabólica, abdominoplastia en cirugía general; tratamientos odontológicos, cirugías ortognáticas, preimplantológicas y preprotésicas en cirugía maxilofacial; implantes cocleares y rinoplastias no traumáticas en otorrinolaringología; CPAP auto en terapias respiratorias; radiofármacos terapéuticos no autorizados en oncología médica; crioterapia prostática, electroporación irreversible en urología.",
+        "category": "Específica a Especialidades Médicas",
+        "legal_reference": "Condiciones Generales y Limitativas, múltiples especialidades"
+      },
+      {
+        "description": "Trasplantes heterólogos, intervención quirúrgica sobre el no nacido, cirugía robótica en trasplantes.",
+        "category": "Específica a Trasplantes",
+        "legal_reference": "Condiciones Limitativas, Exclusiones Aplicables a Todas las Coberturas"
+      },
+      {
+        "description": "Prótesis externas, prótesis personalizadas, material ortopédico, fijadores externos, materiales biológicos/sintéticos no especificados, injertos, conductos valvulados no asociados a cirugía valvular aórtica, válvulas cardíacas y dispositivos de reparación valvular implantados por vía percutánea o transapical, bombas implantables para infusión de medicamentos, electrodos de estimulación medular, desfibriladores, corazón artificial.",
+        "category": "Específica a Prótesis e Implantes",
+        "legal_reference": "Condiciones Limitativas, Exclusiones Aplicables a Todas las Coberturas"
+      },
+      {
+        "description": "Cirugías de mama con carácter profiláctico (excepto criterios específicos), cirugías para corregir hipertrofias mamarias/ginecomastias, reconstrucción mamaria (excepto técnicas específicas), complicaciones derivadas de intervenciones estéticas.",
+        "category": "Específica a Cirugía de Mama",
+        "legal_reference": "Condiciones Limitativas, Exclusiones Aplicables a Todas las Coberturas"
+      },
+      {
+        "description": "Pruebas genéticas no autorizadas en ginecología/obstetricia (niveles de PLGF y SFLT1 para preeclampsia).",
+        "category": "Específica a Obstetricia y Ginecología",
+        "legal_reference": "Condiciones Generales y Limitativas, Obstetricia y Ginecología"
+      },
+      {
+        "description": "Reconocimientos médicos generales de carácter preventivo (excepto coberturas específicas).",
+        "category": "Específica a Medicina Preventiva",
+        "legal_reference": "Condiciones Limitativas, Exclusiones Aplicables a Todas las Coberturas"
+      },
+      {
+        "description": "Prótesis testicular, prótesis de mama y expansores no asociados a cirugía tumoral o mastectomía profiláctica por BRCA1/BRCA2.",
+        "category": "Específica a Prótesis e Implantes",
+        "legal_reference": "Condiciones Generales y Limitativas, Prótesis"
       }
     ],
     "limits_and_restrictions": [
       {
+        "coverage_name": "Cobertura en el Extranjero",
+        "limit_type": "maximum_amount",
+        "limit_value": "12.000€ por asegurado y anualidad de póliza",
+        "conditions": "Válido para estancias de hasta 90 días consecutivos desde el inicio del viaje. Excluye gastos médicos inferiores a 3€, enfermedades crónicas conocidas antes del viaje (excepto complicaciones imprevisibles), enfermedades mentales y tratamientos prescritos en España."
+      },
+      {
         "coverage_name": "Psicología",
         "limit_type": "sessions_per_year",
-        "limit_value": "15 sesiones",
-        "conditions": "Requiere prescripción de psiquiatra, médico de familia, oncólogo o pediatra."
+        "limit_value": "15 sesiones por asegurado y anualidad",
+        "conditions": "Requiere prescripción por psiquiatra, médico asesor de salud familiar, pediatra u oncólogo médico."
       },
       {
         "coverage_name": "Psiquiatría",
         "limit_type": "days_per_year",
-        "limit_value": "50 días",
-        "conditions": "Solo para brotes agudos en régimen de ingreso."
+        "limit_value": "50 días por asegurado y anualidad",
+        "conditions": "Solo cubre ingresos en régimen de hospitalización para tratamiento de brotes agudos."
       },
       {
-        "coverage_name": "Podología",
+        "coverage_name": "Podología (Quiropodia)",
         "limit_type": "sessions_per_year",
-        "limit_value": "12 sesiones",
-        "conditions": "Exclusivamente quiropodia."
+        "limit_value": "12 sesiones por asegurado y anualidad",
+        "conditions": "Exclusivamente para eliminación de callosidades y alteraciones en uñas de los pies."
+      },
+      {
+        "coverage_name": "Rehabilitación de Suelo Pélvico",
+        "limit_type": "sessions_per_year",
+        "limit_value": "10 sesiones por parto",
+        "conditions": "Solo para mujeres con incontinencia urinaria moderada-severa derivada de un parto, con límite máximo de 1 año después del parto."
       },
       {
         "coverage_name": "Logopedia y Foniatría",
         "limit_type": "sessions_per_year",
-        "limit_value": "80 sesiones",
-        "conditions": "Solo para patologías orgánicas o procesos tras accidente cerebrovascular agudo."
+        "limit_value": "80 sesiones por asegurado y anualidad",
+        "conditions": "Requiere prescripción de especialista en otorrinolaringología o neurólogo y autorización previa."
       },
       {
-        "coverage_name": "Asistencia en el extranjero",
-        "limit_type": "days_per_year",
-        "limit_value": "90 días",
-        "conditions": "Límite de días consecutivos por viaje."
+        "coverage_name": "Ambulancia",
+        "limit_type": "coverage_scope",
+        "limit_value": "Traslados en ambulancia terrestre dentro de territorio nacional para hospitalización, urgencias, quimioterapia y radioterapia en hospital de día",
+        "conditions": "No incluye traslados para fisioterapia, pruebas diagnósticas, consultas ni servicios no concertados."
+      },
+      {
+        "coverage_name": "Protección Total para Profesionales (Auxiliar a Domicilio)",
+        "limit_type": "hours_per_month",
+        "limit_value": "30 horas en 1 mes (mínimo 2 horas continuas/día)",
+        "conditions": "Distribuidas durante un período máximo de 1 mes. Número de horas basado en valoración objetiva del grado de autonomía."
+      },
+      {
+        "coverage_name": "Protección Total para Profesionales (Envío de Medicamentos)",
+        "limit_type": "times_per_week",
+        "limit_value": "2 veces por semana durante 2 semanas",
+        "conditions": "Excluye coste del medicamento."
+      },
+      {
+        "coverage_name": "Protección Total para Profesionales (Garantía de Movilidad)",
+        "limit_type": "hours_per_year",
+        "limit_value": "20 horas por anualidad",
+        "conditions": "2 servicios de taxi/semana en radio de 30 km desde domicilio."
+      },
+      {
+        "coverage_name": "Protección Total para Profesionales (Protección de Pagos)",
+        "limit_type": "maximum_amount",
+        "limit_value": "200€ por póliza y anualidad",
+        "conditions": "1 mensualidad de prima a partir del 3er día de baja médica o hospitalización. Hasta 2 mensualidades adicionales si la baja se prolonga más de 2 o 3 meses consecutivos."
+      },
+      {
+        "coverage_name": "Garantía de Decesos por Accidente",
+        "limit_type": "maximum_amount",
+        "limit_value": "5.250€",
+        "conditions": "Incluye servicio fúnebre, traslado nacional y vehículo para acompañamiento. Excluye gastos de funeral e inhumación."
+      },
+      {
+        "coverage_name": "Fisioterapia (Ondas de Choque)",
+        "limit_type": "sessions_per_joint_per_year",
+        "limit_value": "5 sesiones por articulación/año",
+        "conditions": "Solo para lesiones osteotendinosas crónicas (más de 6 meses de evolución) del aparato locomotor."
+      },
+      {
+        "coverage_name": "Terapias Respiratorias Domiciliarias (Oxigenoterapia)",
+        "limit_type": "hours_per_day",
+        "limit_value": "15 horas diarias",
+        "conditions": "Requiere prescripción médica. Solo cubre un tipo de oxigenoterapia (excluye concentrador portátil)."
+      },
+      {
+        "coverage_name": "Parto o Cesárea",
+        "limit_type": "waiting_period_days",
+        "limit_value": "8 meses",
+        "conditions": "Excluye partos prematuros (menos de 37 semanas)."
+      },
+      {
+        "coverage_name": "Intervenciones Quirúrgicas (Grupos 0 al II)",
+        "limit_type": "waiting_period_days",
+        "limit_value": "3 meses",
+        "conditions": "Según clasificación de la Organización Médica Colegial."
+      },
+      {
+        "coverage_name": "Intervenciones Quirúrgicas (Grupos III al VIII)",
+        "limit_type": "waiting_period_days",
+        "limit_value": "10 meses",
+        "conditions": "Según clasificación de la Organización Médica Colegial."
+      },
+      {
+        "coverage_name": "Métodos Terapéuticos Complejos",
+        "limit_type": "waiting_period_days",
+        "limit_value": "10 meses",
+        "conditions": "Incluye litotricia, radioterapia, quimioterapia, etc."
+      },
+      {
+        "coverage_name": "Pruebas Diagnósticas Complejas",
+        "limit_type": "waiting_period_days",
+        "limit_value": "6 meses",
+        "conditions": "Incluye TAC, resonancias magnéticas, PET, etc."
+      },
+      {
+        "coverage_name": "Vasectomía y Ligadura de Trompas",
+        "limit_type": "waiting_period_days",
+        "limit_value": "10 meses",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Cobertura Dental (Urgencias)",
+        "limit_type": "maximum_amount",
+        "limit_value": "300€ por asegurado",
+        "conditions": "Excluye endodoncias, reconstrucciones estéticas, limpieza bucal, prótesis, fundas e implantes."
+      },
+      {
+        "coverage_name": "Cobertura en el Extranjero (Prolongación de Estancia en Hotel)",
+        "limit_type": "days_and_amount",
+        "limit_value": "60€ por día, hasta 10 días",
+        "conditions": "Solo para acompañante asegurado."
+      },
+      {
+        "coverage_name": "Cobertura en el Extranjero (Traslado de Familiar)",
+        "limit_type": "days_and_amount",
+        "limit_value": "60€ por día, hasta 5 días",
+        "conditions": "Solo si hospitalización del asegurado supera 5 días y ningún familiar directo está presente."
+      },
+      {
+        "coverage_name": "Cobertura en el Extranjero (Adelanto de Fondos)",
+        "limit_type": "maximum_amount",
+        "limit_value": "1.500€",
+        "conditions": "Requiere aval o garantía."
+      },
+      {
+        "coverage_name": "Cobertura en el Extranjero (Asistencia Jurídica)",
+        "limit_type": "maximum_amount",
+        "limit_value": "1.500€",
+        "conditions": null
+      },
+      {
+        "coverage_name": "Cobertura en el Extranjero (Adelanto de Fianza Penal)",
+        "limit_type": "maximum_amount",
+        "limit_value": "10.000€",
+        "conditions": "Requiere aval o garantía. Devolución en plazo máximo de 2 meses."
+      },
+      {
+        "coverage_name": "Cobertura en el Extranjero (Envío de Medicamentos)",
+        "limit_type": "coverage_scope",
+        "limit_value": "Organización y envío de medicamentos prescritos no disponibles en el lugar de estancia",
+        "conditions": "Excluye casos de no disponibilidad en canales habituales de distribución en España. El asegurado debe reembolsar el coste del medicamento."
+      },
+      {
+        "coverage_name": "Cobertura en el Extranjero (Envío de Documentos y Objetos Personales)",
+        "limit_type": "weight_and_amount",
+        "limit_value": "Paquetes de hasta 10 kg",
+        "conditions": "Solo para objetos imprescindibles olvidados o recuperados tras robo."
       }
     ],
     "obligations": {
       "general_obligations": [
-        "Declarar con veracidad el estado de salud en el cuestionario",
-        "Pago de la prima anual o fraccionada",
-        "Pago de los copagos por uso de servicios",
-        "Comunicar cambio de residencia fiscal"
+        "El tomador y asegurado deben declarar de forma veraz y completa en el cuestionario de salud todas las circunstancias conocidas que puedan influir en la valoración del riesgo (enfermedades, lesiones, patologías congénitas, tratamientos, sintomatología, etc.).",
+        "Pagar las primas y copagos en las fechas y formas establecidas (domiciliación bancaria, sin aceptación de efectivo).",
+        "Comunicar cualquier cambio de residencia fiscal o domicilio con antelación mínima de 8 días para solicitud de servicios.",
+        "Presentar la tarjeta de la Compañía y DNI (si requerido) al recibir servicios.",
+        "Subsanar cualquier divergencia entre el contrato y la solicitud en el plazo de 1 mes desde la entrega del contrato.",
+        "Facilitar informes médicos y presupuestos cuando la Compañía lo requiera para determinar cobertura.",
+        "Colaborar con la Compañía en la tramitación de siniestros y reclamaciones, proporcionando toda la documentación necesaria.",
+        "No ocultar información relevante en el cuestionario de salud, ya que puede derivar en exclusión de coberturas relacionadas con la omisión."
       ],
       "claim_notification_deadline_days": 7,
       "claim_obligations": [
-        "Presentar la tarjeta sanitaria y DNI para recibir servicios",
-        "Notificar ingreso urgente en centros ajenos en máx. 7 días",
-        "Aportar informes médicos cuando sean requeridos para autorizaciones"
+        "En caso de urgencia vital en el extranjero, contactar con la Compañía antes de recibir prestación médica (salvo urgencia vital).",
+        "En urgencias vitales en territorio nacional, notificar el siniestro a la Compañía en plazo máximo de 7 días tras el ingreso.",
+        "Entregar certificado médico oficial de defunción en caso de fallecimiento por accidente para tramitación de garantía de decesos.",
+        "Facilitar toda la documentación requerida por la Compañía para la tramitación de siniestros (informes médicos, facturas, justificantes, etc.).",
+        "En coberturas en el extranjero, contactar con la Compañía antes de recibir prestación médica (salvo urgencia vital) para autorización previa."
       ]
     },
     "contract_terms": {
-      "duration": "Anual",
+      "duration": "Anual con renovación automática",
       "renewal_type": "automatic",
-      "cancellation_notice_days_policyholder": 30,
-      "cancellation_notice_days_insurer": 60,
+      "cancellation_notice_days_policyholder": 1,
+      "cancellation_notice_days_insurer": 2,
       "termination_causes": [
-        "Fallecimiento del tomador",
+        "Fallecimiento del tomador (salvo cambio de tomador por este motivo)",
+        "Decisión unilateral del tomador (comunicada por escrito con 1 mes de antelación a la fecha de renovación)",
+        "Decisión unilateral de la Compañía (comunicada por escrito con 2 meses de antelación a la fecha de renovación, salvo que el asegurado esté en tratamiento hospitalario)",
         "Impago de la prima",
-        "Pérdida de residencia fiscal en España",
-        "Fraude en la contratación",
-        "Decisión unilateral al vencimiento con preaviso"
+        "Fallecimiento del último asegurado en la póliza",
+        "Pérdida de la condición de residente fiscal en España por el último asegurado",
+        "Último asegurado menor de 3 años",
+        "Actuación del asegurado que atente contra el derecho al honor, dignidad personal o sea constitutiva de delito",
+        "Fraude del tomador/asegurado (proporcionar información no verdadera en la contratación)"
       ],
       "payment_method": "Domiciliación bancaria",
       "payment_frequency": [
@@ -238,45 +884,51 @@
     },
     "pricing": {
       "base_premium": null,
-      "copay_info": "Producto con copago proporcional al uso de servicios médicos.",
+      "copay_info": "Copagos proporcionales al uso de servicios, con importes especificados en Condiciones Particulares. Incluye participación en el coste de actos médicos, pruebas diagnósticas, hospitalización, etc.",
       "pricing_factors": [
         "Edad de los asegurados",
-        "Código postal de la unidad familiar"
+        "Código postal de la unidad familiar (zona geográfica)",
+        "Frecuencia de uso de prestaciones",
+        "Innovaciones tecnológicas médicas no cubiertas inicialmente",
+        "Aumento del coste de servicios sanitarios"
       ],
-      "discounts": null
+      "discounts": [
+        "Descuentos por pago anual frente a fraccionamiento",
+        "Posibles descuentos por bundling con otros productos del grupo (no especificados en documentos)"
+      ]
     },
     "geographic_coverage": {
       "primary_territory": "España",
       "worldwide_coverage": [
-        "Asistencia de urgencias en el extranjero",
+        "Cobertura en el Extranjero (urgencias para estancias de hasta 90 días)",
         "Segunda opinión médica internacional"
       ],
-      "special_conditions_abroad": "Máximo 12.000€ y 90 días por viaje. Se requiere contacto previo con la plataforma de asistencia."
+      "special_conditions_abroad": "Requiere contacto previo con la Compañía antes de recibir prestación médica (salvo urgencia vital). Excluye enfermedades crónicas conocidas antes del viaje (excepto complicaciones imprevisibles) y enfermedades mentales."
     },
     "source_documents": [
       {
-        "filename": "ccggsalud-completo-copago-autonomo.md",
-        "document_type": "general_conditions",
-        "extraction_confidence": 1.0
-      },
-      {
-        "filename": "ccllsalud-completo-copago-autonomo.md",
+        "filename": "salud_completo_autonomos_cl.md",
         "document_type": "limiting_conditions",
         "extraction_confidence": 1.0
       },
       {
-        "filename": "folleto-salud-completo-copago-autonomo.md",
+        "filename": "salud_completo_autonomos_cg.md",
+        "document_type": "general_conditions",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "salud_completo_autonomos_folleto.md",
         "document_type": "brochure",
-        "extraction_confidence": 1.0
+        "extraction_confidence": 0.9
       },
       {
-        "filename": "guia-de-uso-del-segurosalud-completo-copago-autonomo.md",
-        "document_type": "usage_guide",
-        "extraction_confidence": 1.0
-      },
-      {
-        "filename": "ipidsalud-completo-copago-autonomo.md",
+        "filename": "salud_completo_autonomos_ipid.md",
         "document_type": "pid",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "salud_completo_autonomos_guia.md",
+        "document_type": "usage_guide",
         "extraction_confidence": 1.0
       }
     ]

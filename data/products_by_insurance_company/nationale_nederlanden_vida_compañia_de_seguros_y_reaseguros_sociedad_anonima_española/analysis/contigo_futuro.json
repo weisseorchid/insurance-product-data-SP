@@ -1,0 +1,429 @@
+{
+  "product_id": "urn:C0736-05",
+  "company_key": "C0736",
+  "product_name": "contigo_futuro",
+  "branches": [
+    "00"
+  ],
+  "source_url": "https://www.nnespana.es/ahorro-inversion/plan-inversion-creciente-flexible",
+  "document_references": [],
+  "analysis_path": null,
+  "fetched_at": null,
+  "metadata": {
+    "analyzed_at": "2026-12-24T10:04:08.500262+00:00",
+    "analyzer_version": "1.0.0",
+    "quality_flags": {
+      "has_known_quality_issues": false,
+      "untrusted": false,
+      "incomplete_inputs": false
+    },
+    "analysis_provenance": {
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "schema_version": "1.0",
+      "prompt_hash": "101687f9bf23a517d087d63785a0641177d5d15e5adc5d52209cedccd8df78a5",
+      "input_hash": "a8ee2ae5a82eb89c2c3e476d45ac62a91df001493c69a9f925f7840880921d86",
+      "markdown_hashes": {
+        "contigo_futuro_cg.md": "1127d3e83534d8506c1b8352aee4ca869b83474c71ff68587cacd1817d076b8b",
+        "contigo_futuro_folleto.md": "8f368de93a477dd47f459ec9df16c7ab00265d5bb96538bdce2502362d24546c",
+        "contigo_futuro_kid.md": "89f89298b4d7f380d8670a566fadbf6079791c3c71490058a6aa480301bc2084"
+      },
+      "markdown_files": [
+        "contigo_futuro_cg.md",
+        "contigo_futuro_folleto.md",
+        "contigo_futuro_kid.md"
+      ]
+    }
+  },
+  "analysis": {
+    "product_summary": {
+      "product_type": "Seguro de vida modalidad unit linked (ahorro-inversión)",
+      "target_audience": "Personas físicas residentes fiscales en España con edad entre 18 y 70 años, con capacidad de soportar pérdidas de hasta un 20% de las primas pagadas destinadas a inversión y horizonte temporal de inversión no inferior a 10 años",
+      "description_es": "Contigo Futuro es un seguro de vida de la modalidad unit linked que combina ahorro e inversión, permitiendo al tomador crear un capital para cumplir objetivos financieros a largo plazo (jubilación, educación de hijos, libertad financiera, etc.) mientras protege a sus beneficiarios en caso de fallecimiento o invalidez permanente absoluta. El producto ofrece una garantía diaria y creciente del 80% del mayor valor alcanzado por la inversión o, como mínimo, del 80% de las primas pagadas destinadas a inversión. Incluye flexibilidad en aportaciones (primas periódicas mínimas anuales de 1.000€, 1.300€, 1.700€ o 2.000€, con posibilidad de primas extraordinarias), gestión profesional de la inversión con enfoque en rentabilidad y protección, y cobertura por fallecimiento (valor de la inversión + 3.000€) e invalidez permanente absoluta (liberación de prima mínima anual). El tomador asume el riesgo de la inversión, pero con un límite de pérdida máxima del 20% de las primas pagadas destinadas a inversión. El producto promueve la inversión socialmente responsable (ASG) y permite rescates parciales o totales tras la primera anualidad, con costes de salida anticipada decrecientes.",
+      "description_en": "Contigo Futuro is a unit-linked life insurance product that combines savings and investment, allowing the policyholder to build capital for long-term financial goals (retirement, children's education, financial freedom, etc.) while protecting beneficiaries in case of death or permanent absolute disability. The product offers a daily and growing guarantee of 80% of the highest investment value achieved or, at minimum, 80% of the investment premiums paid. It includes flexibility in contributions (minimum annual periodic premiums of €1,000, €1,300, €1,700, or €2,000, with the option of extraordinary premiums), professional investment management focused on profitability and protection, and coverage for death (investment value + €3,000) and permanent absolute disability (waiver of minimum annual premium). The policyholder assumes the investment risk, but with a maximum loss limit of 20% of the investment premiums paid. The product promotes socially responsible investment (ESG) and allows partial or total withdrawals after the first year, with decreasing early exit costs.",
+      "key_benefits": [
+        "Garantía diaria y creciente del 80% del mayor valor alcanzado por la inversión o del 80% de las primas pagadas destinadas a inversión",
+        "Flexibilidad en aportaciones: primas periódicas mínimas anuales de 1.000€, 1.300€, 1.700€ o 2.000€, con posibilidad de primas extraordinarias",
+        "Cobertura por fallecimiento: valor de la inversión + 3.000€",
+        "Cobertura por invalidez permanente absoluta: liberación de prima mínima anual hasta los 67 años",
+        "Gestión profesional de la inversión con enfoque en rentabilidad y protección, incluyendo activos de protección para garantizar el capital",
+        "Inversión socialmente responsable (ASG)",
+        "Rescates parciales o totales tras la primera anualidad, con costes de salida anticipada decrecientes",
+        "Posibilidad de contratar hasta 2 pólizas por tomador",
+        "Disponibilidad total de la inversión tras el primer año (con costes de salida si se rescata antes del 5º año)"
+      ],
+      "insurance_company": "Nationale-Nederlanden Vida, Compañía de Seguros y Reaseguros, S.A.E.",
+      "administrative_code": "C0736"
+    },
+    "coverages": [
+      {
+        "name": "Garantía de la inversión",
+        "category": "basic",
+        "description": "Garantiza al tomador que, en la fecha de vencimiento, el valor de su inversión será como mínimo el mayor de los siguientes importes: (1) el 80% del mayor valor alcanzado por su inversión a lo largo de la vida del contrato, o (2) el 80% de las primas pagadas destinadas a inversión. El capital garantizado se calcula diariamente y crece con las subidas de los mercados, manteniéndose en caso de caídas. El tomador asume el riesgo de la inversión, pero con un límite de pérdida máxima del 20% de las primas pagadas destinadas a inversión.",
+        "covered_events": [
+          "Vencimiento de la póliza",
+          "Rescate total o parcial",
+          "Fallecimiento del asegurado"
+        ],
+        "benefits": [
+          "Capital garantizado igual al mayor valor entre el 80% del valor más alto alcanzado por la inversión o el 80% de las primas pagadas destinadas a inversión"
+        ],
+        "capital_or_limit": "80% del mayor valor alcanzado por la inversión o 80% de las primas pagadas destinadas a inversión (mínimo)",
+        "waiting_period_days": null,
+        "conditions": [
+          "El capital garantizado nunca podrá ser inferior al 80% de las primas pagadas destinadas a inversión",
+          "En caso de caídas drásticas y continuadas de los mercados, la Compañía puede trasladar el 100% del valor de la inversión a activos de protección para mantener la garantía",
+          "Si el 100% de la inversión está en activos de protección durante más de 2 años (6 meses si no se aportan primas periódicas), la Compañía puede revisar a la baja el importe de la garantía, nunca por debajo del 80% de las primas pagadas destinadas a inversión"
+        ]
+      },
+      {
+        "name": "Garantía de fallecimiento básica",
+        "category": "basic",
+        "description": "Si el asegurado fallece durante la vigencia de la póliza, la Compañía pagará al beneficiario el valor de la inversión más tres mil euros (3.000€).",
+        "covered_events": [
+          "Fallecimiento del asegurado"
+        ],
+        "benefits": [
+          "Pago al beneficiario del valor de la inversión + 3.000€"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "La garantía se activa automáticamente si el asegurado fallece durante la vigencia de la póliza"
+        ]
+      },
+      {
+        "name": "Garantía de fallecimiento Plus",
+        "category": "optional",
+        "description": "Garantía opcional que, si está contratada, paga al beneficiario un capital adicional en caso de fallecimiento del asegurado. El importe adicional es igual a la suma de las primas periódicas mínimas de contratación pactadas en el contrato desde el momento de comunicación del fallecimiento hasta la edad de 70 años del asegurado.",
+        "covered_events": [
+          "Fallecimiento del asegurado"
+        ],
+        "benefits": [
+          "Pago al beneficiario del valor de la inversión + 3.000€ (garantía básica) + suma de las primas periódicas mínimas de contratación pactadas hasta los 70 años"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "El tomador debe pagar una prima adicional igual al 2% de la prima periódica mínima de contratación",
+          "La garantía se anula automáticamente si el tomador deja de pagar la prima periódica mínima pactada",
+          "No es acumulable con la garantía de invalidez permanente absoluta"
+        ]
+      },
+      {
+        "name": "Garantía de invalidez permanente absoluta (IPA)",
+        "category": "basic",
+        "description": "Protege económicamente al asegurado en caso de invalidez permanente absoluta reconocida antes de cumplir 67 años. El tomador queda liberado del pago de la prima periódica mínima anual de contratación hasta la edad de 67 años, mientras persista la situación de invalidez. La invalidez debe estar reconocida mediante resolución definitiva y firme por la Seguridad Social u organismo competente, o mediante certificado médico y pruebas suficientes si el asegurado no está incluido en un Régimen de la Seguridad Social.",
+        "covered_events": [
+          "Invalidez permanente absoluta del asegurado antes de los 67 años"
+        ],
+        "benefits": [
+          "Liberación del pago de la prima periódica mínima anual de contratación hasta los 67 años",
+          "Mantenimiento de la póliza en vigor (en situación de 'póliza reducida' si no se pagan primas)"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "La invalidez debe ser reconocida antes de los 67 años",
+          "El tomador debe estar al corriente del pago de las primas para que la garantía sea efectiva",
+          "La garantía se anula automáticamente si el tomador deja de pagar la prima periódica mínima pactada",
+          "No es acumulable con la garantía de fallecimiento Plus"
+        ]
+      },
+      {
+        "name": "Servicio de gestión y administración de inversiones",
+        "category": "included_service",
+        "description": "Servicio incluido que gestiona profesionalmente la inversión del tomador, distribuyendo los activos entre fondos de inversión (con enfoque en renta variable) y activos de protección (activos líquidos de bajo riesgo) para optimizar rentabilidad y protección. La Compañía puede modificar la distribución entre fondos y activos de protección según la evolución del mercado.",
+        "covered_events": [
+          "Inversión activa del tomador"
+        ],
+        "benefits": [
+          "Gestión profesional de la inversión con enfoque en rentabilidad y protección",
+          "Distribución diaria de activos para aprovechar oportunidades y controlar riesgos",
+          "Inversión socialmente responsable (ASG) en fondos seleccionados"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "La política de inversión está detallada en las Condiciones Especiales",
+          "La Compañía puede realizar cambios en la distribución de fondos y activos de protección, notificándolos al tomador"
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "description": "Suicidio del asegurado o muerte a consecuencia de intento de suicidio si ocurre durante el primer año del seguro.",
+        "category": "General",
+        "legal_reference": "Artículo 12.a de las Condiciones Generales"
+      },
+      {
+        "description": "Conflicto armado, aunque no haya precedido declaración de guerra.",
+        "category": "General",
+        "legal_reference": "Artículo 12.b de las Condiciones Generales"
+      },
+      {
+        "description": "Situaciones calificadas por el gobierno de la nación como 'catástrofe o calamidad nacional'.",
+        "category": "General",
+        "legal_reference": "Artículo 12.c de las Condiciones Generales"
+      },
+      {
+        "description": "Acción de la energía nuclear, salvo que se produzca por aplicaciones en tratamiento médico del asegurado.",
+        "category": "General",
+        "legal_reference": "Artículo 12.d de las Condiciones Generales"
+      },
+      {
+        "description": "Enfermedad o defecto físico o mental preexistente a la fecha de inicio del contrato.",
+        "category": "Específica a cobertura de invalidez permanente absoluta",
+        "legal_reference": "Artículo 14.a de las Condiciones Generales"
+      },
+      {
+        "description": "Si el asegurado, previamente a la contratación de la póliza, está tramitando con los organismos públicos competentes un procedimiento de invalidez.",
+        "category": "Específica a cobertura de invalidez permanente absoluta",
+        "legal_reference": "Artículo 14.b de las Condiciones Generales"
+      },
+      {
+        "description": "Si la situación de invalidez permanente absoluta se produce una vez que el asegurado ha cumplido los 67 años.",
+        "category": "Específica a cobertura de invalidez permanente absoluta",
+        "legal_reference": "Artículo 14.c de lasCondiciones Generales"
+      },
+      {
+        "description": "Participación intencional del asegurado en actividades criminales.",
+        "category": "Específica a cobertura de invalidez permanente absoluta",
+        "legal_reference": "Artículo 14.d de las Condiciones Generales"
+      },
+      {
+        "description": "Imprudencia temeraria del asegurado, excepto si es por razón de ejecutar un deber profesional declarado, legítima defensa o salvamento de personas, animales o cosas.",
+        "category": "Específica a cobertura de invalidez permanente absoluta",
+        "legal_reference": "Artículo 14.e de las Condiciones Generales"
+      },
+      {
+        "description": "Situaciones políticas o sociales extraordinarias, como guerra declarada o no declarada, motín, revolución o tumulto popular.",
+        "category": "Específica a cobertura de invalidez permanente absoluta",
+        "legal_reference": "Artículo 14.f de las Condiciones Generales"
+      },
+      {
+        "description": "Fenómenos sísmicos o meteorológicos de carácter extraordinario, como temblor de tierra, erupción volcánica o inundación.",
+        "category": "Específica a cobertura de invalidez permanente absoluta",
+        "legal_reference": "Artículo 14.g de las Condiciones Generales"
+      },
+      {
+        "description": "Reacciones nucleares o radioactividad, salvo las aplicaciones en tratamiento médico del asegurado.",
+        "category": "Específica a cobertura de invalidez permanente absoluta",
+        "legal_reference": "Artículo 14.h de las Condiciones Generales"
+      },
+      {
+        "description": "Invalidez permanente absoluta declarada en países fuera de la Unión Europea.",
+        "category": "Específica a cobertura de invalidez permanente absoluta",
+        "legal_reference": "Artículo 14.i de las Condiciones Generales"
+      },
+      {
+        "description": "Riesgos de carácter extraordinario sobre las personas, cubiertos o excluidos por el Consorcio de Compensación de Seguros (ej.: motines, rebeliones, actos terroristas, fenómenos naturales no cubiertos, etc.).",
+        "category": "General",
+        "legal_reference": "Artículo 12 (fallecimiento) y Artículo 14 (invalidez) de las Condiciones Generales; Artículo 36 de las Condiciones Generales; Normativa del Consorcio de Compensación de Seguros"
+      },
+      {
+        "description": "Falta de pago de la primera prima periódica mínima de contratación (el contrato no entra en vigor).",
+        "category": "General",
+        "legal_reference": "Artículo 6.a de las Condiciones Generales"
+      },
+      {
+        "description": "Cancelación de la póliza si el tomador reúne las condiciones para ser considerado como 'US Person' (residencia, contacto o permiso de residencia en EE.UU.).",
+        "category": "General",
+        "legal_reference": "Artículo 25.f de las Condiciones Generales"
+      },
+      {
+        "description": "Cancelación de la póliza si, tras la primera anualidad, el valor total de la inversión es igual o inferior a 500€ y no se ha cubierto el importe de la prima periódica mínima anual de contratación.",
+        "category": "General",
+        "legal_reference": "Artículo 6.b y Artículo 25.c de las Condiciones Generales"
+      },
+      {
+        "description": "Cancelación de la póliza por fraude del tomador o del asegurado.",
+        "category": "General",
+        "legal_reference": "Artículo 25.e de las Condiciones Generales"
+      },
+      {
+        "description": "Cancelación de la póliza por vencimiento del contrato.",
+        "category": "General",
+        "legal_reference": "Artículo 25.d de las Condiciones Generales"
+      }
+    ],
+    "limits_and_restrictions": [
+      {
+        "coverage_name": "Garantía de la inversión",
+        "limit_type": "maximum_amount",
+        "limit_value": "80% del mayor valor alcanzado por la inversión o 80% de las primas pagadas destinadas a inversión (mínimo)",
+        "conditions": "El capital garantizado nunca podrá ser inferior al 80% de las primas pagadas destinadas a inversión. En caso de caídas drásticas y continuadas de los mercados, la Compañía puede trasladar el 100% del valor de la inversión a activos de protección para mantener la garantía. Si el 100% de la inversión está en activos de protección durante más de 2 años (6 meses si no se aportan primas periódicas), la Compañía puede revisar a la baja el importe de la garantía, nunca por debajo del 80% de las primas pagadas destinadas a inversión."
+      },
+      {
+        "coverage_name": "Garantía de fallecimiento básica",
+        "limit_type": "maximum_amount",
+        "limit_value": "Valor de la inversión + 3.000€",
+        "conditions": "La garantía se activa automáticamente si el asegurado fallece durante la vigencia de la póliza."
+      },
+      {
+        "coverage_name": "Garantía de fallecimiento Plus",
+        "limit_type": "maximum_amount",
+        "limit_value": "Suma de las primas periódicas mínimas de contratación pactadas desde el momento de comunicación del fallecimiento hasta la edad de 70 años",
+        "conditions": "El tomador debe pagar una prima adicional igual al 2% de la prima periódica mínima de contratación. La garantía se anula automáticamente si el tomador deja de pagar la prima periódica mínima pactada."
+      },
+      {
+        "coverage_name": "Garantía de invalidez permanente absoluta",
+        "limit_type": "age_limit",
+        "limit_value": "Hasta los 67 años del asegurado",
+        "conditions": "La invalidez debe ser reconocida antes de los 67 años. El tomador debe estar al corriente del pago de las primas para que la garantía sea efectiva."
+      },
+      {
+        "coverage_name": "Rescate parcial",
+        "limit_type": "percentage_of_investment",
+        "limit_value": "30% del valor total de la inversión en fondos líquidos",
+        "conditions": "El importe mínimo de rescate parcial es de 500€. Tras un rescate parcial, el valor de la inversión de la póliza debe ser superior a 1.000€. Si fuera inferior, se procederá al rescate total. Los rescates parciales sucesivos solo pueden solicitarse una vez transcurridos 30 días naturales desde el rescate parcial anterior."
+      },
+      {
+        "coverage_name": "Rescate total",
+        "limit_type": "waiting_period",
+        "limit_value": "1 año desde la contratación",
+        "conditions": "El tomador puede ejercitar el derecho de rescate total en cualquier momento una vez transcurrida la primera anualidad de la póliza."
+      },
+      {
+        "coverage_name": "Prima periódica mínima anual de contratación",
+        "limit_type": "minimum_amount",
+        "limit_value": "1.000€, 1.300€, 1.700€ o 2.000€",
+        "conditions": "El tomador elige el importe de la prima periódica anual de contratación al contratar el plan. Una vez elegida, no puede ser modificada. La prima periódica mínima anual de contratación se destina a la adquisición de unidades de cuenta, excepto un 4% que se detrae para la garantía de invalidez permanente absoluta."
+      },
+      {
+        "coverage_name": "Prima extraordinaria recurrente",
+        "limit_type": "annual_limit",
+        "limit_value": "Hasta 8.000€ anuales (solo si el tomador ha contratado el límite máximo de 2.000€ de prima periódica mínima)",
+        "conditions": "Importe mínimo anual: 100€ (abonados con la misma periodicidad que la prima periódica mínima anual de contratación)."
+      },
+      {
+        "coverage_name": "Prima extraordinaria única",
+        "limit_type": "annual_limit",
+        "limit_value": "Hasta 10.000€ anuales (con límite adicional de 2.500€ al trimestre)",
+        "conditions": "Importe mínimo por prima extraordinaria: 500€. Las primas extraordinarias únicas aportadas no podrán superar los 10.000€ anuales."
+      },
+      {
+        "coverage_name": "Prima total anual (periódica + extraordinaria)",
+        "limit_type": "annual_limit",
+        "limit_value": "20.000€",
+        "conditions": "La suma de primas periódicas y extraordinarias recurrentes no podrá superar los 10.000€ en cada anualidad. La suma total de primas pagadas no podrá superar los 20.000€ en cada anualidad."
+      },
+      {
+        "coverage_name": "Prima de fallecimiento Plus",
+        "limit_type": "percentage_of_premium",
+        "limit_value": "2% de la prima periódica mínima de contratación",
+        "conditions": "El tomador que haya contratado la garantía de fallecimiento Plus pagará una prima adicional igual al 2% de la prima periódica mínima de contratación."
+      },
+      {
+        "coverage_name": "Coste de gestión y administración de inversiones",
+        "limit_type": "annual_percentage",
+        "limit_value": "1,50% anual",
+        "conditions": "Los costes están detallados en las Condiciones Particulares y se detraen del valor de la inversión."
+      },
+      {
+        "coverage_name": "Coste de garantías de inversión y fallecimiento",
+        "limit_type": "annual_percentage",
+        "limit_value": "1% anual (0,05% para la cobertura de fallecimiento en caso de prima anual de 1.000€)",
+        "conditions": "Los costes están detallados en las Condiciones Particulares y se detraen del valor de la inversión."
+      },
+      {
+        "coverage_name": "Coste de garantía de invalidez permanente absoluta",
+        "limit_type": "annual_percentage",
+        "limit_value": "4% anual sobre la prima periódica mínima",
+        "conditions": "El coste se detrae de la prima periódica mínima anual de contratación."
+      },
+      {
+        "coverage_name": "Coste de salida anticipada (rescate)",
+        "limit_type": "percentage_of_investment",
+        "limit_value": "1% a 2% según año de rescate (1ª anualidad: 2%; 2ª anualidad: 2%; 3ª anualidad: 1%; 4ª anualidad: 1%; 5ª anualidad y siguientes: 0%)",
+        "conditions": "Los costes de salida anticipada se aplican sobre el valor de inversión rescatado y están detallados en las Condiciones Particulares."
+      },
+      {
+        "coverage_name": "Duración máxima de la póliza",
+        "limit_type": "age_limit",
+        "limit_value": "Hasta los 85 años del asegurado",
+        "conditions": "La Compañía podrá rescindir unilateralmente la póliza si el tomador reúne las condiciones para ser considerado como 'US Person' o si, tras la primera anualidad, el valor total de la inversión es inferior a 500€ y no se ha cubierto la prima periódica mínima anual."
+      }
+    ],
+    "obligations": {
+      "general_obligations": [
+        "Pagar las primas en las fechas, lugar y forma convenidos en las Condiciones Particulares (no se admiten pagos en efectivo)",
+        "Comunicar a la Compañía cualquier cambio en el domicilio bancario para la domiciliación de primas",
+        "Designar beneficiarios en el momento de la contratación o posteriormente mediante declaración escrita dirigida a la Compañía",
+        "Entregar la documentación necesaria para la acreditación de identidad y cumplimiento de requisitos legales (prevención de blanqueo de capitales)",
+        "No realizar declaraciones engañosas o fraudulentas al contratar el seguro",
+        "Respetar los límites de aportación de primas (máximo 20.000€ anuales en total)",
+        "No superar el límite de 2 pólizas por tomador si se contratan múltiples pólizas"
+      ],
+      "claim_notification_deadline_days": 7,
+      "claim_obligations": [
+        "En caso de fallecimiento, el tomador o beneficiario debe entregar a la Compañía: DNI/NIF del asegurado, certificado de defunción, informes médicos o certificado del médico que haya asistido al asegurado, certificado de últimas voluntades, testamento (si existe), declaración de herederos (si no existe testamento ni beneficiarios designados), DNIs de los beneficiarios y datos de la cuenta del beneficiario para el abono del seguro",
+        "En caso de invalidez permanente absoluta, el tomador o beneficiario debe enviar a la Compañía: DNI/NIF del asegurado, resolución definitiva y firme por la Seguridad Social u organismo competente (o certificado médico y pruebas suficientes si no está incluido en un Régimen de la Seguridad Social), informes médicos completos relativos a las causas de la invalidez",
+        "La Compañía pagará la prestación dentro de los 40 días siguientes a la recepción de la declaración de siniestro y la documentación requerida",
+        "En caso de rescate o vencimiento, el tomador debe entregar la documentación necesaria para la acreditación de identidad y capacidad legal para solicitar el cobro"
+      ]
+    },
+    "contract_terms": {
+      "duration": "Hasta los 85 años del asegurado (duración máxima)",
+      "renewal_type": "No aplica (contrato con vencimiento definido)",
+      "cancellation_notice_days_policyholder": null,
+      "cancellation_notice_days_insurer": null,
+      "termination_causes": [
+        "Rescate total de la póliza solicitado por el tomador",
+        "Pago del capital comprometido en caso de fallecimiento del asegurado",
+        "Cancelación de la póliza si el valor total de la inversión es igual o inferior a 500€ y no se ha cubierto la prima periódica mínima anual de contratación (tras la primera anualidad)",
+        "Vencimiento del contrato",
+        "Fraude del tomador o del asegurado",
+        "El tomador reúne las condiciones para ser considerado como 'US Person' (residencia, contacto o permiso de residencia en EE.UU.)",
+        "Impago de la primera prima periódica mínima de contratación (el contrato no entra en vigor)"
+      ],
+      "payment_method": "Domiciliación bancaria (no se admiten pagos en efectivo)",
+      "payment_frequency": [
+        "Anual",
+        "Trimestral (para primas extraordinarias únicas)",
+        "Mensual (para primas extraordinarias recurrentes)"
+      ]
+    },
+    "pricing": {
+      "base_premium": null,
+      "copay_info": null,
+      "pricing_factors": [
+        "Importe de la prima periódica mínima anual de contratación (1.000€, 1.300€, 1.700€ o 2.000€)",
+        "Prima extraordinaria recurrente (hasta 8.000€ anuales si se contrata prima periódica mínima de 2.000€)",
+        "Prima extraordinaria única (hasta 10.000€ anuales con límite de 2.500€ al trimestre)",
+        "Prima de fallecimiento Plus (2% de la prima periódica mínima de contratación)",
+        "Edad del asegurado (límite de 70 años al contratar)",
+        "Horizonte temporal de inversión (mínimo 10 años recomendado)",
+        "Distribución de activos entre fondos de inversión y activos de protección (afecta a la rentabilidad y costes)",
+        "Costes de gestión y administración de inversiones (1,50% anual)",
+        "Costes de garantías de inversión y fallecimiento (1% anual)",
+        "Costes de garantía de invalidez permanente absoluta (4% anual sobre la prima periódica mínima)"
+      ],
+      "discounts": [
+        "Renuncia al incremento automático del 5% anual de la prima periódica mínima (previa comunicación con 1 mes de antelación al aniversario de la póliza)"
+      ]
+    },
+    "geographic_coverage": {
+      "primary_territory": "España",
+      "worldwide_coverage": null,
+      "special_conditions_abroad": "La garantía de invalidez permanente absoluta no cubre situaciones declaradas fuera de la Unión Europea. En caso de fallecimiento en el extranjero, se aplican las mismas condiciones que en España, pero el pago se realiza en la cuenta designada por el beneficiario."
+    },
+    "source_documents": [
+      {
+        "filename": "contigo_futuro_cg.md",
+        "document_type": "general_conditions",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "contigo_futuro_folleto.md",
+        "document_type": "brochure",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "contigo_futuro_kid.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      }
+    ]
+  }
+}

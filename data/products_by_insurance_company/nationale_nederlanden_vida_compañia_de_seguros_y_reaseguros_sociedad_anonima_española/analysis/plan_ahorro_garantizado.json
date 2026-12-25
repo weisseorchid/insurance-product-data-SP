@@ -1,0 +1,275 @@
+{
+  "product_id": "urn:C0736-03",
+  "company_key": "C0736",
+  "product_name": "plan_ahorro_garantizado",
+  "branches": [
+    "00"
+  ],
+  "source_url": "https://www.nnespana.es/ahorro-inversion/plan-ahorro-garantizado",
+  "document_references": [],
+  "analysis_path": null,
+  "fetched_at": null,
+  "metadata": {
+    "analyzed_at": "2026-12-24T10:03:16.399047+00:00",
+    "analyzer_version": "1.0.0",
+    "quality_flags": {
+      "has_known_quality_issues": false,
+      "untrusted": false,
+      "incomplete_inputs": false
+    },
+    "analysis_provenance": {
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "schema_version": "1.0",
+      "prompt_hash": "101687f9bf23a517d087d63785a0641177d5d15e5adc5d52209cedccd8df78a5",
+      "input_hash": "d44bc3dbb0881f09d23b06470c138fa7cbee2fbc065de08e69405728069542f5",
+      "markdown_hashes": {
+        "plan_ahorro_garantizado_cg.md": "72a875c2be3b8f4061fa81d96a919e94e87979c6f2acb3142441747a859d08eb",
+        "plan_ahorro_garantizado_folleto.md": "cbbb241212478a7055a2a1e7cd2b65adeb5b5498781ec57eae0b94dc3831523f",
+        "plan_ahorro_garantizado_kid_age.md": "920c4dfc5bded0c3f1b324abd23e43e0ee550fe8e373a66226f53946ac0221b4",
+        "plan_ahorro_garantizado_kid_age_vip.md": "582f94771cb521185c86613e571bf872fd13eaaaddfbd9f6ac9030d5afd3aab3"
+      },
+      "markdown_files": [
+        "plan_ahorro_garantizado_cg.md",
+        "plan_ahorro_garantizado_folleto.md",
+        "plan_ahorro_garantizado_kid_age.md",
+        "plan_ahorro_garantizado_kid_age_vip.md"
+      ]
+    }
+  },
+  "analysis": {
+    "product_summary": {
+      "product_type": "Seguro de Ahorro Garantizado",
+      "target_audience": "Personas físicas con perfil conservador, entre 18 y 80 años, que buscan garantizar un capital a 5 años con rentabilidad asegurada y protección en caso de fallecimiento.",
+      "description_es": "Plan de ahorro-inversión asegurado a corto y medio plazo (5 años) con prima única, que garantiza un capital a vencimiento y ofrece protección en caso de fallecimiento del asegurado. El capital se invierte en una cartera global de activos tradicionales de renta fija (bonos corporativos de primer nivel e instrumentos de tesorería) con rentabilidad garantizada anual. Incluye flexibilidad en el importe de la prima (mínimo 1.000€, máximo 300.000€) y permite rescate total tras la primera anualidad, aunque el importe puede ser inferior a la prima pagada en caso de salida anticipada.",
+      "description_en": "A short to medium-term (5-year) guaranteed savings and investment plan with a single premium that guarantees a capital at maturity and offers protection in case of the insured's death. The capital is invested in a global portfolio of traditional fixed-income assets (top-tier corporate bonds and treasury instruments) with an annual guaranteed return. It includes flexibility in the premium amount (minimum €1,000, maximum €300,000) and allows total redemption after the first year, although the amount may be lower than the paid premium in case of early exit.",
+      "key_benefits": [
+        "Rentabilidad garantizada anual durante 5 años.",
+        "Capital garantizado a vencimiento.",
+        "Protección en caso de fallecimiento del asegurado (capital para beneficiarios).",
+        "Flexibilidad en el importe de la prima (1.000€ - 300.000€).",
+        "Posibilidad de rescate total tras la primera anualidad (aunque con riesgo de pérdida en mercados adversos).",
+        "Inversión en activos de renta fija de alta calidad crediticia (grado de inversión).",
+        "Sin comisiones de salida.",
+        "Cobertura en caso de supervivencia del asegurado a los 5 años."
+      ],
+      "insurance_company": "Nationale-Nederlanden Vida, Compañía de Seguros y Reaseguros, S.A.E.",
+      "administrative_code": "C0736"
+    },
+    "coverages": [
+      {
+        "name": "Capital garantizado a vencimiento",
+        "category": "basic",
+        "description": "Garantía de un capital a la fecha de vencimiento del contrato (5 años), calculado en función de la prima pagada, el tipo de interés técnico aplicable y los gastos de gestión descontados. El capital garantizado se determina al inicio del contrato y se actualiza anualmente con la rentabilidad esperada.",
+        "covered_events": [
+          "Supervivencia del asegurado a la fecha de vencimiento del contrato."
+        ],
+        "benefits": [
+          "Pago del capital garantizado a vencimiento al tomador (beneficiario único en este caso)."
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "El capital garantizado se calcula descontando los gastos de gestión iniciales y anuales, así como la prima de fallecimiento.",
+          "El capital garantizado se actualiza anualmente con la rentabilidad esperada neta de gastos."
+        ]
+      },
+      {
+        "name": "Capital por fallecimiento",
+        "category": "basic",
+        "description": "Pago de un capital a los beneficiarios designados en caso de fallecimiento del asegurado antes de la fecha de vencimiento del contrato. El capital se calcula capitalizando la prima única a un tipo de interés técnico desde la fecha de efecto hasta la fecha de aniversario inmediatamente anterior al fallecimiento. Si el fallecimiento ocurre durante la primera anualidad, se abona el importe de la prima pagada.",
+        "covered_events": [
+          "Fallecimiento del asegurado por cualquier causa (excepto exclusiones específicas)."
+        ],
+        "benefits": [
+          "Pago del capital a los beneficiarios designados en las Condiciones Particulares.",
+          "Si no hay beneficiarios designados, se sigue el orden de prelación establecido: cónyuge, hijos, padres, hermanos, herederos legales."
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "El capital por fallecimiento se calcula según la tabla PASEM 2020.",
+          "El tomador designa a los beneficiarios en las Condiciones Particulares y puede modificarlos posteriormente."
+        ]
+      },
+      {
+        "name": "Rescate total",
+        "category": "included_service",
+        "description": "Derecho del tomador a solicitar la cancelación anticipada de la póliza (rescate total) tras la primera anualidad, recibiendo el menor de los siguientes importes: 100% de la provisión matemática (ahorro acumulado) o el valor de realización de los activos asignados a la póliza en la fecha valor del rescate. El valor de los activos depende de la TIR (Tasa Interna de Retorno) de la cartera y está expuesto a fluctuaciones de mercado.",
+        "covered_events": [
+          "Solicitud expresa del tomador para cancelar la póliza tras la primera anualidad."
+        ],
+        "benefits": [
+          "Devolución del ahorro acumulado (provisión matemática) o del valor de los activos, según corresponda."
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": 365,
+        "conditions": [
+          "El rescate total solo puede solicitarse en las fechas establecidas (10-20 de febrero, junio u octubre).",
+          "El importe recibido puede ser inferior a la prima pagada si el valor de los activos es menor que la provisión matemática.",
+          "No se admiten rescates parciales."
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "description": "Suicidio del asegurado o muerte por intento de suicidio durante el primer año del seguro.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Fallecimiento del asegurado como consecuencia de conflicto armado, aunque no haya precedido declaración de guerra.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Fallecimiento del asegurado en situaciones calificadas por el Gobierno de la Nación como 'Catástrofe o Calamidad Nacional'.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Fallecimiento del asegurado por acción de la energía nuclear, salvo que se produzca por aplicaciones en tratamiento médico del asegurado.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Fallecimiento del asegurado por causas no cubiertas en las Condiciones Particulares pactadas.",
+        "category": "Specific to coverage",
+        "legal_reference": null
+      }
+    ],
+    "limits_and_restrictions": [
+      {
+        "coverage_name": "Capital garantizado a vencimiento",
+        "limit_type": "minimum_premium",
+        "limit_value": "1.000€",
+        "conditions": "Importe mínimo de la prima única."
+      },
+      {
+        "coverage_name": "Capital garantizado a vencimiento",
+        "limit_type": "maximum_premium",
+        "limit_value": "300.000€",
+        "conditions": "Importe máximo de la prima única."
+      },
+      {
+        "coverage_name": "Capital garantizado a vencimiento",
+        "limit_type": "maximum_duration",
+        "limit_value": "5 años",
+        "conditions": "Duración del contrato."
+      },
+      {
+        "coverage_name": "Capital por fallecimiento",
+        "limit_type": "waiting_period_first_year",
+        "limit_value": "Prima pagada",
+        "conditions": "Si el fallecimiento ocurre durante la primera anualidad, se abona el importe de la prima pagada."
+      },
+      {
+        "coverage_name": "Rescate total",
+        "limit_type": "waiting_period",
+        "limit_value": "365 días",
+        "conditions": "Solo se permite rescate total tras la primera anualidad."
+      },
+      {
+        "coverage_name": "Rescate total",
+        "limit_type": "valuation_dates",
+        "limit_value": "10-20 de febrero, junio u octubre",
+        "conditions": "Solicitudes de rescate solo se procesan en las fechas establecidas."
+      },
+      {
+        "coverage_name": "Rescate total",
+        "limit_type": "payment_deadline",
+        "limit_value": "10 días hábiles",
+        "conditions": "La Compañía abona el importe neto en un plazo de 10 días hábiles tras la solicitud."
+      },
+      {
+        "coverage_name": "Gastos de gestión",
+        "limit_type": "external_management_fee",
+        "limit_value": "0,60% sobre la prima única",
+        "conditions": "Cobro único en el momento de la emisión."
+      },
+      {
+        "coverage_name": "Gastos de gestión",
+        "limit_type": "internal_management_fee",
+        "limit_value": "0,40% anual sobre el capital asegurado a vencimiento",
+        "conditions": "Cobro anual."
+      }
+    ],
+    "obligations": {
+      "general_obligations": [
+        "Declarar de forma veraz y completa todas las circunstancias requeridas por la Compañía en el cuestionario de seguro.",
+        "Pagar la prima única en la fecha y lugar convenidos en las Condiciones Particulares.",
+        "No realizar pagos en efectivo; la prima debe abonarse por medios bancarios o electrónicos.",
+        "Comunicar cualquier cambio en los datos personales o de contacto a la Compañía.",
+        "Cumplir con la legislación en materia de prevención de blanqueo de capitales al solicitar prestaciones."
+      ],
+      "claim_notification_deadline_days": null,
+      "claim_obligations": [
+        "Para la prestación de vencimiento y rescate: entregar la documentación necesaria para acreditar identidad y capacidad legal.",
+        "Para la prestación de fallecimiento: presentar DNI/NIF del asegurado, informe médico o certificado de defunción, certificado de últimas voluntades, testamento (si existe), declaración de herederos (si aplica), certificados de matrimonio o libro de familia (según beneficiarios), DNIs actualizados de los beneficiarios y datos de cuenta bancaria para el abono.",
+        "Para la prestación de fallecimiento: presentar liquidación del Impuesto de Sucesiones.",
+        "La Compañía liquidará la prestación en un plazo de 40 días tras verificar la obligación de pago y la identidad del beneficiario."
+      ]
+    },
+    "contract_terms": {
+      "duration": "5 años",
+      "renewal_type": "no_renewal",
+      "cancellation_notice_days_policyholder": 30,
+      "cancellation_notice_days_insurer": null,
+      "termination_causes": [
+        "No pago de la prima única (el contrato no entra en vigor).",
+        "Rescisión unilateral del tomador en el plazo de 30 días desde la puesta a disposición de la póliza.",
+        "Rescate total de la póliza solicitado por el tomador.",
+        "Pago del capital asegurado por fallecimiento del asegurado.",
+        "Pago del capital garantizado a vencimiento.",
+        "El tomador reúne condiciones para ser considerado 'US Person' (ciudadano o residente en EE.UU., dirección de contacto en EE.UU., etc.).",
+        "Incumplimiento de las condiciones establecidas en el contrato."
+      ],
+      "payment_method": "Transferencia bancaria o medios electrónicos (no se admiten pagos en efectivo).",
+      "payment_frequency": [
+        "unique"
+      ]
+    },
+    "pricing": {
+      "base_premium": null,
+      "copay_info": null,
+      "pricing_factors": [
+        "Importe de la prima única (mínimo 1.000€, máximo 300.000€).",
+        "Edad del asegurado (18-80 años).",
+        "Duración del contrato (5 años).",
+        "Tipo de interés técnico aplicable.",
+        "Gastos de gestión (0,60% único + 0,40% anual).",
+        "Rentabilidad esperada neta de gastos."
+      ],
+      "discounts": [
+        "Mejor rentabilidad si se contrata junto con soluciones de protección de Nationale-Nederlanden (Contigo Senior, Contigo Familia, Contigo Autónomo)."
+      ]
+    },
+    "geographic_coverage": {
+      "primary_territory": "España",
+      "worldwide_coverage": null,
+      "special_conditions_abroad": "El producto no está registrado ante las autoridades competentes en los Estados Unidos de América. No es apto para personas con señas de contacto en EE.UU., ciudadanos o residentes en EE.UU., o con representantes/asesores relacionados con EE.UU. En estos casos, la póliza se cancela y se paga el valor de rescate total."
+    },
+    "source_documents": [
+      {
+        "filename": "plan_ahorro_garantizado_cg.md",
+        "document_type": "general_conditions",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "plan_ahorro_garantizado_folleto.md",
+        "document_type": "brochure",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "plan_ahorro_garantizado_kid_age.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "plan_ahorro_garantizado_kid_age_vip.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      }
+    ]
+  }
+}

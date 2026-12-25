@@ -1,26 +1,57 @@
 # Coverage
 
-Snapshot of first-batch insurers currently in this repository: Nationale-Nederlanden (C0737), Mutua Madrileña (M0083), Mapfre España (C0058), Mapfre Vida (C0511), VidaCaixa (C0611) and Occident GCO (C0468).
+Snapshot of first-batch insurers currently in this repository: Nationale-Nederlanden Vida (C0736), Nationale-Nederlanden Generales (C0737), Mutua Madrileña (M0083), Mapfre España (C0058), Mapfre Vida (C0511), VidaCaixa (C0611) and Occident GCO (C0468).
 
 This document records what is in `data/` today, including known gaps and data-quality issues. It is not a completeness claim for the Spanish market.
 
-## Nationale-Nederlanden (C0737)
+## Nationale-Nederlanden Vida (C0736) and Nationale-Nederlanden Generales (C0737)
 
-- Company folder: `nationale_nederlanden_generales_compañia_de_seguros_y_reaseguros_sociedad_anonima_española`
-- 8 products, 29 documents, all with `analysis_path` set
-- Analyses were produced with Gemini `gemini-2.5-flash-preview-05-20` (January 2026)
+Expansion batch fetched on 24 December 2026 from the official `www.nnespana.es` product pages. All document links on the batch product pages were re-checked against the live pages on the same day and were unchanged since the 1 December 2026 inventory. NN Vida (C0736) is a new company folder.
 
-Known issues, already baselined in `data/quality/known_data_issues.jsonl`:
+| Company | Products in folder | Batch products | Source docs fetched | Usable markdown | Batch analyses |
+|---------|--------------------|----------------|---------------------|-----------------|----------------|
+| NN Vida (C0736) | 7 | 7 (2 migrated from C0737, 5 new) | 28 | 28 | 7 of 7 |
+| NN Generales (C0737) | 10 | 7 (3 refreshed, 4 new) | 29 | 28 | 7 of 7 |
+| **Total** | **17** | **14** | **57** | **56** | **14 of 14** |
 
-- All 8 analyses still use the deprecated `product_branch` field and are missing `metadata.quality_flags`
+- Company folders: `nationale_nederlanden_vida_compañia_de_seguros_y_reaseguros_sociedad_anonima_española` and `nationale_nederlanden_generales_compañia_de_seguros_y_reaseguros_sociedad_anonima_española`.
+- Analyses were produced with Mistral `mistral-small-latest`. The first pass ran products back to back and hit Mistral rate limits (HTTP 429); `hogar_esencial` also returned an invalid output once. The affected products were re-run with pauses between products, and all 14 succeeded (33 logged Mistral attempts in total, including failed, rate-limited and one interrupted attempt).
+- **Robots.** The NN `robots.txt` allows PDFs, so the documents were fetched without `--ignore-robots`. Requests were spaced by about 4.5 seconds and used the project's honest user agent. There was no technical block: every response was HTTP 200 and every cached file starts with `%PDF-`.
+- **Migrations.** `seguro_vida_familia` (`urn:C0737-00`) moved to NN Vida as `contigo_familia` (`urn:C0736-01`), and `contigo_autonomo` (`urn:C0737-02`) moved to NN Vida as `urn:C0736-02`. Both live general conditions define "Compañía" as Nationale-Nederlanden Vida (CIF A-81946485). The page footers list both NN Vida and NN Generales, but no co-insurance clause was found. The old C0737 product entries, document rows and Gemini analyses were removed.
+- **Refreshes in C0737.** `seguro_hogar` was renamed `mi_hogar_seguro` (same `urn:C0737-01`), `seguro_salud_completo` was renamed `salud_completo` (same `urn:C0737-07`), and `salud_completo_autonomos` (`urn:C0737-04`) was re-analysed. Their old Gemini analyses were replaced.
+- **Issuer check.** The C0736 documents name Nationale-Nederlanden Vida. The C0737 documents name Nationale-Nederlanden Generales; the home and accident IPIDs print `C0737` / `C-0737`. The three Salud Completo IPIDs name both NN Generales (`C-0737`) and Sanitas (`C-320`), and the copay general conditions include a co-insurance clause ("Cláusula de coaseguro"). Contigo Senior is issued by NN Generales, with the medical network provided by Sanitas. The health products stay under C0737.
+- **Branches.** Branch codes match `data/insurance_branches.jsonl` and the products. Corrected in this batch: `salud_completo_autonomos` from `00` to `02`, and `salud_completo` from `05`, `06` to `02`. Home products are `08`, `09`; `contigo_autonomo` is `00`, `01` (life with optional accident covers); `contigo_senior` is `01`, `02`.
+- **`administrative_code`.** Mistral returned wrong or inconsistently formatted codes (`C-00`, `C-0000`, `C-0737` for NN Vida products, `C-0737` for NN Generales, and a combined NN/Sanitas string for two health products). All 14 batch analyses were normalised to the bare DGSFP key of their company folder, `C0736` or `C0737`, as in the Occident data.
+- `index.json` for both companies was generated from the source manifest and `documents.jsonl`, because no pipeline script creates it. The processing summary of C0736 reports 0 files because the fetcher had already converted the PDFs before `process_pdfs --source cache` ran; all 28 markdown files exist and are usable.
 
-Likely misassigned branch codes in `index.json` (valid DGS codes, but they do not match the product):
+### Legacy C0737 products kept pending a decision
 
-- `salud_completo_autonomos` (`urn:C0737-04`) is coded `00` (life) rather than illness (`02`)
-- `seguro_para_negocios` (`urn:C0737-06`) is coded `04` (railway vehicles)
-- `seguro_salud_completo` (`urn:C0737-07`) is coded `05` and `06` (aircraft / marine) rather than illness (`02`)
+These three products were not re-fetched or re-analysed. Their old Gemini analyses remain, still with the deprecated `product_branch` field and without `metadata.quality_flags` (baselined in `data/quality/known_data_issues.jsonl`). Their cached documents are no longer on the processing machine.
 
-These branch assignments have not been corrected in this change.
+- `seguro_auto` (`urn:C0737-05`): issued by Mutua Madrileña (M0083), not by NN. Its analysis records `administrative_code` `M0083`. Left in place until it is decided whether to move or remove it.
+- `seguro_para_negocios` (`urn:C0737-06`): issued by Caser (C0031); the only document is a Caser brochure. It is coded `04` (railway vehicles). Left in place until it is decided whether to move or remove it.
+- `contigo_pyme` (`urn:C0737-03`): collective life and accident product for SMEs. Its analysis records `C-0737 / C-0736`, so the issuing entity is not settled. Left in place and not part of this batch.
+
+### Fetch and processing gaps
+
+- `salud_completo_cg` (C0737, 6.5 MB, 56 pages) is a real PDF, but its fonts have no Unicode mapping, so both the pipeline converter and `pdftotext` return `(cid:...)` sequences. It is listed in `data/sources/C0737.jsonl` but was left out of `documents.jsonl` and `index.json`. `salud_completo` was analysed from its IPID, condiciones limitativas, brochure and guide, and its analysis has `metadata.quality_flags.incomplete_inputs` set to `true`. It is a candidate for OCR.
+- The 5 MB Hogar Esencial IPID converted correctly (about 9,400 characters of usable text).
+
+### Known gaps (not in this batch)
+
+- Protección Plus (NN Vida) has no public product documents on its page, so it is not included.
+- Contigo Pyme was not refreshed (see above).
+- Fund fact sheets for the unit-linked savings products were skipped.
+
+### Spot-check notes (Mistral Small)
+
+Three analyses were reviewed against their source markdown:
+
+- **`hogar_esencial`.** Coverages and limits match the IPID and the coverage table in the general conditions. The product has two modalities, Básico and Completo. The model marked the Básico guarantees as `basic` and the Completo-only guarantees as `optional`, and said so in their descriptions and conditions (for example "Solo aplicable en modalidad Completo"). This is consistent, but `optional` here means "included only in the Completo modality", not "available as an add-on". The model also split the Completo limits of civil liability (EUR 200,000) and legal defence (EUR 3,000) into separate `optional` entries.
+- **`mi_hogar_seguro`.** Matches the IPID and the general conditions: the basic guarantees, including rental costs for uninhabitability, garden damage, removal and storage, and document replacement, are `basic`, and the additional covers (Plus Vivienda, extensions, pets, travel assistance, employment assistance, appliance repair) are `optional`. The IPID restrictions section prints civil liability as EUR 200,000, while the basic cover list and the general conditions give EUR 100,000, extendable to EUR 200,000; the analysis follows the basic figure.
+- **`liderplus_accidentes`.** Matches the IPID: accidental death, total permanent disability and partial permanent disability, options A (EUR 90,000) and B (EUR 50,000), worldwide cover, and the listed exclusions. All three guarantees are `basic`.
+
+These quality observations are not recorded as `has_known_quality_issues` in the analysis files (the analyser left that flag `false`).
 
 ## Mutua Madrileña (M0083)
 

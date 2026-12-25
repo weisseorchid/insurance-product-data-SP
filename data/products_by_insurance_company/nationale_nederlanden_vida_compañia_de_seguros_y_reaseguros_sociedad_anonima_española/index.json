@@ -1,0 +1,270 @@
+[
+  {
+    "fetched_at": "2026-12-24T09:57:52.714529+00:00",
+    "version": "1.0",
+    "company_key": "C0736",
+    "status": "Active",
+    "products": [
+      {
+        "product_id": "urn:C0736-01",
+        "company_key": "C0736",
+        "product_name": "contigo_familia",
+        "branches": [
+          "00"
+        ],
+        "document_references": [
+          {
+            "filename": "contigo_familia_cg.pdf",
+            "pdf_sha256": "08f5a31063510ce35597e008a8ac9907fa27400dedbb2fa51d5b4c3ec73521b5",
+            "doc_type": "condiciones_generales",
+            "markdown_sha256": "8193fb186ed71337b38d374eb1d444b6b06941159d614f47ab104b1022fb84d1"
+          },
+          {
+            "filename": "contigo_familia_cl.pdf",
+            "pdf_sha256": "f1292da223a824b1dc1d913ccb94122e636d8a61ae2efa26ec45d452594a74a3",
+            "doc_type": "condiciones_especiales",
+            "markdown_sha256": "0ba4e1f5312e16d97532b1d93e59f0d360be7099d3ff609c21bda4f8e4afdb11"
+          },
+          {
+            "filename": "contigo_familia_folleto.pdf",
+            "pdf_sha256": "4f53b2115938d9485466be5661ab0ff3f97d69a13cc1c33ee3ffbebe98c3e837",
+            "doc_type": "folleto",
+            "markdown_sha256": "a0a1b3837a186da1703540359d04bdccc73f70179d698b3cfe891480204f30e7"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:56:14.013246+00:00",
+        "source_url": "https://www.nnespana.es/seguros/seguro-vida-familia",
+        "analysis_path": "analysis/contigo_familia.json"
+      },
+      {
+        "product_id": "urn:C0736-02",
+        "company_key": "C0736",
+        "product_name": "contigo_autonomo",
+        "branches": [
+          "00",
+          "01"
+        ],
+        "document_references": [
+          {
+            "filename": "contigo_autonomo_cg.pdf",
+            "pdf_sha256": "7a9303d4ab7aa0315b29214e9a3fb1231ae8ae03011bdd9976851a2779491644",
+            "doc_type": "condiciones_generales",
+            "markdown_sha256": "e71c9a1781cf27b6b8a92a79380363b7af5f46f124dc364878b2fbeeb624f92f"
+          },
+          {
+            "filename": "contigo_autonomo_cl.pdf",
+            "pdf_sha256": "7ea0d4501c00d477cfb1f7fae99755405321a0ac464212f7ca180bc2cf00e35a",
+            "doc_type": "condiciones_especiales",
+            "markdown_sha256": "5adb11a2550483775d1473bfcd83e2f3a75f3b4b40a951773b00c77f8d9ee0a7"
+          },
+          {
+            "filename": "contigo_autonomo_folleto.pdf",
+            "pdf_sha256": "129433645206c9b4428b2515e13f7c26fa710b1a994080778338a787cd7dad32",
+            "doc_type": "folleto",
+            "markdown_sha256": "28195bd254d85dc85eaa750150ab645630feb0ad18af118750d2b98e8025dca4"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:56:00.484224+00:00",
+        "source_url": "https://www.nnespana.es/seguros/seguro-baja-laboral-autonomos",
+        "analysis_path": "analysis/contigo_autonomo.json"
+      },
+      {
+        "product_id": "urn:C0736-03",
+        "company_key": "C0736",
+        "product_name": "plan_ahorro_garantizado",
+        "branches": [
+          "00"
+        ],
+        "document_references": [
+          {
+            "filename": "plan_ahorro_garantizado_cg.pdf",
+            "pdf_sha256": "54aede294d869624dd1d07aa2d4b5ba68e2d8a194de25b3a754ac50f6f507cdd",
+            "doc_type": "condiciones_generales",
+            "markdown_sha256": "72a875c2be3b8f4061fa81d96a919e94e87979c6f2acb3142441747a859d08eb"
+          },
+          {
+            "filename": "plan_ahorro_garantizado_folleto.pdf",
+            "pdf_sha256": "4c2fae3d698c42eff8c0ef63c5adae625a01c7dd7ca2105d758585e69fb3d905",
+            "doc_type": "folleto",
+            "markdown_sha256": "cbbb241212478a7055a2a1e7cd2b65adeb5b5498781ec57eae0b94dc3831523f"
+          },
+          {
+            "filename": "plan_ahorro_garantizado_kid_age.pdf",
+            "pdf_sha256": "c93691892c8e5dec5215bb2624f8a161bdf54fd347262b6acf7045858b0bf32b",
+            "doc_type": "kid",
+            "markdown_sha256": "920c4dfc5bded0c3f1b324abd23e43e0ee550fe8e373a66226f53946ac0221b4"
+          },
+          {
+            "filename": "plan_ahorro_garantizado_kid_age_vip.pdf",
+            "pdf_sha256": "019749dadf5bf01a80dc043e54cf00c74b64ad0f4f5e69e75f7a32ef5319aac4",
+            "doc_type": "kid",
+            "markdown_sha256": "582f94771cb521185c86613e571bf872fd13eaaaddfbd9f6ac9030d5afd3aab3"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:56:45.237972+00:00",
+        "source_url": "https://www.nnespana.es/ahorro-inversion/plan-ahorro-garantizado",
+        "analysis_path": "analysis/plan_ahorro_garantizado.json"
+      },
+      {
+        "product_id": "urn:C0736-04",
+        "company_key": "C0736",
+        "product_name": "plan_ahorro_remunerado",
+        "branches": [
+          "00"
+        ],
+        "document_references": [
+          {
+            "filename": "plan_ahorro_remunerado_cg.pdf",
+            "pdf_sha256": "54f6e762862943cf726ce0f7d42c470e001f31e0f3da59d80ab4b8f4774754a8",
+            "doc_type": "condiciones_generales",
+            "markdown_sha256": "c558fa742b3257fdf19544740168f050fd6788fa4f6a3c9848fa0f2e7e9a23b2"
+          },
+          {
+            "filename": "plan_ahorro_remunerado_folleto.pdf",
+            "pdf_sha256": "5066325f2965af9c255cf781b987cd0a314e67ffd3f7a35c8620410b364a3e66",
+            "doc_type": "folleto",
+            "markdown_sha256": "44cbf7214cdef4d3b9f9532ff6a9674853525ef79333420f613d14b459d2a65e"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:56:54.157208+00:00",
+        "source_url": "https://www.nnespana.es/ahorro-inversion/plan-ahorro-remunerado",
+        "analysis_path": "analysis/plan_ahorro_remunerado.json"
+      },
+      {
+        "product_id": "urn:C0736-05",
+        "company_key": "C0736",
+        "product_name": "contigo_futuro",
+        "branches": [
+          "00"
+        ],
+        "document_references": [
+          {
+            "filename": "contigo_futuro_cg.pdf",
+            "pdf_sha256": "cd84a3ee7fa334372a6b7e929f0c88db324b83bc84102bb74e83109052ca121b",
+            "doc_type": "condiciones_generales",
+            "markdown_sha256": "1127d3e83534d8506c1b8352aee4ca869b83474c71ff68587cacd1817d076b8b"
+          },
+          {
+            "filename": "contigo_futuro_folleto.pdf",
+            "pdf_sha256": "9f55d6a55ce8d3538e3abd0135a17fde0dc24eed751595004b92fbbfa12a7d02",
+            "doc_type": "folleto",
+            "markdown_sha256": "8f368de93a477dd47f459ec9df16c7ab00265d5bb96538bdce2502362d24546c"
+          },
+          {
+            "filename": "contigo_futuro_kid.pdf",
+            "pdf_sha256": "ec091dd7c7028fa6167c56d568393ce9b1aefbe2f27b41631e3d9b2e05a9d8c2",
+            "doc_type": "kid",
+            "markdown_sha256": "89f89298b4d7f380d8670a566fadbf6079791c3c71490058a6aa480301bc2084"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:56:27.430042+00:00",
+        "source_url": "https://www.nnespana.es/ahorro-inversion/plan-inversion-creciente-flexible",
+        "analysis_path": "analysis/contigo_futuro.json"
+      },
+      {
+        "product_id": "urn:C0736-06",
+        "company_key": "C0736",
+        "product_name": "plan_creciente_sialp",
+        "branches": [
+          "00"
+        ],
+        "document_references": [
+          {
+            "filename": "plan_creciente_sialp_cg.pdf",
+            "pdf_sha256": "0a5bcd65985333b5c4d385c21c69f66739f1f421db258f505399177da56a30e0",
+            "doc_type": "condiciones_generales",
+            "markdown_sha256": "483fc2da3804c098f7cb7d487aa4039c80cee2ac8862b18f16e32dc090e4546a"
+          },
+          {
+            "filename": "plan_creciente_sialp_folleto.pdf",
+            "pdf_sha256": "46b074544c0eb5657ee439c6817409d98bdaebcfe956ac7945078ba888e346d0",
+            "doc_type": "folleto",
+            "markdown_sha256": "cd57f2b523dc727a8862496f3c9b2dd225a8e749050af3f17779f1f5c0fc19db"
+          },
+          {
+            "filename": "plan_creciente_sialp_kid.pdf",
+            "pdf_sha256": "9dcbdbf8f8e2fff8eee60042bbdfc38468694bd2f0e69dd01554105214a08432",
+            "doc_type": "kid",
+            "markdown_sha256": "40738b9b1526b5cb4f54b8a98b63175fa07d3a16ecd51e89558c8925c87950d8"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:57:07.823340+00:00",
+        "source_url": "https://www.nnespana.es/ahorro-inversion/plan-inversion-creciente-sialp",
+        "analysis_path": "analysis/plan_creciente_sialp.json"
+      },
+      {
+        "product_id": "urn:C0736-07",
+        "company_key": "C0736",
+        "product_name": "plan_garantizado_de_inversion",
+        "branches": [
+          "00"
+        ],
+        "document_references": [
+          {
+            "filename": "plan_garantizado_inversion_cg_10.pdf",
+            "pdf_sha256": "e7af80cec1c672d433b7229e0e1c48fbb2cc8d641e8d2d2499a7fab760b4c5b4",
+            "doc_type": "condiciones_generales",
+            "markdown_sha256": "1b1c6a456df7ca70d2d69f729a431b76788b2f416a91bb201b9125ca1b57ae28"
+          },
+          {
+            "filename": "plan_garantizado_inversion_cg_20.pdf",
+            "pdf_sha256": "0d0c77da7df9dbb24d5bc94fa2699eeb4bbd66a1b861219167f9ccfd49058335",
+            "doc_type": "condiciones_generales",
+            "markdown_sha256": "88293a6b9bac6614860faac1721b021d037e9a414bf7896ab85421ec95c97133"
+          },
+          {
+            "filename": "plan_garantizado_inversion_cg_5.pdf",
+            "pdf_sha256": "7a14596998908962574f69216b8ab2705dfd23ba349c9948eb84597024a5ebd5",
+            "doc_type": "condiciones_generales",
+            "markdown_sha256": "b0018000cf822627bdfdd7c0328db69431a45a88feb8585874d47364c44752ad"
+          },
+          {
+            "filename": "plan_garantizado_inversion_folleto.pdf",
+            "pdf_sha256": "87b1950d4724fbf454f84a9cd6dfb0fee7664424e369daff8a7c287c77714de8",
+            "doc_type": "folleto",
+            "markdown_sha256": "5ab8a677c96d4dfa47f8770be9ca06efd66196d6223cef9650ce902bbab82f08"
+          },
+          {
+            "filename": "plan_garantizado_inversion_kid_fondos_10.pdf",
+            "pdf_sha256": "9344d0581d988c73287d1cd7e9e7389eae3b90dfea4f625fa2ea7158b157dea5",
+            "doc_type": "kid",
+            "markdown_sha256": "6ff767d5ce23ed840f2dd3fe4e48f0e30ef276acda282f40be68eb9c0ab850a5"
+          },
+          {
+            "filename": "plan_garantizado_inversion_kid_fondos_20.pdf",
+            "pdf_sha256": "b8846b71eecbaeb795def5589423bc4987c7cae6919489f02b3e225a5b3bf034",
+            "doc_type": "kid",
+            "markdown_sha256": "cb2214959cb11289ece41a888719f4b67a68cf97c813e71f42850da50f862fee"
+          },
+          {
+            "filename": "plan_garantizado_inversion_kid_fondos_5.pdf",
+            "pdf_sha256": "fa38480882e07c03b5235f4a9266014bb5e77bdc673ddee39a596587dfbebc5e",
+            "doc_type": "kid",
+            "markdown_sha256": "10d0dfd9c3ae0a2d4319df783b55f1ec489a23beffa471262f7e207f25496c0e"
+          },
+          {
+            "filename": "plan_garantizado_inversion_kid_generico_10.pdf",
+            "pdf_sha256": "c5b30c946196c5ceb93a2b7c6cb719ac61f85e0a74bcafa2c4fb0e84067d29ef",
+            "doc_type": "kid",
+            "markdown_sha256": "ee98d22f202226bdfdc96367d82901ca6bcbe99b6e209aefdbfee2a9b7b92c78"
+          },
+          {
+            "filename": "plan_garantizado_inversion_kid_generico_20.pdf",
+            "pdf_sha256": "6b97f0d487f747defedeb551e19fc24dc2574d2ffcac9d3c63cb58bfc0f1a62f",
+            "doc_type": "kid",
+            "markdown_sha256": "7a1305cce23ca175764dbb0b63cf4b50e08ef77e7452550a4989364b6392a177"
+          },
+          {
+            "filename": "plan_garantizado_inversion_kid_generico_5.pdf",
+            "pdf_sha256": "dc864d737444e834af1610c231f9b2a1e25250c1f08806001b3a5b450ffeb398",
+            "doc_type": "kid",
+            "markdown_sha256": "e8dd0e5e0b29c4998a051707699fffbb6abbc43e50d7579904cfa2de4487631e"
+          }
+        ],
+        "fetched_at": "2026-12-24T09:57:52.714529+00:00",
+        "source_url": "https://www.nnespana.es/ahorro-inversion/plan-inversion-garantizado",
+        "analysis_path": "analysis/plan_garantizado_de_inversion.json"
+      }
+    ]
+  }
+]

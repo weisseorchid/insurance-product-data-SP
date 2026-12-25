@@ -1,0 +1,297 @@
+{
+  "product_id": "urn:C0736-06",
+  "company_key": "C0736",
+  "product_name": "plan_creciente_sialp",
+  "branches": [
+    "00"
+  ],
+  "source_url": "https://www.nnespana.es/ahorro-inversion/plan-inversion-creciente-sialp",
+  "document_references": [],
+  "analysis_path": null,
+  "fetched_at": null,
+  "metadata": {
+    "analyzed_at": "2026-12-24T10:04:33.913650+00:00",
+    "analyzer_version": "1.0.0",
+    "quality_flags": {
+      "has_known_quality_issues": false,
+      "untrusted": false,
+      "incomplete_inputs": false
+    },
+    "analysis_provenance": {
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "schema_version": "1.0",
+      "prompt_hash": "101687f9bf23a517d087d63785a0641177d5d15e5adc5d52209cedccd8df78a5",
+      "input_hash": "57f930ce37c7262720d04047c82762bd0cadbb3c6ffc1f31e4161bce9eb3e2a9",
+      "markdown_hashes": {
+        "plan_creciente_sialp_cg.md": "483fc2da3804c098f7cb7d487aa4039c80cee2ac8862b18f16e32dc090e4546a",
+        "plan_creciente_sialp_folleto.md": "cd57f2b523dc727a8862496f3c9b2dd225a8e749050af3f17779f1f5c0fc19db",
+        "plan_creciente_sialp_kid.md": "40738b9b1526b5cb4f54b8a98b63175fa07d3a16ecd51e89558c8925c87950d8"
+      },
+      "markdown_files": [
+        "plan_creciente_sialp_cg.md",
+        "plan_creciente_sialp_folleto.md",
+        "plan_creciente_sialp_kid.md"
+      ]
+    }
+  },
+  "analysis": {
+    "product_summary": {
+      "product_type": "Seguro de Vida Unit-Linked con garantía de inversión y fallecimiento",
+      "target_audience": "Personas físicas con edad entre 18 y 75 años que deseen invertir en el medio-largo plazo (horizonte temporal de inversión no inferior a 10 años) y con capacidad de soportar pérdidas de inversión de hasta un máximo de un 15% de las primas pagadas.",
+      "description_es": "Plan Creciente SIALP es un seguro de vida de la modalidad unit-linked que permite crear un capital a medio o largo plazo mediante un sistema de gestión dinámica de la inversión. Combina rentabilidad potencial con una garantía diaria y creciente del 85% del mayor valor alcanzado por la inversión (o del 85% de las primas pagadas, lo que sea mayor). Ofrece ventajas fiscales al estar enmarcado en los Planes Individuales de Ahorro a Largo Plazo (SIALP), eximiendo de tributación por rendimientos obtenidos a partir del 5º año. El tomador asume el riesgo de la inversión, pero la Compañía garantiza un capital mínimo. Permite flexibilidad en aportaciones, rescates totales (tras el primer año) y traspasos a otros PALP sin perder la exención fiscal.",
+      "description_en": "Plan Creciente SIALP is a unit-linked life insurance product designed to build medium to long-term capital through a dynamic investment management system. It combines potential returns with a daily and growing guarantee of 85% of the highest investment value achieved (or 85% of the premiums paid, whichever is higher). It offers tax advantages as part of Individual Long-Term Savings Plans (SIALP), exempting returns from taxation after the 5th year. The policyholder assumes investment risk, but the Company guarantees a minimum capital. It allows flexibility in contributions, full redemptions (after the first year), and transfers to other PALPs without losing tax exemption.",
+      "key_benefits": [
+        "Garantía diaria y creciente del 85% del mayor valor alcanzado por la inversión o del 85% de las primas pagadas.",
+        "Ventajas fiscales: exención de tributación por rendimientos obtenidos a partir del 5º año (requisitos SIALP).",
+        "Flexibilidad en aportaciones (hasta 5.000€ anuales) y periodicidad (primas periódicas y extraordinarias).",
+        "Posibilidad de rescate total tras el primer año (con costes de salida anticipada si se realiza antes del 5º año).",
+        "Posibilidad de traspaso a otro PALP sin perder la exención fiscal.",
+        "Cobertura por fallecimiento: valor de la inversión + 1.000€ para los beneficiarios.",
+        "Gestión dinámica de la inversión para optimizar rentabilidad y proteger el capital."
+      ],
+      "insurance_company": "Nationale-Nederlanden Vida, Compañía de Seguros y Reaseguros, Sociedad Anónima Española",
+      "administrative_code": "C0736"
+    },
+    "coverages": [
+      {
+        "name": "Garantía de la inversión",
+        "category": "basic",
+        "description": "La Compañía garantiza al tomador el pago de un capital que será el mayor valor entre: (1) el 85% del valor más alto alcanzado por la inversión a lo largo de la vida del contrato, o (2) el 85% de las primas pagadas. Este capital se calcula diariamente y nunca podrá ser inferior al 85% de las primas pagadas. La garantía se mantiene incluso en condiciones adversas de mercado mediante la asignación a activos de protección.",
+        "covered_events": [
+          "Evolución negativa de los mercados financieros",
+          "Caídas drásticas y continuadas de los mercados financieros"
+        ],
+        "benefits": [
+          "Capital garantizado mínimo del 85% de las primas pagadas o del 85% del mayor valor alcanzado por la inversión.",
+          "Protección diaria del capital invertido."
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "El capital garantizado se actualiza diariamente en función del mayor valor alcanzado por la inversión.",
+          "En caso de caídas drásticas de los mercados, la Compañía puede trasladar el 100% de la inversión a activos de protección para salvaguardar la garantía."
+        ]
+      },
+      {
+        "name": "Garantía de fallecimiento",
+        "category": "basic",
+        "description": "Si el asegurado fallece durante la vigencia del plan, la Compañía garantiza al beneficiario el pago del valor de la inversión más 1.000€. El valor de la inversión siempre será igual o superior al capital garantizado. El pago se realiza en un plazo máximo de 40 días desde la recepción del certificado de defunción, con intereses legales si hay retraso.",
+        "covered_events": [
+          "Fallecimiento del asegurado durante la vigencia del contrato"
+        ],
+        "benefits": [
+          "Pago del valor de la inversión + 1.000€ a los beneficiarios designados.",
+          "Pago en un plazo máximo de 40 días desde la recepción de la documentación requerida."
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "El valor de la inversión se determina 2 días hábiles después de la recepción del certificado de defunción.",
+          "Si hay fondos en situación de iliquidez, la Compañía paga el mayor entre el valor de la inversión (descontando los activos ilíquidos) + 1.000€ o el capital garantizado.",
+          "El fallecimiento del asegurado cancela automáticamente el contrato."
+        ]
+      },
+      {
+        "name": "Exención fiscal por SIALP",
+        "category": "included_service",
+        "description": "Los rendimientos obtenidos por el Plan Creciente SIALP están exentos de tributación en el IRPF a partir del 5º año de vigencia del contrato, siempre que se cumplan los requisitos legales de los Planes Individuales de Ahorro a Largo Plazo (SIALP): prima máxima de 5.000€ anuales, no realizar rescates parciales ni totales antes del 5º año.",
+        "covered_events": [
+          "Finalización del 5º año de vigencia del contrato"
+        ],
+        "benefits": [
+          "Exención de tributación por los rendimientos obtenidos a partir del 5º año.",
+          "Mantenimiento de la exención fiscal en caso de traspaso a otro PALP."
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "La prima anual no puede superar los 5.000€.",
+          "No se permiten rescates parciales durante la vigencia del contrato.",
+          "No se permite el rescate total antes del 5º año sin perder la exención fiscal.",
+          "Solo se puede tener un PALP (SIALP o CIALP) simultáneamente."
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "description": "Suicidio del asegurado o muerte por intento de suicidio durante el primer año del seguro.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Conflicto armado, aunque no haya precedido declaración de guerra.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Situaciones calificadas por el gobierno de la nación como 'catástrofe o calamidad nacional'.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Acción de la energía nuclear, salvo que se produzca por aplicaciones en tratamiento médico del asegurado.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Riesgos de carácter extraordinario sobre las personas cubiertos o excluidos por el Consorcio de Compensación de Seguros (ej.: motines, rebeliones, actos terroristas, fenómenos naturales no cubiertos).",
+        "category": "General",
+        "legal_reference": "Artículo 33 de las Condiciones Generales"
+      },
+      {
+        "description": "Fallecimiento del asegurado antes de que la póliza entre en vigor (por impago de la primera prima).",
+        "category": "Specific to coverage",
+        "legal_reference": null
+      },
+      {
+        "description": "Fallecimiento del asegurado en caso de que el tomador no haya cubierto la prima periódica mínima anual en la primera anualidad.",
+        "category": "Specific to coverage",
+        "legal_reference": null
+      },
+      {
+        "description": "Fallecimiento del asegurado en caso de fraude del tomador o del asegurado.",
+        "category": "Specific to coverage",
+        "legal_reference": null
+      },
+      {
+        "description": "Fallecimiento del asegurado en caso de que el tomador sea considerado 'US Person' y no se regularice su situación.",
+        "category": "Specific to coverage",
+        "legal_reference": null
+      }
+    ],
+    "limits_and_restrictions": [
+      {
+        "coverage_name": "Garantía de la inversión",
+        "limit_type": "minimum_guarantee",
+        "limit_value": "85% de las primas pagadas",
+        "conditions": "El capital garantizado nunca podrá ser inferior al 85% de las primas pagadas, independientemente de la evolución de los mercados."
+      },
+      {
+        "coverage_name": "Prima máxima anual",
+        "limit_type": "annual_premium_limit",
+        "limit_value": "5.000€",
+        "conditions": "La suma de primas periódicas y extraordinarias en cada año natural no podrá superar los 5.000€. La prima periódica mínima de contratación es de 2.000€ anuales."
+      },
+      {
+        "coverage_name": "Prima periódica mínima",
+        "limit_type": "minimum_periodic_premium",
+        "limit_value": "2.000€ anuales",
+        "conditions": "La prima periódica anual mínima de contratación es de 2.000€, con un incremento automático del 5% anual salvo renuncia expresa del tomador."
+      },
+      {
+        "coverage_name": "Prima extraordinaria mínima",
+        "limit_type": "minimum_extraordinary_premium",
+        "limit_value": "500€",
+        "conditions": "El importe mínimo de cada prima extraordinaria es de 500€."
+      },
+      {
+        "coverage_name": "Rescate total",
+        "limit_type": "redemption_restriction",
+        "limit_value": "No permitido en el primer año",
+        "conditions": "El tomador puede ejercitar el derecho de rescate total en cualquier momento una vez transcurrida la primera anualidad de la póliza. Si el rescate se produce antes del 5º aniversario, no se aplica la exención fiscal."
+      },
+      {
+        "coverage_name": "Coste de salida anticipada",
+        "limit_type": "early_exit_fee",
+        "limit_value": "1% a 2% del valor de la inversión (según anualidad)",
+        "conditions": "Costes de salida anticipada aplicables si el rescate se realiza antes del 5º año: 2% en la 1ª y 2ª anualidad, 1% en la 3ª y 4ª anualidad, y 0% a partir de la 5ª anualidad."
+      },
+      {
+        "coverage_name": "Gastos de gestión y garantía",
+        "limit_type": "annual_fees",
+        "limit_value": "1,50% anual (gestión) + 1% anual (garantía de inversión y fallecimiento)",
+        "conditions": "Los gastos de gestión y administración de las inversiones (1,50% anual) y los gastos de la garantía de inversión y fallecimiento (1% anual) se deducen del valor de la inversión. Durante periodos de bloqueo total en activos de protección por condiciones adversas de mercado, no se aplican estos gastos."
+      },
+      {
+        "coverage_name": "Prima periódica máxima anual",
+        "limit_type": "maximum_periodic_premium",
+        "limit_value": "5.000€",
+        "conditions": "El tomador puede incrementar la prima periódica hasta un máximo de 5.000€ anuales o decrementar hasta un mínimo de 2.000€ anuales."
+      },
+      {
+        "coverage_name": "Duración máxima del contrato",
+        "limit_type": "maximum_contract_duration",
+        "limit_value": "Hasta los 85 años del asegurado",
+        "conditions": "La Compañía puede rescindir unilateralmente la póliza si el tomador reúne las condiciones para ser considerado 'US Person'."
+      }
+    ],
+    "obligations": {
+      "general_obligations": [
+        "El tomador debe abonar las primas en las fechas, lugar y forma convenidos en las Condiciones Particulares.",
+        "El tomador debe comunicar cualquier cambio en su domicilio bancario y acreditar la titularidad de la nueva cuenta.",
+        "El tomador no puede tener simultáneamente más de un Plan de Ahorro a Largo Plazo (PALP), ya sea SIALP o CIALP.",
+        "El tomador debe cumplir con los requisitos legales de los SIALP para mantener la exención fiscal (prima máxima de 5.000€ anuales, no realizar rescates parciales ni totales antes del 5º año).",
+        "El tomador debe designar beneficiarios para las garantías de inversión y fallecimiento.",
+        "El tomador debe notificar a la Compañía cualquier cambio en su condición de 'US Person' para evitar la rescisión del contrato."
+      ],
+      "claim_notification_deadline_days": 2,
+      "claim_obligations": [
+        "En caso de fallecimiento del asegurado, los beneficiarios deben entregar la documentación requerida (certificado de defunción, DNI/NIF, informes médicos, certificado de últimas voluntades, testamento o declaración de herederos, datos bancarios del beneficiario) en un plazo máximo de 2 días hábiles desde la recepción del certificado de defunción.",
+        "En caso de rescate total, el tomador debe entregar la documentación necesaria para acreditar su identidad y capacidad legal, así como cumplir con los requisitos de prevención de blanqueo de capitales.",
+        "En caso de traspaso, el tomador debe presentar la solicitud por escrito y la documentación requerida para efectuar el traspaso."
+      ]
+    },
+    "contract_terms": {
+      "duration": "Hasta los 85 años del asegurado (con posibilidad de rescisión unilateral por condición de 'US Person').",
+      "renewal_type": "manual",
+      "cancellation_notice_days_policyholder": 1,
+      "cancellation_notice_days_insurer": null,
+      "termination_causes": [
+        "Rescate total de la póliza solicitado por el tomador.",
+        "Pago del capital asegurado por fallecimiento del asegurado.",
+        "No haber cubierto el importe mínimo de las primas periódicas de la primera anualidad.",
+        "Vencimiento del contrato.",
+        "Fraude del tomador o del asegurado.",
+        "Traspaso de derechos económicos a otro PALP.",
+        "El tomador reúne las condiciones para ser considerado 'US Person'.",
+        "Saldo acumulado insuficiente para cubrir los gastos del producto.",
+        "Cancelación por la Compañía en caso de incumplimiento de requisitos legales (ej.: tener más de un PALP)."
+      ],
+      "payment_method": "Domiciliación bancaria (no se admite pago en efectivo).",
+      "payment_frequency": [
+        "anual",
+        "trimestral",
+        "mensual"
+      ]
+    },
+    "pricing": {
+      "base_premium": null,
+      "copay_info": null,
+      "pricing_factors": [
+        "Importe y frecuencia de las primas (periódicas y extraordinarias).",
+        "Evolución de los mercados financieros (afecta al valor de la inversión).",
+        "Distribución entre activos en fondos de inversión y activos de protección.",
+        "Costes de gestión y garantía (1,50% anual para gestión y 1% anual para garantía de inversión y fallecimiento).",
+        "Costes de salida anticipada (1% a 2% según anualidad).",
+        "Horizonte temporal de inversión (mayor rentabilidad potencial a largo plazo)."
+      ],
+      "discounts": [
+        "Posibilidad de renunciar al incremento automático del 5% anual de la prima periódica.",
+        "No aplicación de costes de gestión y garantía durante periodos de bloqueo total en activos de protección por condiciones adversas de mercado."
+      ]
+    },
+    "geographic_coverage": {
+      "primary_territory": "España",
+      "worldwide_coverage": null,
+      "special_conditions_abroad": "El producto no está registrado ante las autoridades competentes en los Estados Unidos de América ('US Person'). Si el tomador adquiere esta condición, la póliza se rescindirá automáticamente."
+    },
+    "source_documents": [
+      {
+        "filename": "plan_creciente_sialp_cg.md",
+        "document_type": "general_conditions",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "plan_creciente_sialp_folleto.md",
+        "document_type": "brochure",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "plan_creciente_sialp_kid.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,387 @@
+{
+  "product_id": "urn:C0736-07",
+  "company_key": "C0736",
+  "product_name": "plan_garantizado_de_inversion",
+  "branches": [
+    "00"
+  ],
+  "source_url": "https://www.nnespana.es/ahorro-inversion/plan-inversion-garantizado",
+  "document_references": [],
+  "analysis_path": null,
+  "fetched_at": null,
+  "metadata": {
+    "analyzed_at": "2026-12-24T10:10:59.207333+00:00",
+    "analyzer_version": "1.0.0",
+    "quality_flags": {
+      "has_known_quality_issues": false,
+      "untrusted": false,
+      "incomplete_inputs": false
+    },
+    "analysis_provenance": {
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "schema_version": "1.0",
+      "prompt_hash": "101687f9bf23a517d087d63785a0641177d5d15e5adc5d52209cedccd8df78a5",
+      "input_hash": "4788dda9f439f933a902cfd6f1d6fe1ed617c22dd3fc0bd1d95f70a553bc3266",
+      "markdown_hashes": {
+        "plan_garantizado_inversion_cg_10.md": "1b1c6a456df7ca70d2d69f729a431b76788b2f416a91bb201b9125ca1b57ae28",
+        "plan_garantizado_inversion_cg_20.md": "88293a6b9bac6614860faac1721b021d037e9a414bf7896ab85421ec95c97133",
+        "plan_garantizado_inversion_cg_5.md": "b0018000cf822627bdfdd7c0328db69431a45a88feb8585874d47364c44752ad",
+        "plan_garantizado_inversion_folleto.md": "5ab8a677c96d4dfa47f8770be9ca06efd66196d6223cef9650ce902bbab82f08",
+        "plan_garantizado_inversion_kid_fondos_10.md": "6ff767d5ce23ed840f2dd3fe4e48f0e30ef276acda282f40be68eb9c0ab850a5",
+        "plan_garantizado_inversion_kid_fondos_20.md": "cb2214959cb11289ece41a888719f4b67a68cf97c813e71f42850da50f862fee",
+        "plan_garantizado_inversion_kid_fondos_5.md": "10d0dfd9c3ae0a2d4319df783b55f1ec489a23beffa471262f7e207f25496c0e",
+        "plan_garantizado_inversion_kid_generico_10.md": "ee98d22f202226bdfdc96367d82901ca6bcbe99b6e209aefdbfee2a9b7b92c78",
+        "plan_garantizado_inversion_kid_generico_20.md": "7a1305cce23ca175764dbb0b63cf4b50e08ef77e7452550a4989364b6392a177",
+        "plan_garantizado_inversion_kid_generico_5.md": "e8dd0e5e0b29c4998a051707699fffbb6abbc43e50d7579904cfa2de4487631e"
+      },
+      "markdown_files": [
+        "plan_garantizado_inversion_cg_10.md",
+        "plan_garantizado_inversion_cg_20.md",
+        "plan_garantizado_inversion_cg_5.md",
+        "plan_garantizado_inversion_folleto.md",
+        "plan_garantizado_inversion_kid_fondos_10.md",
+        "plan_garantizado_inversion_kid_fondos_20.md",
+        "plan_garantizado_inversion_kid_fondos_5.md",
+        "plan_garantizado_inversion_kid_generico_10.md",
+        "plan_garantizado_inversion_kid_generico_20.md",
+        "plan_garantizado_inversion_kid_generico_5.md"
+      ]
+    }
+  },
+  "analysis": {
+    "product_summary": {
+      "product_type": "Seguro de Vida de Inversión con Garantía de Acumulación",
+      "target_audience": "Personas físicas con capacidad de asumir riesgos financieros, con edades entre 18 y 75 años (dependiendo del plazo de garantía), que buscan invertir en fondos internos con protección de capital a vencimiento.",
+      "description_es": "Plan Garantizado de Inversión es un seguro de vida de prima única que combina inversión en fondos internos de renta fija y variable con una garantía de capital a vencimiento. El tomador asume los riesgos de la inversión, pero recibe una protección mínima garantizada en la fecha de vencimiento del periodo de garantía (5, 10 o 20 años), según la opción elegida. Incluye cobertura de fallecimiento con un importe adicional de 1.000€. Permite flexibilidad en la elección de fondos y cambios de estrategia de inversión, con penalizaciones por rescates anticipados durante el periodo de garantía.",
+      "description_en": "Plan Garantizado de Inversión is a single-premium life insurance product that combines investment in internal fixed-income and variable funds with a capital guarantee at maturity. The policyholder assumes investment risks but receives a minimum guaranteed protection on the maturity date of the guarantee period (5, 10 or 20 years), depending on the chosen option. It includes a death benefit with an additional amount of €1,000. It allows flexibility in fund selection and investment strategy changes, with penalties for early redemptions during the guarantee period.",
+      "key_benefits": [
+        "Garantía de capital a vencimiento (95%, 100% o 120% de la prima pagada, según plazo elegido)",
+        "Cobertura de fallecimiento con importe adicional de 1.000€",
+        "Flexibilidad para elegir entre fondos de renta fija y variable (mínimo 30% o 40% en renta fija durante el periodo de garantía)",
+        "Posibilidad de cambiar de fondos sin coste los primeros 15 cambios anuales",
+        "Disposición libre anual del 5% del valor acumulado sin penalización a partir de la segunda anualidad",
+        "Inversión responsable con enfoque ASG (Ambiental, Social y de Buen Gobierno)",
+        "Sin comisiones de entrada ni de salida (salvo penalizaciones por rescate anticipado)",
+        "Pago único de prestaciones (rescate total, parcial, disposición libre o fallecimiento)"
+      ],
+      "insurance_company": "Nationale-Nederlanden Vida, Compañía de Seguros y Reaseguros, S.A.E.",
+      "administrative_code": "C0736"
+    },
+    "coverages": [
+      {
+        "name": "Garantía de acumulación",
+        "category": "basic",
+        "description": "Garantiza que, en la fecha de vencimiento del periodo de garantía, el valor de rescate de la póliza será al menos igual al capital mínimo garantizado (95%, 100% o 120% de la prima pagada, según el plazo elegido: 5, 10 o 20 años). Si el valor acumulado de las participaciones es inferior al capital garantizado, la Compañía aporta la diferencia en el 'Fondo NN Garantía'.",
+        "covered_events": [
+          "Vencimiento del periodo de garantía"
+        ],
+        "benefits": [
+          "Capital mínimo garantizado (95%, 100% o 120% de la prima pagada)",
+          "Diferencia aportada por la Compañía si el valor acumulado es inferior al capital garantizado"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "El capital mínimo garantizado se ajusta en función de rescates parciales o disposiciones libres realizados durante el periodo de garantía",
+          "Si no se comunican instrucciones antes del vencimiento, las participaciones se traspasan al 'Fondo NN Garantía'"
+        ]
+      },
+      {
+        "name": "Cobertura de fallecimiento",
+        "category": "basic",
+        "description": "En caso de fallecimiento del asegurado, la Compañía abona a los beneficiarios designados el valor acumulado de las participaciones en los fondos internos de inversión más un importe adicional de 1.000€. Durante el periodo de garantía, si el capital mínimo garantizado (100% o 120% de la prima pagada, proporcional al tiempo transcurrido) es mayor, se abona este último.",
+        "covered_events": [
+          "Fallecimiento del asegurado"
+        ],
+        "benefits": [
+          "Valor acumulado de participaciones + 1.000€",
+          "Capital mínimo garantizado (100% o 120% de la prima pagada, proporcional al tiempo transcurrido) si es mayor durante el periodo de garantía"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Exclusiones aplicables: suicidio en el primer año, conflictos armados, catástrofes nacionales, energía nuclear (excepto aplicaciones médicas)",
+          "El capital mínimo garantizado se ajusta en función de rescates parciales o disposiciones libres realizados durante el periodo de garantía"
+        ]
+      },
+      {
+        "name": "Disposición libre",
+        "category": "basic",
+        "description": "Derecho del tomador a disponer, sin penalización, de un 5% del valor acumulado de participaciones a partir de la segunda anualidad. El importe debe solicitarse de una sola vez cada año y no es acumulable.",
+        "covered_events": [
+          "Solicitud del tomador"
+        ],
+        "benefits": [
+          "5% del valor acumulado de participaciones sin penalización"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Debe haber transcurrido un año desde la fecha de efecto de la póliza",
+          "El importe debe solicitarse de una sola vez cada año",
+          "No es acumulable de un año a otro"
+        ]
+      },
+      {
+        "name": "Cambio de fondo",
+        "category": "basic",
+        "description": "Posibilidad de cambiar todo o parte del valor de participaciones de un fondo interno a otro disponible en la oferta de la Compañía. Los primeros 15 cambios anuales son gratuitos; los siguientes tienen un coste de 12€ cada uno.",
+        "covered_events": [
+          "Solicitud del tomador"
+        ],
+        "benefits": [
+          "Flexibilidad para ajustar la estrategia de inversión"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Respetar el mínimo de 30% o 40% en fondos de renta fija durante el periodo de garantía",
+          "Desaparece la obligación de mantener el mínimo en renta fija tras el vencimiento de la garantía"
+        ]
+      },
+      {
+        "name": "Rescate total",
+        "category": "basic",
+        "description": "Derecho del tomador a disponer anticipadamente de todo el valor acumulado de las participaciones. Durante el periodo de garantía, se aplica una penalización por rescate para cubrir gastos pendientes de amortizar.",
+        "covered_events": [
+          "Solicitud del tomador"
+        ],
+        "benefits": [
+          "Valor liquidativo de las participaciones"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Penalización por rescate durante el periodo de garantía (porcentaje detallado en Condiciones Particulares)",
+          "El valor de rescate se calcula el día siguiente hábil a la fecha de entrada de la solicitud en la Compañía"
+        ]
+      },
+      {
+        "name": "Rescate parcial",
+        "category": "basic",
+        "description": "Derecho del tomador a disponer anticipadamente de parte del valor acumulado de las participaciones. El importe mínimo debe ser igual o superior al 5% del valor acumulado y el valor de la póliza tras el rescate no debe ser inferior a 250€.",
+        "covered_events": [
+          "Solicitud del tomador"
+        ],
+        "benefits": [
+          "Valor liquidativo del importe solicitado"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Penalización por rescate durante el periodo de garantía (porcentaje detallado en Condiciones Particulares)",
+          "El capital mínimo garantizado y la garantía de fallecimiento se reducen proporcionalmente tras el rescate parcial"
+        ]
+      },
+      {
+        "name": "Inversión responsable (ASG)",
+        "category": "included_service",
+        "description": "Opción de invertir en fondos con enfoque Ambiental, Social y de Buen Gobierno (ASG), alineado con criterios de sostenibilidad y responsabilidad corporativa.",
+        "covered_events": [
+          "Inversión en fondos ASG"
+        ],
+        "benefits": [
+          "Contribución a la inversión responsable y sostenible"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Disponible en los fondos internos de inversión ofrecidos"
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "description": "Suicidio del asegurado o muerte por intento de suicidio durante el primer año del seguro.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Conflicto armado, aunque no haya precedido declaración de guerra.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Situaciones calificadas por el Gobierno de la Nación como 'Catástrofe o Calamidad Nacional'.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Acción de la energía nuclear, salvo que se produzca por aplicaciones en tratamiento médico del asegurado.",
+        "category": "General",
+        "legal_reference": null
+      },
+      {
+        "description": "Fallecimiento del asegurado por causas no cubiertas por la garantía de fallecimiento (ejemplo: exclusiones específicas detalladas en el contrato).",
+        "category": "Cobertura de fallecimiento",
+        "legal_reference": null
+      },
+      {
+        "description": "Riesgos cubiertos por el Consorcio de Compensación de Seguros (ejemplo: motines, rebeliones, actos terroristas, etc.).",
+        "category": "General",
+        "legal_reference": "Real Decreto Legislativo 7/2004"
+      }
+    ],
+    "limits_and_restrictions": [
+      {
+        "coverage_name": "Garantía de acumulación",
+        "limit_type": "minimum_percentage_guaranteed",
+        "limit_value": "95% (5 años), 100% (10 años), 120% (20 años) de la prima pagada",
+        "conditions": "Aplicable solo en la fecha de vencimiento del periodo de garantía. Se ajusta en función de rescates parciales o disposiciones libres realizados durante el periodo de garantía."
+      },
+      {
+        "coverage_name": "Cobertura de fallecimiento",
+        "limit_type": "additional_amount",
+        "limit_value": "1.000€",
+        "conditions": "Se abona adicionalmente al valor acumulado de participaciones. Durante el periodo de garantía, si el capital mínimo garantizado (100% o 120% de la prima pagada, proporcional al tiempo transcurrido) es mayor, se abona este último."
+      },
+      {
+        "coverage_name": "Rescate total/parcial",
+        "limit_type": "penalty_percentage",
+        "limit_value": "5% (año 1), 5% (año 2), 4% (año 3), 3% (año 4), 2% (año 5), 1% (año 6), 0% (año 7 en adelante)",
+        "conditions": "Aplicable durante el periodo de garantía. El porcentaje exacto se detalla en las Condiciones Particulares."
+      },
+      {
+        "coverage_name": "Cambio de fondo",
+        "limit_type": "free_changes_per_year",
+        "limit_value": "15 cambios gratuitos anuales; siguientes cambios: 12€ cada uno",
+        "conditions": "Respetar el mínimo de 30% o 40% en fondos de renta fija durante el periodo de garantía."
+      },
+      {
+        "coverage_name": "Disposición libre",
+        "limit_type": "annual_percentage",
+        "limit_value": "5% del valor acumulado de participaciones",
+        "conditions": "Solo aplicable a partir de la segunda anualidad. No acumulable de un año a otro."
+      },
+      {
+        "coverage_name": "Rescate parcial",
+        "limit_type": "minimum_amount",
+        "limit_value": "5% del valor acumulado de participaciones y valor de la póliza tras el rescate no inferior a 250€",
+        "conditions": "Aplicable durante el periodo de garantía."
+      },
+      {
+        "coverage_name": "Inversión en fondos",
+        "limit_type": "minimum_fixed_income_percentage",
+        "limit_value": "30% (20 años) o 40% (5 y 10 años) del valor de inversión",
+        "conditions": "Mínimo requerido durante el periodo de garantía. La Compañía puede ajustar la distribución para cumplir con este requisito."
+      },
+      {
+        "coverage_name": "Cancelación por condición de 'US Person'",
+        "limit_type": "refund_amount",
+        "limit_value": "Mayor entre: importe íntegro de las primas pagadas o valor de la inversión en la fecha de comunicación",
+        "conditions": "Aplicable si el tomador reúne condiciones para ser considerado 'US Person' (ejemplo: contacto en EE.UU., residencia, representante relacionado)."
+      }
+    ],
+    "obligations": {
+      "general_obligations": [
+        "Pagar la prima única en la fecha y lugar convenidos en las Condiciones Particulares",
+        "Comunicar cualquier cambio en los datos de contacto o situación que pueda afectar al contrato (ejemplo: condición de 'US Person')",
+        "Entregar la documentación necesaria para acreditar identidad y capacidad legal en caso de rescate, disposición libre o fallecimiento",
+        "Designar beneficiarios y comunicar cualquier cambio en su designación",
+        "Respetar las condiciones de inversión mínima en fondos de renta fija durante el periodo de garantía",
+        "Solicitar rescates o disposiciones libres siguiendo el procedimiento establecido",
+        "Mantener la póliza activa y cubrir los gastos asociados (ejemplo: gastos de garantía)"
+      ],
+      "claim_notification_deadline_days": 40,
+      "claim_obligations": [
+        "Notificar el siniestro a la Compañía en el plazo establecido",
+        "Entregar la documentación requerida para validar el pago de la prestación (ejemplo: certificado de defunción, documentos de identidad)",
+        "Cooperar con la Compañía en la gestión del siniestro"
+      ]
+    },
+    "contract_terms": {
+      "duration": "Indefinida (sin fecha de vencimiento específica)",
+      "renewal_type": "automatic",
+      "cancellation_notice_days_policyholder": null,
+      "cancellation_notice_days_insurer": null,
+      "termination_causes": [
+        "Extinción automática si el valor acumulado de participaciones no cubre los gastos del producto",
+        "Cancelación unilateral por la Compañía si el tomador reúne condiciones para ser considerado 'US Person'",
+        "Extinción por falta de pago de primas",
+        "Extinción por rescate total o parcial que reduzca el valor de la póliza por debajo de 250€ (tras vencimiento de la garantía)",
+        "Extinción por prescripción de derechos (5 años desde que puede ejercitarse la reclamación)"
+      ],
+      "payment_method": "Transferencia bancaria (no se admite efectivo)",
+      "payment_frequency": [
+        "Prima única"
+      ]
+    },
+    "pricing": {
+      "base_premium": null,
+      "copay_info": null,
+      "pricing_factors": [
+        "Prima única (mínimo 5.000€, máximo 1.000.000€)",
+        "Gastos de garantía de acumulación y fallecimiento (1,00% - 1,10% anual durante el periodo de garantía; 0,03% anual tras el vencimiento para cobertura de fallecimiento)",
+        "Comisión de gestión de fondos internos (1,93% - 2,00% anual según tipo de fondo)",
+        "Costes de operación (0,10% - 0,16% anual)",
+        "Penalizaciones por rescate anticipado (5% - 0% según año de rescate)",
+        "Coste por cambio de fondo (12€ por cambio tras los 15 gratuitos anuales)"
+      ],
+      "discounts": [
+        "Cambios de fondo gratuitos los primeros 15 anuales",
+        "Sin comisiones de entrada ni de salida (salvo penalizaciones por rescate)"
+      ]
+    },
+    "geographic_coverage": {
+      "primary_territory": "España",
+      "worldwide_coverage": [
+        "Cobertura de fallecimiento (valor acumulado de participaciones + 1.000€)",
+        "Garantía de acumulación (capital mínimo garantizado) solo aplicable en España"
+      ],
+      "special_conditions_abroad": "La Compañía puede cancelar la póliza si el tomador reúne condiciones para ser considerado 'US Person' (ejemplo: contacto en EE.UU., residencia, representante relacionado). El producto no está registrado ante las autoridades competentes en EE.UU. a efectos de la 'Securities Act'."
+    },
+    "source_documents": [
+      {
+        "filename": "plan_garantizado_inversion_cg_10.md",
+        "document_type": "general_conditions",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "plan_garantizado_inversion_cg_20.md",
+        "document_type": "general_conditions",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "plan_garantizado_inversion_cg_5.md",
+        "document_type": "general_conditions",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "plan_garantizado_inversion_folleto.md",
+        "document_type": "brochure",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "plan_garantizado_inversion_kid_fondos_10.md",
+        "document_type": "other",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "plan_garantizado_inversion_kid_fondos_20.md",
+        "document_type": "other",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "plan_garantizado_inversion_kid_fondos_5.md",
+        "document_type": "other",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "plan_garantizado_inversion_kid_generico_10.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "plan_garantizado_inversion_kid_generico_20.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "plan_garantizado_inversion_kid_generico_5.md",
+        "document_type": "pid",
+        "extraction_confidence": 1.0
+      }
+    ]
+  }
+}

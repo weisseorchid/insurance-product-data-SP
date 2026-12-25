@@ -1,0 +1,778 @@
+{
+  "product_id": "urn:C0736-02",
+  "company_key": "C0736",
+  "product_name": "contigo_autonomo",
+  "branches": [
+    "00",
+    "01"
+  ],
+  "source_url": "https://www.nnespana.es/seguros/seguro-baja-laboral-autonomos",
+  "document_references": [],
+  "analysis_path": null,
+  "fetched_at": null,
+  "metadata": {
+    "analyzed_at": "2026-12-24T10:09:43.174862+00:00",
+    "analyzer_version": "1.0.0",
+    "quality_flags": {
+      "has_known_quality_issues": false,
+      "untrusted": false,
+      "incomplete_inputs": false
+    },
+    "analysis_provenance": {
+      "provider": "mistral",
+      "model": "mistral-small-latest",
+      "schema_version": "1.0",
+      "prompt_hash": "101687f9bf23a517d087d63785a0641177d5d15e5adc5d52209cedccd8df78a5",
+      "input_hash": "1dd9a9725f538c26951865b339b37ec767cc6d6d1dc856806ebcc1c9e9b630ea",
+      "markdown_hashes": {
+        "contigo_autonomo_cl.md": "5adb11a2550483775d1473bfcd83e2f3a75f3b4b40a951773b00c77f8d9ee0a7",
+        "contigo_autonomo_cg.md": "e71c9a1781cf27b6b8a92a79380363b7af5f46f124dc364878b2fbeeb624f92f",
+        "contigo_autonomo_folleto.md": "28195bd254d85dc85eaa750150ab645630feb0ad18af118750d2b98e8025dca4"
+      },
+      "markdown_files": [
+        "contigo_autonomo_cl.md",
+        "contigo_autonomo_cg.md",
+        "contigo_autonomo_folleto.md"
+      ]
+    }
+  },
+  "analysis": {
+    "product_summary": {
+      "product_type": "Seguro de vida para autónomos",
+      "target_audience": "Autónomos (trabajadores por cuenta propia) residentes fiscales en España, con edades entre 18 y 65 años (60 años para coberturas adicionales)",
+      "description_es": "Contigo Autónomo es un seguro de vida diseñado específicamente para autónomos que combina coberturas de protección personal y profesional. Incluye una cobertura básica obligatoria de fallecimiento y permite contratar coberturas adicionales como invalidez permanente, incapacidad laboral temporal, enfermedades graves y cáncer. Además, ofrece servicios adicionales como chat médico y legal 24/7, revalorización anual de capitales y flexibilidad para adaptar las coberturas a las necesidades cambiantes del asegurado. El producto está respaldado por Nationale-Nederlanden, empresa del Grupo NN con más de 175 años de experiencia en el sector asegurador.",
+      "description_en": "Contigo Autónomo is a life insurance product specifically designed for self-employed individuals in Spain. It combines personal and professional protection coverages, including a mandatory basic death coverage and optional additional coverages such as permanent disability, temporary work incapacity, serious illnesses, and cancer. The product also offers additional services like 24/7 medical and legal chat, annual capital revaluation, and flexibility to adapt coverages to the insured's changing needs. Backed by Nationale-Nederlanden, part of the NN Group with over 175 years of experience in the insurance sector.",
+      "key_benefits": [
+        "Cobertura básica obligatoria de fallecimiento con capital constante",
+        "Coberturas adicionales personalizables (invalidez, enfermedades graves, cáncer, etc.)",
+        "Servicios incluidos: chat médico y legal 24/7 sin coste adicional",
+        "Revalorización anual de capitales asegurados",
+        "Flexibilidad para modificar coberturas y capitales durante la vigencia de la póliza",
+        "Posibilidad de contratar capitales hasta 1.500.000€ en coberturas de fallecimiento e invalidez",
+        "Descuentos de hasta un 20% en contratación de coberturas adicionales",
+        "Cobertura para autónomos incluso si dejan de serlo (excepto incapacidad laboral temporal)",
+        "Anticipo del 50% del capital de fallecimiento en caso de siniestro"
+      ],
+      "insurance_company": "Nationale-Nederlanden Vida, Compañía de Seguros y Reaseguros, S.A.E.",
+      "administrative_code": "C0736"
+    },
+    "coverages": [
+      {
+        "name": "Fallecimiento",
+        "category": "basic",
+        "description": "Cobertura principal y obligatoria que garantiza el pago de un capital al beneficiario designado en caso de fallecimiento del asegurado por cualquier causa durante la vigencia de la póliza. El capital varía según la edad del asegurado en el momento de la contratación (16.000€ para 16-35 años, 12.500€ para 36-45 años, 7.000€ para 46-54 años, 3.500€ para 55-64 años y 2.000€ para 65 años).",
+        "covered_events": [
+          "Fallecimiento del asegurado por cualquier causa durante la vigencia de la póliza"
+        ],
+        "benefits": [
+          "Pago del capital asegurado al beneficiario designado"
+        ],
+        "capital_or_limit": "16.000€ - 2.000€ (según edad)",
+        "waiting_period_days": null,
+        "conditions": [
+          "El capital es constante durante toda la vigencia de la póliza",
+          "La póliza se cancela tras el pago de la prestación por fallecimiento"
+        ]
+      },
+      {
+        "name": "Fallecimiento plus",
+        "category": "optional",
+        "description": "Cobertura adicional que complementa el capital de fallecimiento básico, permitiendo aumentar la protección económica para los beneficiarios. El capital contratado se suma al de la cobertura básica de fallecimiento.",
+        "covered_events": [
+          "Fallecimiento del asegurado por cualquier causa durante la vigencia de la póliza"
+        ],
+        "benefits": [
+          "Pago del capital adicional al beneficiario designado"
+        ],
+        "capital_or_limit": "1.000€ - 1.000.000€",
+        "waiting_period_days": null,
+        "conditions": [
+          "Capital revalorizable anualmente según IPC",
+          "Suma de capitales de fallecimiento, fallecimiento plus, fallecimiento por accidente y fallecimiento por accidente de circulación no puede exceder 1.500.000€"
+        ]
+      },
+      {
+        "name": "Fallecimiento por accidente",
+        "category": "optional",
+        "description": "Cobertura adicional que garantiza el pago de un capital al beneficiario en caso de fallecimiento del asegurado como consecuencia directa de un accidente. Se considera accidente la lesión corporal debida a una causa violenta, súbita, externa y ajena a la voluntad del asegurado.",
+        "covered_events": [
+          "Fallecimiento del asegurado por accidente durante la vigencia de la póliza"
+        ],
+        "benefits": [
+          "Pago del capital asegurado al beneficiario designado"
+        ],
+        "capital_or_limit": "10.000€ - 1.000.000€",
+        "waiting_period_days": null,
+        "conditions": [
+          "No cubre enfermedades, incluso si son causa de muerte",
+          "Suma de capitales de fallecimiento, fallecimiento plus, fallecimiento por accidente y fallecimiento por accidente de circulación no puede exceder 1.500.000€"
+        ]
+      },
+      {
+        "name": "Fallecimiento por accidente de circulación",
+        "category": "optional",
+        "description": "Cobertura adicional que garantiza el pago de un capital al beneficiario en caso de fallecimiento del asegurado como consecuencia directa de un accidente de circulación. Se considera accidente de circulación aquel que afecta al asegurado como peatón, conductor o pasajero de un vehículo terrestre, o usuario de transportes públicos terrestres, marítimos o aéreos.",
+        "covered_events": [
+          "Fallecimiento del asegurado por accidente de circulación durante la vigencia de la póliza"
+        ],
+        "benefits": [
+          "Pago del capital asegurado al beneficiario designado"
+        ],
+        "capital_or_limit": "10.000€ - 1.000.000€",
+        "waiting_period_days": null,
+        "conditions": [
+          "No cubre accidentes que no se consideren de circulación según la definición de la póliza",
+          "Suma de capitales de fallecimiento, fallecimiento plus, fallecimiento por accidente y fallecimiento por accidente de circulación no puede exceder 1.500.000€"
+        ]
+      },
+      {
+        "name": "Invalidez permanente absoluta",
+        "category": "optional",
+        "description": "Cobertura adicional que garantiza el pago de un capital al asegurado en caso de que sea declarado en situación de invalidez permanente absoluta por el Instituto Nacional de la Seguridad Social o organismo competente. La invalidez debe ser reconocida antes de que el asegurado cumpla 67 años y debe ser superior al 65% de minusvalía.",
+        "covered_events": [
+          "Invalidez permanente absoluta del asegurado reconocida por el INSS u organismo competente durante la vigencia de la póliza"
+        ],
+        "benefits": [
+          "Pago del capital asegurado al asegurado",
+          "Si se contrata invalidez permanente total, se abona también el capital correspondiente a esta cobertura"
+        ],
+        "capital_or_limit": "10.000€ - 1.000.000€",
+        "waiting_period_days": null,
+        "conditions": [
+          "La invalidez debe ser reconocida antes de los 67 años",
+          "No cubre invalidez declarada en países fuera de la UE",
+          "Si se reconoce la invalidez permanente absoluta, se cancelan las coberturas de invalidez permanente absoluta por accidente, invalidez permanente absoluta por accidente de circulación, invalidez permanente total e incapacidad laboral temporal",
+          "Suma de capitales de invalidez permanente absoluta (por cualquier causa, accidente y accidente de circulación) e invalidez permanente total no puede exceder 1.500.000€"
+        ]
+      },
+      {
+        "name": "Invalidez permanente absoluta por accidente",
+        "category": "optional",
+        "description": "Cobertura adicional que garantiza el pago de un capital al asegurado en caso de que sea declarado en situación de invalidez permanente absoluta por el Instituto Nacional de la Seguridad Social o organismo competente, cuando la causa sea un accidente. La invalidez debe ser reconocida antes de que el asegurado cumpla 67 años y debe ser superior al 65% de minusvalía.",
+        "covered_events": [
+          "Invalidez permanente absoluta del asegurado por accidente reconocida por el INSS u organismo competente durante la vigencia de la póliza"
+        ],
+        "benefits": [
+          "Pago del capital asegurado al asegurado",
+          "Si se contrata invalidez permanente total, se abona también el capital correspondiente a esta cobertura"
+        ],
+        "capital_or_limit": "10.000€ - 1.000.000€",
+        "waiting_period_days": null,
+        "conditions": [
+          "La invalidez debe ser reconocida antes de los 67 años",
+          "No cubre enfermedades como causa de invalidez",
+          "No cubre invalidez declarada en países fuera de la UE",
+          "Si se reconoce la invalidez permanente absoluta por accidente, se cancelan las coberturas de invalidez permanente absoluta, invalidez permanente absoluta por accidente de circulación, invalidez permanente total e incapacidad laboral temporal",
+          "Suma de capitales de invalidez permanente absoluta (por cualquier causa, accidente y accidente de circulación) e invalidez permanente total no puede exceder 1.500.000€"
+        ]
+      },
+      {
+        "name": "Invalidez permanente absoluta por accidente de circulación",
+        "category": "optional",
+        "description": "Cobertura adicional que garantiza el pago de un capital al asegurado en caso de que sea declarado en situación de invalidez permanente absoluta por el Instituto Nacional de la Seguridad Social o organismo competente, cuando la causa sea un accidente de circulación. La invalidez debe ser reconocida antes de que el asegurado cumpla 67 años y debe ser superior al 65% de minusvalía.",
+        "covered_events": [
+          "Invalidez permanente absoluta del asegurado por accidente de circulación reconocida por el INSS u organismo competente durante la vigencia de la póliza"
+        ],
+        "benefits": [
+          "Pago del capital asegurado al asegurado",
+          "Si se contrata invalidez permanente total, se abona también el capital correspondiente a esta cobertura"
+        ],
+        "capital_or_limit": "10.000€ - 1.000.000€",
+        "waiting_period_days": null,
+        "conditions": [
+          "La invalidez debe ser reconocida antes de los 67 años",
+          "No cubre accidentes que no se consideren de circulación según la definición de la póliza",
+          "No cubre invalidez declarada en países fuera de la UE",
+          "Si se reconoce la invalidez permanente absoluta por accidente de circulación, se cancelan las coberturas de invalidez permanente absoluta, invalidez permanente absoluta por accidente, invalidez permanente total e incapacidad laboral temporal",
+          "Suma de capitales de invalidez permanente absoluta (por cualquier causa, accidente y accidente de circulación) e invalidez permanente total no puede exceder 1.500.000€"
+        ]
+      },
+      {
+        "name": "Invalidez permanente total",
+        "category": "optional",
+        "description": "Cobertura adicional que garantiza el pago de un capital al asegurado en caso de que sea declarado en situación de invalidez permanente total por el Instituto Nacional de la Seguridad Social o organismo competente. La invalidez debe ser reconocida antes de que el asegurado cumpla 67 años y debe ser superior al 33% de minusvalía.",
+        "covered_events": [
+          "Invalidez permanente total del asegurado reconocida por el INSS u organismo competente durante la vigencia de la póliza"
+        ],
+        "benefits": [
+          "Pago del capital asegurado al asegurado"
+        ],
+        "capital_or_limit": "10.000€ - 150.000€",
+        "waiting_period_days": null,
+        "conditions": [
+          "La invalidez debe ser reconocida antes de los 67 años",
+          "No cubre invalidez declarada en países fuera de la UE",
+          "Si se reconoce la invalidez permanente total, se cancela la cobertura de incapacidad laboral temporal",
+          "Suma de capitales de invalidez permanente absoluta (por cualquier causa, accidente y accidente de circulación) e invalidez permanente total no puede exceder 1.500.000€"
+        ]
+      },
+      {
+        "name": "Incapacidad laboral temporal",
+        "category": "optional",
+        "description": "Cobertura adicional que garantiza el pago de una indemnización diaria al asegurado en caso de incapacidad laboral temporal por enfermedad o accidente cubierto por el baremo de la póliza. La indemnización se paga en un único pago tras transcurrir el periodo de carencia y descontar los días de franquicia contratados. El asegurado debe estar dado de alta en el Régimen Especial de Trabajadores por Cuenta Propia o Autónomos.",
+        "covered_events": [
+          "Incapacidad laboral temporal del asegurado por enfermedad o accidente cubierto por el baremo durante la vigencia de la póliza"
+        ],
+        "benefits": [
+          "Pago único de indemnización diaria según baremo (10€, 100€, 150€ o 200€ según grupo profesional)",
+          "Indemnización máxima de 365 días por anualidad de póliza (120 días para hernias discales, lumbalgias, lumbociáticas, ciáticas, dorsalgias y cervicalgias)"
+        ],
+        "capital_or_limit": "10€ - 200€/día (según grupo profesional)",
+        "waiting_period_days": 0,
+        "conditions": [
+          "El asegurado debe estar dado de alta en el Régimen Especial de Trabajadores por Cuenta Propia o Autónomos",
+          "Periodos de carencia: 0 días para accidentes; 6 meses para enfermedades con intervención quirúrgica; 12 meses para hernias discales, lumbalgias, lumbociáticas, ciáticas, dorsalgias y cervicalgias; 2 meses para el resto de enfermedades",
+          "Límite de 365 días de indemnización por anualidad de póliza (120 días para hernias discales, lumbalgias, lumbociáticas, ciáticas, dorsalgias y cervicalgias)",
+          "Si se reconoce la incapacidad laboral temporal, se cancela la cobertura de invalidez permanente total si estaba contratada"
+        ]
+      },
+      {
+        "name": "Primer diagnóstico de enfermedad grave",
+        "category": "optional",
+        "description": "Cobertura adicional que garantiza el pago de un capital al asegurado en caso de primer diagnóstico de una de las enfermedades graves listadas en la póliza (ej. infarto de miocardio, accidente cerebrovascular, esclerosis múltiple, etc.). El diagnóstico debe ser realizado por un médico especialista y confirmado con pruebas diagnósticas. El asegurado debe sobrevivir al menos 7 días naturales tras el diagnóstico.",
+        "covered_events": [
+          "Primer diagnóstico de enfermedad grave del asegurado durante la vigencia de la póliza"
+        ],
+        "benefits": [
+          "Pago del capital asegurado al asegurado"
+        ],
+        "capital_or_limit": "5.000€ - 300.000€",
+        "waiting_period_days": 180,
+        "conditions": [
+          "El diagnóstico debe ser realizado antes de que el asegurado cumpla 67 años",
+          "Periodo de carencia de 6 meses desde la contratación o incremento de capital",
+          "Periodo de sobrevivencia de 7 días desde la contratación o incremento de capital",
+          "La cobertura se cancela tras el pago de la prestación"
+        ]
+      },
+      {
+        "name": "Primer diagnóstico de cáncer",
+        "category": "optional",
+        "description": "Cobertura adicional que garantiza el pago de un capital al asegurado en caso de primer diagnóstico de cáncer. El diagnóstico debe ser confirmado con un informe histopatológico de biopsia y el asegurado debe sobrevivir al menos 7 días naturales tras el diagnóstico.",
+        "covered_events": [
+          "Primer diagnóstico de cáncer del asegurado durante la vigencia de la póliza"
+        ],
+        "benefits": [
+          "Pago del capital asegurado al asegurado"
+        ],
+        "capital_or_limit": "5.000€ - 300.000€",
+        "waiting_period_days": 180,
+        "conditions": [
+          "El diagnóstico debe ser realizado antes de que el asegurado cumpla 67 años",
+          "Periodo de carencia de 6 meses desde la contratación o incremento de capital",
+          "Periodo de sobrevivencia de 7 días desde la contratación o incremento de capital",
+          "La cobertura se cancela tras el pago de la prestación"
+        ]
+      },
+      {
+        "name": "Chat médico \"Contigo\" de Meeting Doctors",
+        "category": "included_service",
+        "description": "Servicio incluido sin coste adicional que permite al asegurado y su familia acceder a consultas médicas 24/7 con profesionales sanitarios a través de chat o videollamada. Incluye múltiples especialidades como medicina general, pediatría, ginecología, cardiología, psicología, nutrición y entrenador personal.",
+        "covered_events": [
+          "Consultas médicas para el asegurado y su familia"
+        ],
+        "benefits": [
+          "Asesoramiento médico inmediato",
+          "Receta médica digital",
+          "Respuesta inmediata del médico"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Servicio incluido sin coste adicional",
+          "Disponible 24 horas, 7 días a la semana"
+        ]
+      },
+      {
+        "name": "Chat legal \"Contigo\" de Meeting Lawyers",
+        "category": "included_service",
+        "description": "Servicio incluido sin coste adicional que permite al asegurado resolver consultas legales ilimitadas con abogados especializados a través de chat o videollamada. Incluye múltiples especialidades como derecho de familia, laboral, tráfico, ayudas y subvenciones.",
+        "covered_events": [
+          "Consultas legales relacionadas con las coberturas del seguro"
+        ],
+        "benefits": [
+          "Asesoramiento legal inmediato",
+          "Calidad jurídica garantizada",
+          "Privacidad y protección de datos"
+        ],
+        "capital_or_limit": null,
+        "waiting_period_days": null,
+        "conditions": [
+          "Servicio incluido sin coste adicional",
+          "Disponible 24 horas, 7 días a la semana"
+        ]
+      }
+    ],
+    "exclusions": [
+      {
+        "description": "Consecuencias de enfermedades o accidentes originados antes de la fecha de entrada en vigor de la póliza, aunque las consecuencias persistan o se manifiesten durante la vigencia.",
+        "category": "General",
+        "legal_reference": "Artículo 3.1.a de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Dolo o culpa grave del asegurado.",
+        "category": "General",
+        "legal_reference": "Artículo 3.1.b de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Consecuencias de un acto de imprudencia temeraria o negligencia grave del asegurado, así como participación en actos delictivos, apuestas, desafíos o riñas (excepto legítima defensa o salvamento de personas/bienes).",
+        "category": "General",
+        "legal_reference": "Artículo 3.1.c de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Lesiones por tentativa de suicidio, independientemente de si se realiza en perfectas facultades mentales o por enajenación mental.",
+        "category": "General",
+        "legal_reference": "Artículo 3.1.d de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Acto criminal del asegurado.",
+        "category": "General",
+        "legal_reference": "Artículo 3.1.e de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Siniestros producidos bajo la influencia de drogas, estupefacientes, psicotrópicos o medicamentos sin prescripción médica, o alcohol (tasa superior a la legal en accidentes de circulación o superior a 0,5 g/l en otros accidentes).",
+        "category": "General",
+        "legal_reference": "Artículo 3.1.f de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Acciones intencionadas o instigadas por el beneficiario (afecta solo al beneficiario que realizó la acción).",
+        "category": "General",
+        "legal_reference": "Artículo 3.1.g de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Participación en vuelos no comerciales (excepto como pasajero en vuelos con licencia comercial o tripulación), navegación submarina, viajes de exploración o viajes a países en conflicto/desaconsejados por el Ministerio de Asuntos Exteriores.",
+        "category": "General",
+        "legal_reference": "Artículo 3.1.h de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Práctica profesional de deportes no declarados a la compañía en el momento de contratación o durante la vigencia de la póliza.",
+        "category": "General",
+        "legal_reference": "Artículo 3.1.i de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Situaciones políticas o sociales extraordinarias (guerra, motín, revolución, tumulto, etc.).",
+        "category": "General",
+        "legal_reference": "Artículo 3.1.j de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Fenómenos sísmicos o meteorológicos de carácter extraordinario (terremotos, erupciones volcánicas, inundaciones, etc.).",
+        "category": "General",
+        "legal_reference": "Artículo 3.1.k de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Reacciones nucleares o radioactividad (excepto aplicaciones médicas).",
+        "category": "General",
+        "legal_reference": "Artículo 3.1.l de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Práctica de deportes y/o actividades de riesgo no declaradas (boxeo, submarinismo, rafting, motociclismo, encierro de reses bravas, etc.).",
+        "category": "General",
+        "legal_reference": "Artículo 3.1.m de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Accidentes ocurridos en competiciones o entrenamientos no declarados a la compañía.",
+        "category": "General",
+        "legal_reference": "Artículo 3.1.n de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Riesgos de carácter extraordinario sobre las personas cubiertos o excluidos por el Consorcio de Compensación de Seguros.",
+        "category": "General",
+        "legal_reference": "Artículo 3.1.o de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Siniestros provocados por circunstancias omitidas en la solicitud, cuestionario o declaración de salud.",
+        "category": "General",
+        "legal_reference": "Artículo 3.1.p de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Siniestros provocados por agravación del riesgo no comunicada por el asegurado durante la vigencia de la póliza.",
+        "category": "General",
+        "legal_reference": "Artículo 3.1.q de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Suicidio del asegurado o muerte por intento de suicidio durante el primer año de la póliza (aplicable a coberturas de fallecimiento, fallecimiento plus, fallecimiento por accidente y fallecimiento por accidente de circulación).",
+        "category": "Específico a coberturas de fallecimiento",
+        "legal_reference": "Artículo 3.2 y 3.3 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Enfermedades de cualquier naturaleza como causa de fallecimiento en la cobertura de fallecimiento por accidente (ej. infarto de miocardio, SIDA, etc.).",
+        "category": "Específico a cobertura de fallecimiento por accidente",
+        "legal_reference": "Artículo 3.4 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Accidentes que no se consideren de circulación según la definición de la póliza en la cobertura de fallecimiento por accidente de circulación.",
+        "category": "Específico a cobertura de fallecimiento por accidente de circulación",
+        "legal_reference": "Artículo 3.5 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Si el asegurado está tramitando o ya tiene reconocida una invalidez permanente antes de la contratación de la póliza.",
+        "category": "Específico a coberturas de invalidez",
+        "legal_reference": "Artículo 3.6, 3.7, 3.8 y 3.9 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Invalidez permanente absoluta o total declarada después de que el asegurado cumpla 67 años.",
+        "category": "Específico a coberturas de invalidez",
+        "legal_reference": "Artículo 3.6, 3.7, 3.8 y 3.9 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Invalidez permanente absoluta o total declarada en países fuera de la Unión Europea.",
+        "category": "Específico a coberturas de invalidez",
+        "legal_reference": "Artículo 3.6, 3.7, 3.8 y 3.9 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Enfermedades de cualquier naturaleza como causa de invalidez permanente absoluta por accidente (ej. infarto de miocardio, SIDA, etc.).",
+        "category": "Específico a cobertura de invalidez permanente absoluta por accidente",
+        "legal_reference": "Artículo 3.7 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Automutilación incluso si el asegurado estaba privado de discernimiento.",
+        "category": "Específico a cobertura de invalidez permanente absoluta por accidente",
+        "legal_reference": "Artículo 3.7 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Lesiones derivadas de vicios de postura o sobresfuerzos.",
+        "category": "Específico a coberturas de invalidez permanente absoluta por accidente y incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.7 y 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Accidentes que no se consideren de circulación según la definición de la póliza en la cobertura de invalidez permanente absoluta por accidente de circulación.",
+        "category": "Específico a cobertura de invalidez permanente absoluta por accidente de circulación",
+        "legal_reference": "Artículo 3.8 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Enfermedades o lesiones ocurridas en periodos sin actividad laboral o profesional (ej. baja laboral, no desarrollo de actividad).",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Bajas laborales para estudio, diagnóstico y tratamiento de esterilidad, infertilidad, interrupción voluntaria del embarazo o pruebas relacionadas.",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Periodos de observación médica sin impedimento para el trabajo.",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Patologías secundarias a herniaciones o lesiones musculoesqueléticas (ej. cervicalgias, dorsalgias, lumbalgias) salvo que se produzcan por traumatismo o tengan síntomas objetivos comprobables clínicamente.",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Ingresos voluntarios o por prescripción facultativa en centros de reposo, desintoxicación o cirugía estética.",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Enfermedades o lesiones con solución quirúrgica no realizada por voluntad del asegurado.",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Curas de reposo, termales o dietéticas; bajas laborales para adelgazar, engordar o tratamientos de anorexia/obesidad.",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Consecuencias o secuelas psíquicas de un accidente.",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Enfermedades o lesiones por uso, manipulación o transporte de sustancias explosivas, químicas o tóxicas.",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Lesiones autoinfligidas.",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Procesos de origen psiquiátrico, psicológico o neurológico (incluyendo estrés y procesos con dolor sin causa demostrable).",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Falta de información o negativa a ser reconocido por profesionales designados por la compañía durante el trámite de siniestros.",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Contravenir prescripciones facultativas (tratamientos, indicaciones terapéuticas o reposo domiciliario).",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Situación de invalidez permanente absoluta, invalidez permanente total o jubilación del asegurado.",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Siniestros sucesivos no devengando derecho a prestación si no ha transcurrido un número de días equivalente a los indemnizados desde el inicio de la patología.",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Siniestros sucesivos relacionados con la misma patología con idéntico diagnóstico que no devenguen derecho a prestación si no ha transcurrido 90 días desde el inicio del proceso que generó el primer pago.",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Si el asegurado ha cesado en su actividad como autónomo y/o no está dado de alta en el Régimen Especial de Trabajadores por Cuenta Propia o Autónomos en el momento del siniestro.",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Diagnósticos no recogidos en el baremo o enfermedades por analogía.",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Procesos patológicos manifestados exclusivamente por vértigos sin otros signos objetivos médicamente comprobables.",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Superar el número máximo de siniestros indicados en el baremo para el diagnóstico dado.",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Actividad diferente a la declarada a la compañía en el momento del siniestro y no cubierta por la póliza.",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Infracciones en las condiciones de la póliza, simulación de enfermedad o accidente, o prolongación artificiosa de enfermedad con mala fe.",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Superar el máximo de 365 días de indemnización en cada anualidad de póliza.",
+        "category": "Específico a cobertura de incapacidad laboral temporal",
+        "legal_reference": "Artículo 3.10 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Enfermedades no contempladas en la lista de enfermedades graves de la póliza.",
+        "category": "Específico a cobertura de enfermedad grave",
+        "legal_reference": "Artículo 3.11 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Enfermedades secundarias a procesos no amparados en las condiciones generales.",
+        "category": "Específico a cobertura de enfermedad grave",
+        "legal_reference": "Artículo 3.11 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Enfermedades preexistentes (síntomas manifestados antes de la contratación de la póliza).",
+        "category": "Específico a coberturas de enfermedad grave y cáncer",
+        "legal_reference": "Artículo 3.11 y 3.12 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Enfermedades congénitas o desarrolladas durante la gestación.",
+        "category": "Específico a coberturas de enfermedad grave y cáncer",
+        "legal_reference": "Artículo 3.11 y 3.12 de las Condiciones Generales y Condiciones Limitativas"
+      },
+      {
+        "description": "Profesión militar en zona de conflicto fuera del territorio nacional (exclusión específica para militares).",
+        "category": "Específico a exclusiones por profesión",
+        "legal_reference": "Artículo 11 de las Condiciones Limitativas"
+      },
+      {
+        "description": "Actividades como fotógrafo profesional en guerra, zonas de conflicto, expediciones de aventura, pruebas de deportes arriesgados o actividades de experimentación (exclusión específica para fotógrafos).",
+        "category": "Específico a exclusiones por profesión",
+        "legal_reference": "Artículo 11 de las Condiciones Limitativas"
+      },
+      {
+        "description": "Actividades como periodista profesional en guerra, zonas de conflicto, expediciones de aventura, pruebas de deportes arriesgados o actividades de experimentación (exclusión específica para periodistas).",
+        "category": "Específico a exclusiones por profesión",
+        "legal_reference": "Artículo 11 de las Condiciones Limitativas"
+      }
+    ],
+    "limits_and_restrictions": [
+      {
+        "coverage_name": "Fallecimiento",
+        "limit_type": "capital_maximum",
+        "limit_value": "16.000€ - 2.000€ (según edad)",
+        "conditions": "El capital es constante durante toda la vigencia de la póliza"
+      },
+      {
+        "coverage_name": "Fallecimiento plus",
+        "limit_type": "capital_maximum",
+        "limit_value": "1.000€ - 1.000.000€",
+        "conditions": "Capital revalorizable anualmente según IPC; Suma de capitales de fallecimiento, fallecimiento plus, fallecimiento por accidente y fallecimiento por accidente de circulación no puede exceder 1.500.000€"
+      },
+      {
+        "coverage_name": "Fallecimiento por accidente",
+        "limit_type": "capital_maximum",
+        "limit_value": "10.000€ - 1.000.000€",
+        "conditions": "Suma de capitales de fallecimiento, fallecimiento plus, fallecimiento por accidente y fallecimiento por accidente de circulación no puede exceder 1.500.000€"
+      },
+      {
+        "coverage_name": "Fallecimiento por accidente de circulación",
+        "limit_type": "capital_maximum",
+        "limit_value": "10.000€ - 1.000.000€",
+        "conditions": "Suma de capitales de fallecimiento, fallecimiento plus, fallecimiento por accidente y fallecimiento por accidente de circulación no puede exceder 1.500.000€"
+      },
+      {
+        "coverage_name": "Invalidez permanente absoluta (por cualquier causa, accidente y accidente de circulación)",
+        "limit_type": "capital_maximum",
+        "limit_value": "10.000€ - 1.000.000€",
+        "conditions": "Suma de capitales de invalidez permanente absoluta (por cualquier causa, accidente y accidente de circulación) e invalidez permanente total no puede exceder 1.500.000€"
+      },
+      {
+        "coverage_name": "Invalidez permanente total",
+        "limit_type": "capital_maximum",
+        "limit_value": "10.000€ - 150.000€",
+        "conditions": "Suma de capitales de invalidez permanente absoluta (por cualquier causa, accidente y accidente de circulación) e invalidez permanente total no puede exceder 1.500.000€"
+      },
+      {
+        "coverage_name": "Incapacidad laboral temporal",
+        "limit_type": "maximum_indemnity_days_per_year",
+        "limit_value": "365 días (120 días para hernias discales, lumbalgias, lumbociáticas, ciáticas, dorsalgias y cervicalgias)",
+        "conditions": "Límite de 365 días de indemnización por anualidad de póliza; Para hernias discales, lumbalgias, lumbociáticas, ciáticas, dorsalgias y cervicalgias, el límite es de 120 días"
+      },
+      {
+        "coverage_name": "Incapacidad laboral temporal",
+        "limit_type": "waiting_period",
+        "limit_value": "0 días para accidentes; 6 meses para enfermedades con intervención quirúrgica; 12 meses para hernias discales, lumbalgias, lumbociáticas, ciáticas, dorsalgias y cervicalgias; 2 meses para el resto de enfermedades",
+        "conditions": "Periodos de carencia aplicables desde la fecha de efecto de la póliza"
+      },
+      {
+        "coverage_name": "Primer diagnóstico de enfermedad grave",
+        "limit_type": "waiting_period",
+        "limit_value": "180 días",
+        "conditions": "Periodo de carencia desde la contratación o incremento de capital"
+      },
+      {
+        "coverage_name": "Primer diagnóstico de enfermedad grave",
+        "limit_type": "survival_period",
+        "limit_value": "7 días",
+        "conditions": "Periodo de sobrevivencia desde la contratación o incremento de capital"
+      },
+      {
+        "coverage_name": "Primer diagnóstico de cáncer",
+        "limit_type": "waiting_period",
+        "limit_value": "180 días",
+        "conditions": "Periodo de carencia desde la contratación o incremento de capital"
+      },
+      {
+        "coverage_name": "Primer diagnóstico de cáncer",
+        "limit_type": "survival_period",
+        "limit_value": "7 días",
+        "conditions": "Periodo de sobrevivencia desde la contratación o incremento de capital"
+      },
+      {
+        "coverage_name": "Incapacidad laboral temporal",
+        "limit_type": "maximum_indemnity_per_diagnosis",
+        "limit_value": "Según baremo (ej. 18 días para quemadura en cara, cabeza o cuello)",
+        "conditions": "Indemnización diaria según baremo; Máximo de días indemnizados según baremo por diagnóstico"
+      },
+      {
+        "coverage_name": "Incapacidad laboral temporal",
+        "limit_type": "maximum_indemnity_per_annuity",
+        "limit_value": "365 días (120 días para hernias discales, lumbalgias, lumbociáticas, ciáticas, dorsalgias y cervicalgias)",
+        "conditions": "Límite de indemnización por anualidad de póliza"
+      },
+      {
+        "coverage_name": "Incapacidad laboral temporal",
+        "limit_type": "indemnity_calculation",
+        "limit_value": "Indemnización diaria elegida (10€, 100€, 150€ o 200€ según grupo profesional) multiplicada por días de baremo menos días de franquicia",
+        "conditions": "Ejemplo: 100€/día x (18 días de baremo - 7 días de franquicia) = 1.100€ de pago único"
+      }
+    ],
+    "obligations": {
+      "general_obligations": [
+        "Declarar todas las circunstancias conocidas que puedan influir en la valoración del riesgo antes de la emisión del contrato (solicitud, cuestionario y/o declaración de salud)",
+        "Comunicar cualquier agravación del riesgo (ej. cambio de actividad profesional, práctica de deportes de riesgo) durante la vigencia de la póliza",
+        "Comunicar el cese en la actividad como autónomo y/o baja en el Régimen Especial de Trabajadores por Cuenta Propia o Autónomos (afecta a la cobertura de incapacidad laboral temporal)",
+        "Comunicar el cambio de residencia fiscal",
+        "Pagar las primas en las fechas, lugar y forma indicados en las Condiciones Particulares",
+        "Seguir las prescripciones facultativas y no abandonar el tratamiento injustificadamente en caso de incapacidad laboral temporal",
+        "Facilitar toda la información necesaria para el trámite de siniestros y someterse a reconocimientos médicos si la compañía lo requiere",
+        "Notificar el siniestro en un plazo máximo de 7 días desde que se tenga conocimiento del mismo",
+        "No incurrir en dolo, culpa grave o fraude en la contratación o tramitación de siniestros"
+      ],
+      "claim_notification_deadline_days": 7,
+      "claim_obligations": [
+        "Presentar la documentación requerida para cada cobertura en el plazo y forma establecidos (ej. certificado de defunción, informes médicos, parte de baja laboral, resolución de invalidez, etc.)",
+        "Facilitar información adicional que la compañía pueda requerir para la valoración del siniestro",
+        "No obstaculizar las visitas de inspección o reconocimientos médicos ordenados por la compañía",
+        "No simular enfermedades o accidentes ni prolongar artificiosamente una enfermedad con mala fe",
+        "Cumplir con las prescripciones facultativas y no contravenir indicaciones terapéuticas"
+      ]
+    },
+    "contract_terms": {
+      "duration": "Anual con renovación automática",
+      "renewal_type": "automatic",
+      "cancellation_notice_days_policyholder": 30,
+      "cancellation_notice_days_insurer": 60,
+      "termination_causes": [
+        "Pago de la prestación por fallecimiento del asegurado",
+        "El asegurado cumple 70 años (coberturas de fallecimiento) o 67 años (coberturas adicionales)",
+        "Decisión unilateral del tomador (con 1 mes de antelación para la póliza principal; sin plazo específico para coberturas adicionales)",
+        "Fraude del tomador o asegurado (proporcionar información falsa en la contratación o tramitación de siniestros)",
+        "Impago de la prima",
+        "Pérdida de la condición de residente fiscal en España",
+        "Fraude del asegurado en la tramitación del siniestro (documentos falsificados, simulación, etc.)",
+        "Agravación del riesgo no comunicada (para coberturas adicionales)",
+        "Cese en la actividad como autónomo y/o baja en el Régimen Especial de Trabajadores por Cuenta Propia o Autónomos (afecta a la cobertura de incapacidad laboral temporal)",
+        "Abandono injustificado del tratamiento en caso de incapacidad laboral temporal"
+      ],
+      "payment_method": "Domiciliación bancaria (no se admite pago en efectivo)",
+      "payment_frequency": [
+        "mensual",
+        "trimestral",
+        "anual"
+      ]
+    },
+    "pricing": {
+      "base_premium": null,
+      "copay_info": null,
+      "pricing_factors": [
+        "Edad del asegurado",
+        "Capital asegurado",
+        "Coberturas contratadas (básicas y adicionales)",
+        "Grupo profesional (para incapacidad laboral temporal)",
+        "Frecuencia de pago de la prima",
+        "Revalorización anual de capitales según IPC (para coberturas adicionales)",
+        "Descuentos de hasta un 20% en contratación de coberturas adicionales (según condiciones comerciales)"
+      ],
+      "discounts": [
+        "Hasta un 20% en contratación de coberturas adicionales (fallecimiento plus, invalidez permanente absoluta, enfermedad grave, cáncer)",
+        "Descuentos por frecuencia de pago (ej. pago anual puede tener condiciones más favorables)"
+      ]
+    },
+    "geographic_coverage": {
+      "primary_territory": "España",
+      "worldwide_coverage": [
+        "Fallecimiento",
+        "Fallecimiento por accidente",
+        "Fallecimiento por accidente de circulación",
+        "Invalidez permanente absoluta (por cualquier causa)",
+        "Invalidez permanente absoluta por accidente",
+        "Invalidez permanente absoluta por accidente de circulación",
+        "Invalidez permanente total"
+      ],
+      "special_conditions_abroad": "No se cubre la invalidez permanente absoluta o total declarada en países fuera de la Unión Europea (para estas coberturas)"
+    },
+    "source_documents": [
+      {
+        "filename": "contigo_autonomo_cl.md",
+        "document_type": "limiting_conditions",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "contigo_autonomo_cg.md",
+        "document_type": "general_conditions",
+        "extraction_confidence": 1.0
+      },
+      {
+        "filename": "contigo_autonomo_folleto.md",
+        "document_type": "brochure",
+        "extraction_confidence": 0.9
+      }
+    ]
+  }
+}
