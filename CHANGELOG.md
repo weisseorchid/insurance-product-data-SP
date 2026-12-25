@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.3.0](https://github.com/weisseorchid/insurance-product-data-spain/compare/v0.2.0...v0.3.0) (2026-12-25)
+
+
+### Features
+
+* **fetch:** add --ignore-robots flag and drop verbatim gold markdowns ([d71702d](https://github.com/weisseorchid/insurance-product-data-spain/commit/d71702d27a50829c4de395034677c12f179b28f2))
+* **fetch:** add opt-in --ignore-robots flag to product document fetcher ([45b7e19](https://github.com/weisseorchid/insurance-product-data-spain/commit/45b7e19d9beedf7428fc505a2ab5dd3f4c7fd51c))
+
+
+### Data
+
+* expand Nationale-Nederlanden coverage with NN Vida (C0736) and refreshed NN Generales (C0737) ([09a6ce1](https://github.com/weisseorchid/insurance-product-data-spain/commit/09a6ce1c13aab6f15ef6551d2effd509a7781677))
+* refresh Occident and Vida Caixa product analyses ([cf76e3c](https://github.com/weisseorchid/insurance-product-data-spain/commit/cf76e3c16409142fa2de3ed4b4c825a6948a118c))
+
 ## [0.2.0](https://github.com/weisseorchid/insurance-product-data-spain/compare/v0.1.0...v0.2.0) (2026-12-08)
 
 
